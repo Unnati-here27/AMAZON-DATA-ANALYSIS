@@ -53,5 +53,4 @@ python main.py
 ```
 
 ## Developed By
-Unnati Rastogi
-MCA student
+Unnati Rastogi (MCA student)
