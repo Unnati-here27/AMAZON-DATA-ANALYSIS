@@ -1,0 +1,6 @@
+pandas
+matplotlib
+streamlit
+plotly
+requests
+streamlit-plotly-events

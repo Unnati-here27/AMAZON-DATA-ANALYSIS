@@ -1,0 +1,1001 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,City,State,Sales_Channel,Product_ID,Product_Name,Category,Quantity,Unit_Price_INR,Discount_Percent,Gross_Sales_INR,Discount_Amount_INR,Net_Sales_INR,Estimated_Cost_INR,Profit_INR,Payment_Method,Order_Status,Delivery_Date
+ORD-00001,24-11-2025,CUST-0053,Priya Jain,Bengaluru,Karnataka,Website,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,0,0,0,Net Banking,Cancelled,
+ORD-00002,05-08-2025,CUST-0102,Rohan Jain,Ghaziabad,Uttar Pradesh,Mobile App,PROD-001,Wireless Mouse,Electronics,1,628.95,0,628.95,0,628.95,452.84,176.11,Credit Card,Delivered,10-08-2025
+ORD-00003,18-08-2025,CUST-0143,Arjun Mehta,Bhopal,Madhya Pradesh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,249,15,249,37.35,211.65,169.32,42.33,UPI,Shipped,
+ORD-00004,17-02-2025,CUST-0374,Saanvi Jain,Chennai,Tamil Nadu,Website,PROD-007,Running Shoes,Fashion,1,2098.95,15,2098.95,314.84,0,0,0,Cash on Delivery,Returned,18-02-2025
+ORD-00005,10-02-2025,CUST-0036,Vivaan Reddy,Ghaziabad,Uttar Pradesh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,399,10,399,39.9,359.1,279.3,79.8,UPI,Delivered,16-02-2025
+ORD-00006,30-04-2025,CUST-0108,Priya Iyer,Bengaluru,Karnataka,Marketplace,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,Wallet,Delivered,03-05-2025
+ORD-00007,28-11-2025,CUST-0139,Kavya Jain,Bengaluru,Karnataka,Website,PROD-002,Bluetooth Headphones,Electronics,2,1499,0,2998,0,2998,2038.64,959.36,Wallet,Shipped,
+ORD-00008,16-06-2025,CUST-0138,Aditya Mehta,Kochi,Kerala,Marketplace,PROD-014,Yoga Mat,Sports,2,949.05,0,1898.1,0,1898.1,1252.75,645.35,Wallet,Delivered,20-06-2025
+ORD-00009,11-06-2025,CUST-0127,Neha Jain,Bengaluru,Karnataka,Marketplace,PROD-004,Smart Watch,Electronics,2,2499,5,4998,249.9,4748.1,3498.6,1249.5,Debit Card,Delivered,13-06-2025
+ORD-00010,27-10-2025,CUST-0253,Aditya Verma,Bengaluru,Karnataka,Website,PROD-007,Running Shoes,Fashion,3,1999,5,5997,299.85,5697.15,3718.14,1979.01,Credit Card,Processing,
+ORD-00011,18-11-2025,CUST-0240,Aarohi Iyer,Kolkata,West Bengal,Marketplace,PROD-003,USB-C Cable,Electronics,2,284.05,5,568.1,28.41,539.69,426.08,113.61,UPI,Shipped,
+ORD-00012,15-12-2025,CUST-0175,Vihaan Joshi,Kochi,Kerala,Mobile App,PROD-012,Notebook Set,Stationery,1,199,20,199,39.8,0,0,0,Credit Card,Cancelled,
+ORD-00013,21-08-2025,CUST-0260,Kavya Singh,Lucknow,Uttar Pradesh,Marketplace,PROD-001,Wireless Mouse,Electronics,4,599,20,2396,479.2,0,0,0,Debit Card,Returned,23-08-2025
+ORD-00014,24-11-2025,CUST-0001,Meera Das,Lucknow,Uttar Pradesh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,2,399,0,798,0,0,0,0,UPI,Returned,29-11-2025
+ORD-00015,27-02-2025,CUST-0291,Aditya Gupta,Hyderabad,Telangana,Marketplace,PROD-015,Resistance Bands,Sports,1,499,25,499,124.75,374.25,344.31,29.94,Cash on Delivery,Delivered,01-03-2025
+ORD-00016,05-02-2025,CUST-0271,Pooja Roy,Lucknow,Uttar Pradesh,Mobile App,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,Credit Card,Delivered,08-02-2025
+ORD-00017,04-10-2025,CUST-0333,Diya Nair,Kolkata,West Bengal,Marketplace,PROD-013,Fiction Book,Books,2,349,0,698,0,0,0,0,Cash on Delivery,Cancelled,
+ORD-00018,03-03-2025,CUST-0113,Aarav Gupta,Lucknow,Uttar Pradesh,Marketplace,PROD-004,Smart Watch,Electronics,1,2623.95,0,2623.95,0,2623.95,1836.76,787.19,Wallet,Delivered,08-03-2025
+ORD-00019,31-01-2025,CUST-0122,Krishna Kapoor,Mumbai,Maharashtra,Website,PROD-004,Smart Watch,Electronics,1,2499,0,2499,0,2499,1749.3,749.7,Net Banking,Processing,
+ORD-00020,09-03-2025,CUST-0414,Ira Mehta,Hyderabad,Telangana,Website,PROD-012,Notebook Set,Stationery,4,199,10,796,79.6,0,0,0,UPI,Returned,13-03-2025
+ORD-00021,04-12-2025,CUST-0331,Vihaan Verma,Ahmedabad,Gujarat,Mobile App,PROD-007,Running Shoes,Fashion,1,1899.05,5,1899.05,94.95,0,0,0,Wallet,Cancelled,
+ORD-00022,23-06-2025,CUST-0217,Sai Iyer,Lucknow,Uttar Pradesh,Mobile App,PROD-013,Fiction Book,Books,3,349,0,1047,0,1047,837.6,209.4,Credit Card,Shipped,
+ORD-00023,08-02-2025,CUST-0277,Amit Sharma,Delhi,Delhi,Website,PROD-008,Backpack,Fashion,3,1234.05,15,3702.15,555.32,0,0,0,Credit Card,Cancelled,
+ORD-00024,27-03-2025,CUST-0195,Aarav Yadav,Indore,Madhya Pradesh,Mobile App,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Cash on Delivery,Delivered,29-03-2025
+ORD-00025,27-05-2025,CUST-0250,Arjun Mehta,Ahmedabad,Gujarat,Mobile App,PROD-007,Running Shoes,Fashion,2,2098.95,15,4197.9,629.68,0,0,0,Credit Card,Cancelled,
+ORD-00026,30-01-2025,CUST-0245,Aarohi Mishra,Delhi,Delhi,Website,PROD-010,Coffee Mug,Home & Kitchen,2,249,0,498,0,498,338.64,159.36,UPI,Delivered,04-02-2025
+ORD-00027,18-09-2025,CUST-0207,Vihaan Saxena,Ahmedabad,Gujarat,Website,PROD-002,Bluetooth Headphones,Electronics,3,1424.05,0,4272.15,0,0,0,0,Net Banking,Returned,20-09-2025
+ORD-00028,01-11-2025,CUST-0162,Kavya Iyer,Ghaziabad,Uttar Pradesh,Website,PROD-001,Wireless Mouse,Electronics,2,628.95,5,1257.9,62.9,1195,905.69,289.31,Wallet,Processing,
+ORD-00029,10-06-2025,CUST-0038,Aarav Nair,Jaipur,Rajasthan,Marketplace,PROD-004,Smart Watch,Electronics,1,2499,0,2499,0,2499,1749.3,749.7,Net Banking,Delivered,17-06-2025
+ORD-00030,21-02-2025,CUST-0126,Diya Joshi,Indore,Madhya Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,1349.1,1019.32,329.78,Cash on Delivery,Delivered,22-02-2025
+ORD-00031,06-10-2025,CUST-0419,Kiara Joshi,Delhi,Delhi,Marketplace,PROD-012,Notebook Set,Stationery,1,208.95,25,208.95,52.24,0,0,0,UPI,Cancelled,
+ORD-00032,10-03-2025,CUST-0310,Reyansh Das,Bengaluru,Karnataka,Website,PROD-005,Laptop Stand,Accessories,1,943.95,0,943.95,0,943.95,689.08,254.87,Wallet,Delivered,13-03-2025
+ORD-00033,21-11-2025,CUST-0217,Amit Iyer,Mumbai,Maharashtra,Website,PROD-014,Yoga Mat,Sports,1,949.05,5,949.05,47.45,0,0,0,UPI,Cancelled,
+ORD-00034,20-06-2025,CUST-0362,Ira Jain,Bhopal,Madhya Pradesh,Website,PROD-013,Fiction Book,Books,1,349,25,349,87.25,261.75,279.2,-17.45,UPI,Shipped,
+ORD-00035,08-02-2025,CUST-0283,Arjun Chopra,Chandigarh,Chandigarh,Website,PROD-015,Resistance Bands,Sports,2,474.05,0,948.1,0,948.1,654.19,293.91,UPI,Delivered,13-02-2025
+ORD-00036,07-06-2025,CUST-0350,Ayaan Singh,Indore,Madhya Pradesh,Mobile App,PROD-006,Cotton T-Shirt,Fashion,3,474.05,15,1422.15,213.32,1208.83,924.4,284.43,Net Banking,Delivered,09-06-2025
+ORD-00037,28-07-2025,CUST-0416,Sai Chopra,Chandigarh,Chandigarh,Website,PROD-010,Coffee Mug,Home & Kitchen,2,249,20,498,99.6,398.4,338.64,59.76,Credit Card,Delivered,04-08-2025
+ORD-00038,20-06-2025,CUST-0360,Vihaan Yadav,Chennai,Tamil Nadu,Website,PROD-013,Fiction Book,Books,4,349,15,1396,209.4,1186.6,1116.8,69.8,Cash on Delivery,Delivered,27-06-2025
+ORD-00039,24-04-2025,CUST-0117,Ayaan Sharma,Chandigarh,Chandigarh,Marketplace,PROD-004,Smart Watch,Electronics,3,2499,5,7497,374.85,0,0,0,Credit Card,Returned,01-05-2025
+ORD-00040,24-07-2025,CUST-0261,Aadhya Jain,Pune,Maharashtra,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,499,0,499,0,0,0,0,UPI,Cancelled,
+ORD-00041,01-03-2025,CUST-0223,Diya Das,Delhi,Delhi,Mobile App,PROD-015,Resistance Bands,Sports,4,499,0,1996,0,1996,1377.24,618.76,Net Banking,Delivered,06-03-2025
+ORD-00042,19-09-2025,CUST-0224,Aarav Mishra,Delhi,Delhi,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,0,0,0,Wallet,Cancelled,
+ORD-00043,10-12-2025,CUST-0064,Neha Joshi,Ghaziabad,Uttar Pradesh,Marketplace,PROD-004,Smart Watch,Electronics,1,2499,0,2499,0,2499,1749.3,749.7,Debit Card,Delivered,16-12-2025
+ORD-00044,08-12-2025,CUST-0341,Aadhya Kumar,Bengaluru,Karnataka,Marketplace,PROD-007,Running Shoes,Fashion,1,2098.95,10,2098.95,209.9,1889.05,1301.35,587.7,Net Banking,Delivered,12-12-2025
+ORD-00045,04-06-2025,CUST-0311,Rahul Das,Hyderabad,Telangana,Mobile App,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Cash on Delivery,Shipped,
+ORD-00046,15-08-2025,CUST-0264,Priya Roy,Ahmedabad,Gujarat,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,5,799,39.95,759.05,567.29,191.76,UPI,Delivered,18-08-2025
+ORD-00047,01-05-2025,CUST-0244,Meera Gupta,Delhi,Delhi,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,15,799,119.85,679.15,567.29,111.86,Cash on Delivery,Delivered,03-05-2025
+ORD-00048,19-11-2025,CUST-0336,Rohan Sharma,Kolkata,West Bengal,Website,PROD-010,Coffee Mug,Home & Kitchen,1,249,10,249,24.9,224.1,169.32,54.78,Cash on Delivery,Delivered,21-11-2025
+ORD-00049,23-04-2025,CUST-0128,Kavya Singh,Delhi,Delhi,Mobile App,PROD-003,USB-C Cable,Electronics,3,299,10,897,89.7,807.3,672.75,134.55,Credit Card,Processing,
+ORD-00050,26-08-2025,CUST-0418,Neha Mishra,Kochi,Kerala,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,10,799,79.9,719.1,567.29,151.81,Net Banking,Shipped,
+ORD-00051,17-08-2025,CUST-0327,Krishna Mishra,Chennai,Tamil Nadu,Mobile App,PROD-015,Resistance Bands,Sports,1,499,15,499,74.85,0,0,0,Wallet,Returned,19-08-2025
+ORD-00052,03-05-2025,CUST-0277,Aditya Patel,Chennai,Tamil Nadu,Website,PROD-005,Laptop Stand,Accessories,1,899,10,899,89.9,809.1,656.27,152.83,Credit Card,Delivered,06-05-2025
+ORD-00053,16-07-2025,CUST-0239,Ira Verma,Kolkata,West Bengal,Website,PROD-012,Notebook Set,Stationery,1,199,0,199,0,199,149.25,49.75,Cash on Delivery,Delivered,21-07-2025
+ORD-00054,19-07-2025,CUST-0195,Myra Sharma,Chandigarh,Chandigarh,Mobile App,PROD-015,Resistance Bands,Sports,2,474.05,20,948.1,189.62,0,0,0,Debit Card,Returned,24-07-2025
+ORD-00055,19-07-2025,CUST-0280,Sneha Roy,Bhopal,Madhya Pradesh,Website,PROD-014,Yoga Mat,Sports,3,1048.95,15,3146.85,472.03,0,0,0,Cash on Delivery,Cancelled,
+ORD-00056,23-04-2025,CUST-0409,Aadhya Kumar,Ahmedabad,Gujarat,Mobile App,PROD-005,Laptop Stand,Accessories,1,899,0,899,0,0,0,0,Credit Card,Cancelled,
+ORD-00057,15-11-2025,CUST-0330,Ira Patel,Ahmedabad,Gujarat,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,418.95,5,418.95,20.95,398,293.26,104.74,Credit Card,Delivered,16-11-2025
+ORD-00058,26-01-2025,CUST-0143,Karan Chopra,Pune,Maharashtra,Mobile App,PROD-005,Laptop Stand,Accessories,1,899,0,899,0,0,0,0,UPI,Returned,30-01-2025
+ORD-00059,29-08-2025,CUST-0036,Karan Verma,Hyderabad,Telangana,Website,PROD-001,Wireless Mouse,Electronics,2,599,0,1198,0,0,0,0,Credit Card,Cancelled,
+ORD-00060,13-04-2025,CUST-0059,Riya Mehta,Jaipur,Rajasthan,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,0,0,0,Wallet,Cancelled,
+ORD-00061,12-05-2025,CUST-0160,Vihaan Saxena,Kochi,Kerala,Website,PROD-013,Fiction Book,Books,1,331.55,10,331.55,33.16,0,0,0,Debit Card,Returned,14-05-2025
+ORD-00062,22-10-2025,CUST-0354,Amit Reddy,Mumbai,Maharashtra,Website,PROD-011,Desk Lamp,Home & Kitchen,3,799,5,2397,119.85,2277.15,1701.87,575.28,Wallet,Processing,
+ORD-00063,04-06-2025,CUST-0273,Ira Malhotra,Kochi,Kerala,Website,PROD-014,Yoga Mat,Sports,2,1048.95,15,2097.9,314.69,1783.21,1384.61,398.6,Net Banking,Delivered,07-06-2025
+ORD-00064,28-11-2025,CUST-0326,Nikhil Nair,Mumbai,Maharashtra,Marketplace,PROD-006,Cotton T-Shirt,Fashion,1,499,5,499,24.95,474.05,324.35,149.7,Credit Card,Shipped,
+ORD-00065,11-08-2025,CUST-0397,Myra Nair,Ghaziabad,Uttar Pradesh,Mobile App,PROD-003,USB-C Cable,Electronics,2,299,20,598,119.6,0,0,0,Wallet,Returned,16-08-2025
+ORD-00066,31-10-2025,CUST-0385,Saanvi Saxena,Chennai,Tamil Nadu,Marketplace,PROD-005,Laptop Stand,Accessories,1,854.05,0,854.05,0,854.05,623.46,230.59,Wallet,Shipped,
+ORD-00067,14-07-2025,CUST-0409,Krishna Das,Jaipur,Rajasthan,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,499,15,499,74.85,424.15,324.35,99.8,Net Banking,Delivered,17-07-2025
+ORD-00068,26-12-2025,CUST-0209,Myra Jain,Mumbai,Maharashtra,Website,PROD-015,Resistance Bands,Sports,1,499,0,499,0,499,344.31,154.69,Wallet,Delivered,01-01-2026
+ORD-00069,01-09-2025,CUST-0208,Rohan Reddy,Mumbai,Maharashtra,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,2,759.05,5,1518.1,75.91,1442.19,1077.85,364.34,Wallet,Delivered,03-09-2025
+ORD-00070,25-10-2025,CUST-0170,Diya Nair,Bhopal,Madhya Pradesh,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,499,10,499,49.9,449.1,324.35,124.75,Debit Card,Processing,
+ORD-00071,09-05-2025,CUST-0391,Rohan Kumar,Bhopal,Madhya Pradesh,Website,PROD-004,Smart Watch,Electronics,1,2374.05,0,2374.05,0,2374.05,1661.84,712.21,Credit Card,Processing,
+ORD-00072,05-09-2025,CUST-0100,Ishaan Reddy,Ghaziabad,Uttar Pradesh,Mobile App,PROD-005,Laptop Stand,Accessories,2,943.95,25,1887.9,471.98,1415.92,1378.17,37.75,Credit Card,Delivered,06-09-2025
+ORD-00073,04-06-2025,CUST-0150,Rohan Patel,Delhi,Delhi,Marketplace,PROD-001,Wireless Mouse,Electronics,2,569.05,0,1138.1,0,1138.1,819.43,318.67,Cash on Delivery,Processing,
+ORD-00074,22-02-2025,CUST-0027,Krishna Kapoor,Jaipur,Rajasthan,Website,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,UPI,Delivered,24-02-2025
+ORD-00075,25-07-2025,CUST-0289,Ishaan Gupta,Bengaluru,Karnataka,Website,PROD-008,Backpack,Fashion,1,1234.05,10,1234.05,123.41,1110.64,826.81,283.83,UPI,Delivered,01-08-2025
+ORD-00076,13-10-2025,CUST-0195,Saanvi Nair,Hyderabad,Telangana,Mobile App,PROD-013,Fiction Book,Books,1,366.45,10,366.45,36.65,0,0,0,Net Banking,Returned,18-10-2025
+ORD-00077,08-08-2025,CUST-0109,Krishna Gupta,Kochi,Kerala,Website,PROD-005,Laptop Stand,Accessories,2,854.05,0,1708.1,0,1708.1,1246.91,461.19,Credit Card,Delivered,14-08-2025
+ORD-00078,30-03-2025,CUST-0241,Ishaan Verma,Bhopal,Madhya Pradesh,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,399,279.3,119.7,Debit Card,Processing,
+ORD-00079,28-12-2025,CUST-0406,Rahul Saxena,Indore,Madhya Pradesh,Marketplace,PROD-005,Laptop Stand,Accessories,2,899,5,1798,89.9,1708.1,1312.54,395.56,Credit Card,Delivered,04-01-2026
+ORD-00080,06-08-2025,CUST-0031,Sai Joshi,Chandigarh,Chandigarh,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,1349.1,1019.32,329.78,Wallet,Delivered,07-08-2025
+ORD-00081,19-10-2025,CUST-0257,Kiara Kapoor,Bhopal,Madhya Pradesh,Mobile App,PROD-015,Resistance Bands,Sports,1,499,0,499,0,499,344.31,154.69,UPI,Shipped,
+ORD-00082,03-11-2025,CUST-0118,Priya Saxena,Chennai,Tamil Nadu,Marketplace,PROD-001,Wireless Mouse,Electronics,3,628.95,15,1886.85,283.03,1603.82,1358.53,245.29,UPI,Delivered,04-11-2025
+ORD-00083,11-12-2025,CUST-0334,Saanvi Iyer,Jaipur,Rajasthan,Website,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,Net Banking,Processing,
+ORD-00084,12-08-2025,CUST-0165,Priya Singh,Pune,Maharashtra,Website,PROD-011,Desk Lamp,Home & Kitchen,3,799,20,2397,479.4,1917.6,1701.87,215.73,Debit Card,Shipped,
+ORD-00085,30-07-2025,CUST-0019,Saanvi Gupta,Chandigarh,Chandigarh,Mobile App,PROD-012,Notebook Set,Stationery,1,199,10,199,19.9,0,0,0,Debit Card,Returned,04-08-2025
+ORD-00086,15-06-2025,CUST-0278,Saanvi Chopra,Chandigarh,Chandigarh,Website,PROD-002,Bluetooth Headphones,Electronics,4,1573.95,5,6295.8,314.79,5981.01,4281.14,1699.87,Credit Card,Delivered,21-06-2025
+ORD-00087,23-09-2025,CUST-0137,Kiara Patel,Kochi,Kerala,Mobile App,PROD-006,Cotton T-Shirt,Fashion,2,499,5,998,49.9,948.1,648.7,299.4,Cash on Delivery,Delivered,25-09-2025
+ORD-00088,24-12-2025,CUST-0082,Ishaan Jain,Kochi,Kerala,Website,PROD-008,Backpack,Fashion,1,1363.95,25,1363.95,340.99,1022.96,913.85,109.11,Net Banking,Delivered,30-12-2025
+ORD-00089,28-07-2025,CUST-0079,Myra Joshi,Jaipur,Rajasthan,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1424.05,15,1424.05,213.61,1210.44,968.35,242.09,Wallet,Delivered,03-08-2025
+ORD-00090,20-05-2025,CUST-0075,Aadhya Mehta,Jaipur,Rajasthan,Marketplace,PROD-007,Running Shoes,Fashion,3,1999,25,5997,1499.25,4497.75,3718.14,779.61,Net Banking,Processing,
+ORD-00091,11-03-2025,CUST-0137,Amit Sharma,Pune,Maharashtra,Mobile App,PROD-014,Yoga Mat,Sports,1,999,15,999,149.85,0,0,0,Wallet,Returned,16-03-2025
+ORD-00092,02-06-2025,CUST-0276,Myra Malhotra,Chandigarh,Chandigarh,Mobile App,PROD-014,Yoga Mat,Sports,2,999,25,1998,499.5,1498.5,1318.68,179.82,Net Banking,Delivered,06-06-2025
+ORD-00093,06-10-2025,CUST-0197,Ayaan Chopra,Bhopal,Madhya Pradesh,Website,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Debit Card,Delivered,11-10-2025
+ORD-00094,31-08-2025,CUST-0258,Riya Das,Jaipur,Rajasthan,Website,PROD-012,Notebook Set,Stationery,3,199,5,597,29.85,567.15,447.75,119.4,Cash on Delivery,Delivered,02-09-2025
+ORD-00095,21-02-2025,CUST-0080,Aditya Kapoor,Kolkata,West Bengal,Mobile App,PROD-009,Water Bottle,Home & Kitchen,3,399,0,1197,0,0,0,0,Debit Card,Returned,27-02-2025
+ORD-00096,16-11-2025,CUST-0274,Aadhya Das,Chandigarh,Chandigarh,Marketplace,PROD-012,Notebook Set,Stationery,1,199,0,199,0,0,0,0,Wallet,Cancelled,
+ORD-00097,07-09-2025,CUST-0148,Ayaan Gupta,Ahmedabad,Gujarat,Mobile App,PROD-014,Yoga Mat,Sports,1,999,10,999,99.9,0,0,0,UPI,Cancelled,
+ORD-00098,21-11-2025,CUST-0167,Sneha Verma,Indore,Madhya Pradesh,Mobile App,PROD-012,Notebook Set,Stationery,3,199,5,597,29.85,567.15,447.75,119.4,Debit Card,Delivered,22-11-2025
+ORD-00099,11-07-2025,CUST-0088,Sai Gupta,Ahmedabad,Gujarat,Marketplace,PROD-007,Running Shoes,Fashion,1,2098.95,10,2098.95,209.9,0,0,0,Cash on Delivery,Returned,13-07-2025
+ORD-00100,14-11-2025,CUST-0236,Krishna Sharma,Hyderabad,Telangana,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,20,799,159.8,639.2,567.29,71.91,Debit Card,Shipped,
+ORD-00101,13-12-2025,CUST-0218,Rohan Iyer,Ghaziabad,Uttar Pradesh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,399,5,399,19.95,379.05,279.3,99.75,Debit Card,Delivered,19-12-2025
+ORD-00102,12-04-2025,CUST-0152,Rohan Joshi,Ghaziabad,Uttar Pradesh,Website,PROD-007,Running Shoes,Fashion,3,1999,0,5997,0,5997,3718.14,2278.86,Wallet,Delivered,17-04-2025
+ORD-00103,22-07-2025,CUST-0382,Myra Joshi,Indore,Madhya Pradesh,Website,PROD-005,Laptop Stand,Accessories,1,854.05,15,854.05,128.11,725.94,623.46,102.48,Net Banking,Processing,
+ORD-00104,30-06-2025,CUST-0331,Vivaan Joshi,Ahmedabad,Gujarat,Mobile App,PROD-004,Smart Watch,Electronics,2,2499,10,4998,499.8,4498.2,3498.6,999.6,UPI,Delivered,06-07-2025
+ORD-00105,24-10-2025,CUST-0213,Sai Mehta,Pune,Maharashtra,Website,PROD-006,Cotton T-Shirt,Fashion,2,499,0,998,0,0,0,0,Net Banking,Cancelled,
+ORD-00106,07-07-2025,CUST-0413,Ishaan Das,Chennai,Tamil Nadu,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,0,0,0,Cash on Delivery,Returned,11-07-2025
+ORD-00107,08-02-2025,CUST-0188,Aditya Yadav,Chandigarh,Chandigarh,Website,PROD-003,USB-C Cable,Electronics,2,299,0,598,0,0,0,0,Debit Card,Returned,13-02-2025
+ORD-00108,02-10-2025,CUST-0056,Priya Reddy,Ghaziabad,Uttar Pradesh,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,1349.1,1019.32,329.78,UPI,Shipped,
+ORD-00109,14-11-2025,CUST-0033,Rahul Nair,Hyderabad,Telangana,Marketplace,PROD-015,Resistance Bands,Sports,4,523.95,0,2095.8,0,0,0,0,Debit Card,Cancelled,
+ORD-00110,29-11-2025,CUST-0050,Ayaan Jain,Chennai,Tamil Nadu,Website,PROD-007,Running Shoes,Fashion,1,1899.05,0,1899.05,0,1899.05,1177.41,721.64,Cash on Delivery,Shipped,
+ORD-00111,21-08-2025,CUST-0381,Neha Patel,Kolkata,West Bengal,Mobile App,PROD-006,Cotton T-Shirt,Fashion,2,523.95,15,1047.9,157.19,890.71,681.14,209.57,Wallet,Processing,
+ORD-00112,20-02-2025,CUST-0190,Reyansh Nair,Delhi,Delhi,Mobile App,PROD-014,Yoga Mat,Sports,1,999,5,999,49.95,0,0,0,Credit Card,Cancelled,
+ORD-00113,05-07-2025,CUST-0098,Vihaan Nair,Delhi,Delhi,Website,PROD-002,Bluetooth Headphones,Electronics,5,1499,5,7495,374.75,7120.25,5096.6,2023.65,Wallet,Shipped,
+ORD-00114,19-04-2025,CUST-0065,Sneha Saxena,Kochi,Kerala,Website,PROD-011,Desk Lamp,Home & Kitchen,2,759.05,25,1518.1,379.52,1138.58,1077.85,60.73,UPI,Delivered,21-04-2025
+ORD-00115,11-10-2025,CUST-0404,Nikhil Roy,Pune,Maharashtra,Website,PROD-004,Smart Watch,Electronics,2,2499,15,4998,749.7,0,0,0,Debit Card,Returned,13-10-2025
+ORD-00116,16-03-2025,CUST-0068,Aarav Malhotra,Ahmedabad,Gujarat,Website,PROD-003,USB-C Cable,Electronics,1,284.05,15,284.05,42.61,0,0,0,Net Banking,Returned,17-03-2025
+ORD-00117,15-06-2025,CUST-0033,Myra Nair,Lucknow,Uttar Pradesh,Mobile App,PROD-001,Wireless Mouse,Electronics,1,599,0,599,0,599,431.28,167.72,Net Banking,Delivered,21-06-2025
+ORD-00118,31-10-2025,CUST-0402,Kavya Mishra,Delhi,Delhi,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1573.95,0,1573.95,0,0,0,0,Cash on Delivery,Cancelled,
+ORD-00119,26-11-2025,CUST-0056,Myra Nair,Kolkata,West Bengal,Website,PROD-001,Wireless Mouse,Electronics,1,599,5,599,29.95,0,0,0,UPI,Cancelled,
+ORD-00120,14-06-2025,CUST-0281,Rohan Das,Ahmedabad,Gujarat,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,261.45,0,261.45,0,261.45,177.79,83.66,Net Banking,Processing,
+ORD-00121,29-09-2025,CUST-0059,Pooja Jain,Kochi,Kerala,Marketplace,PROD-005,Laptop Stand,Accessories,1,854.05,10,854.05,85.41,0,0,0,Credit Card,Cancelled,
+ORD-00122,09-08-2025,CUST-0161,Ira Das,Kolkata,West Bengal,Marketplace,PROD-008,Backpack,Fashion,3,1299,5,3897,194.85,3702.15,2610.99,1091.16,Debit Card,Shipped,
+ORD-00123,11-07-2025,CUST-0222,Vihaan Malhotra,Chandigarh,Chandigarh,Website,PROD-003,USB-C Cable,Electronics,2,284.05,5,568.1,28.41,539.69,426.08,113.61,Net Banking,Delivered,12-07-2025
+ORD-00124,31-01-2025,CUST-0341,Karan Chopra,Kolkata,West Bengal,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,4,236.55,10,946.2,94.62,851.58,643.42,208.16,UPI,Delivered,07-02-2025
+ORD-00125,28-05-2025,CUST-0247,Ayaan Singh,Hyderabad,Telangana,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,261.45,0,261.45,0,261.45,177.79,83.66,Net Banking,Delivered,03-06-2025
+ORD-00126,08-07-2025,CUST-0393,Amit Roy,Chandigarh,Chandigarh,Marketplace,PROD-002,Bluetooth Headphones,Electronics,2,1499,10,2998,299.8,2698.2,2038.64,659.56,Wallet,Processing,
+ORD-00127,26-11-2025,CUST-0360,Karan Joshi,Delhi,Delhi,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,399,20,399,79.8,319.2,279.3,39.9,Debit Card,Delivered,29-11-2025
+ORD-00128,04-01-2025,CUST-0325,Aarav Gupta,Mumbai,Maharashtra,Marketplace,PROD-003,USB-C Cable,Electronics,3,299,10,897,89.7,807.3,672.75,134.55,Net Banking,Delivered,10-01-2025
+ORD-00129,21-04-2025,CUST-0167,Karan Saxena,Chennai,Tamil Nadu,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,0,0,0,UPI,Cancelled,
+ORD-00130,27-01-2025,CUST-0249,Meera Nair,Chennai,Tamil Nadu,Mobile App,PROD-003,USB-C Cable,Electronics,1,284.05,10,284.05,28.41,255.64,213.04,42.6,Debit Card,Shipped,
+ORD-00131,21-04-2025,CUST-0348,Riya Kapoor,Chennai,Tamil Nadu,Marketplace,PROD-013,Fiction Book,Books,1,331.55,0,331.55,0,0,0,0,Wallet,Cancelled,
+ORD-00132,07-06-2025,CUST-0109,Karan Patel,Delhi,Delhi,Mobile App,PROD-001,Wireless Mouse,Electronics,1,569.05,25,569.05,142.26,426.79,409.72,17.07,Debit Card,Delivered,10-06-2025
+ORD-00133,17-06-2025,CUST-0361,Ayaan Mishra,Bengaluru,Karnataka,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,15,1499,224.85,1274.15,1019.32,254.83,Wallet,Shipped,
+ORD-00134,01-07-2025,CUST-0161,Riya Chopra,Delhi,Delhi,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,15,1499,224.85,1274.15,1019.32,254.83,Cash on Delivery,Shipped,
+ORD-00135,30-12-2025,CUST-0317,Saanvi Malhotra,Pune,Maharashtra,Website,PROD-011,Desk Lamp,Home & Kitchen,1,759.05,0,759.05,0,759.05,538.93,220.12,Cash on Delivery,Delivered,06-01-2026
+ORD-00136,24-02-2025,CUST-0382,Ananya Reddy,Kolkata,West Bengal,Mobile App,PROD-004,Smart Watch,Electronics,1,2374.05,5,2374.05,118.7,0,0,0,Credit Card,Returned,27-02-2025
+ORD-00137,09-02-2025,CUST-0180,Neha Patel,Indore,Madhya Pradesh,Website,PROD-009,Water Bottle,Home & Kitchen,2,399,10,798,79.8,0,0,0,UPI,Returned,12-02-2025
+ORD-00138,16-03-2025,CUST-0253,Saanvi Saxena,Bengaluru,Karnataka,Marketplace,PROD-005,Laptop Stand,Accessories,1,854.05,10,854.05,85.41,0,0,0,Cash on Delivery,Returned,22-03-2025
+ORD-00139,15-12-2025,CUST-0162,Arjun Nair,Pune,Maharashtra,Website,PROD-015,Resistance Bands,Sports,3,523.95,10,1571.85,157.19,0,0,0,Cash on Delivery,Returned,21-12-2025
+ORD-00140,15-08-2025,CUST-0038,Ishaan Nair,Pune,Maharashtra,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,759.05,0,759.05,0,759.05,538.93,220.12,UPI,Processing,
+ORD-00141,30-01-2025,CUST-0260,Aadhya Nair,Ghaziabad,Uttar Pradesh,Marketplace,PROD-006,Cotton T-Shirt,Fashion,3,474.05,0,1422.15,0,1422.15,924.4,497.75,Net Banking,Processing,
+ORD-00142,22-01-2025,CUST-0244,Aarohi Patel,Pune,Maharashtra,Website,PROD-008,Backpack,Fashion,3,1299,10,3897,389.7,3507.3,2610.99,896.31,Cash on Delivery,Processing,
+ORD-00143,22-02-2025,CUST-0089,Vivaan Reddy,Lucknow,Uttar Pradesh,Marketplace,PROD-013,Fiction Book,Books,3,331.55,0,994.65,0,0,0,0,Cash on Delivery,Cancelled,
+ORD-00144,13-08-2025,CUST-0210,Karan Das,Indore,Madhya Pradesh,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,399,279.3,119.7,Net Banking,Delivered,17-08-2025
+ORD-00145,27-01-2025,CUST-0348,Aadhya Joshi,Mumbai,Maharashtra,Mobile App,PROD-013,Fiction Book,Books,2,349,0,698,0,698,558.4,139.6,Wallet,Processing,
+ORD-00146,03-12-2025,CUST-0073,Kavya Malhotra,Ghaziabad,Uttar Pradesh,Mobile App,PROD-015,Resistance Bands,Sports,2,474.05,0,948.1,0,0,0,0,Wallet,Cancelled,
+ORD-00147,24-12-2025,CUST-0193,Rahul Das,Chennai,Tamil Nadu,Website,PROD-011,Desk Lamp,Home & Kitchen,1,759.05,10,759.05,75.91,683.14,538.93,144.21,Wallet,Processing,
+ORD-00148,26-12-2025,CUST-0344,Ira Mishra,Mumbai,Maharashtra,Mobile App,PROD-014,Yoga Mat,Sports,4,1048.95,25,4195.8,1048.95,0,0,0,UPI,Cancelled,
+ORD-00149,05-07-2025,CUST-0080,Aditya Joshi,Hyderabad,Telangana,Website,PROD-005,Laptop Stand,Accessories,1,899,0,899,0,899,656.27,242.73,Net Banking,Delivered,07-07-2025
+ORD-00150,04-10-2025,CUST-0068,Meera Yadav,Indore,Madhya Pradesh,Website,PROD-014,Yoga Mat,Sports,2,999,10,1998,199.8,0,0,0,Credit Card,Returned,09-10-2025
+ORD-00151,03-04-2025,CUST-0211,Diya Reddy,Bhopal,Madhya Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,2,999,10,1998,199.8,1798.2,1318.68,479.52,Net Banking,Shipped,
+ORD-00152,26-05-2025,CUST-0402,Myra Mehta,Hyderabad,Telangana,Mobile App,PROD-013,Fiction Book,Books,2,366.45,5,732.9,36.65,696.25,586.32,109.93,Wallet,Delivered,02-06-2025
+ORD-00153,20-10-2025,CUST-0215,Sai Mehta,Lucknow,Uttar Pradesh,Marketplace,PROD-008,Backpack,Fashion,1,1299,0,1299,0,1299,870.33,428.67,Credit Card,Processing,
+ORD-00154,09-05-2025,CUST-0265,Pooja Singh,Indore,Madhya Pradesh,Mobile App,PROD-001,Wireless Mouse,Electronics,2,628.95,20,1257.9,251.58,1006.32,905.69,100.63,UPI,Delivered,15-05-2025
+ORD-00155,24-03-2025,CUST-0231,Nikhil Malhotra,Mumbai,Maharashtra,Website,PROD-005,Laptop Stand,Accessories,1,899,10,899,89.9,809.1,656.27,152.83,Cash on Delivery,Delivered,31-03-2025
+ORD-00156,28-01-2025,CUST-0164,Kavya Singh,Pune,Maharashtra,Marketplace,PROD-007,Running Shoes,Fashion,1,1899.05,0,1899.05,0,1899.05,1177.41,721.64,Wallet,Delivered,29-01-2025
+ORD-00157,21-06-2025,CUST-0389,Rohan Kapoor,Bhopal,Madhya Pradesh,Mobile App,PROD-013,Fiction Book,Books,1,349,0,349,0,0,0,0,Net Banking,Returned,23-06-2025
+ORD-00158,03-01-2025,CUST-0312,Aarohi Chopra,Lucknow,Uttar Pradesh,Website,PROD-015,Resistance Bands,Sports,1,499,0,499,0,0,0,0,Debit Card,Cancelled,
+ORD-00159,02-05-2025,CUST-0256,Meera Jain,Jaipur,Rajasthan,Website,PROD-005,Laptop Stand,Accessories,1,943.95,0,943.95,0,943.95,689.08,254.87,Wallet,Delivered,03-05-2025
+ORD-00160,21-09-2025,CUST-0181,Ayaan Saxena,Delhi,Delhi,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,249,0,249,0,249,169.32,79.68,Credit Card,Processing,
+ORD-00161,07-12-2025,CUST-0260,Sneha Mishra,Lucknow,Uttar Pradesh,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,1,759.05,25,759.05,189.76,569.29,538.93,30.36,UPI,Processing,
+ORD-00162,19-07-2025,CUST-0009,Diya Gupta,Chennai,Tamil Nadu,Mobile App,PROD-014,Yoga Mat,Sports,1,999,10,999,99.9,0,0,0,Credit Card,Cancelled,
+ORD-00163,03-12-2025,CUST-0280,Ananya Kumar,Bengaluru,Karnataka,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,1,799,10,799,79.9,719.1,567.29,151.81,Cash on Delivery,Delivered,06-12-2025
+ORD-00164,23-12-2025,CUST-0019,Ishaan Mehta,Bhopal,Madhya Pradesh,Website,PROD-008,Backpack,Fashion,2,1234.05,15,2468.1,370.21,0,0,0,Credit Card,Returned,27-12-2025
+ORD-00165,22-01-2025,CUST-0386,Rahul Mehta,Jaipur,Rajasthan,Mobile App,PROD-006,Cotton T-Shirt,Fashion,4,523.95,10,2095.8,209.58,1886.22,1362.27,523.95,Debit Card,Delivered,23-01-2025
+ORD-00166,25-01-2025,CUST-0198,Ananya Kumar,Kolkata,West Bengal,Mobile App,PROD-014,Yoga Mat,Sports,2,999,0,1998,0,1998,1318.68,679.32,Wallet,Shipped,
+ORD-00167,12-09-2025,CUST-0221,Meera Kumar,Bhopal,Madhya Pradesh,Marketplace,PROD-006,Cotton T-Shirt,Fashion,4,474.05,10,1896.2,189.62,1706.58,1232.53,474.05,Debit Card,Shipped,
+ORD-00168,14-06-2025,CUST-0368,Ira Kumar,Jaipur,Rajasthan,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,1349.1,1019.32,329.78,Cash on Delivery,Processing,
+ORD-00169,29-06-2025,CUST-0328,Sneha Verma,Ghaziabad,Uttar Pradesh,Website,PROD-008,Backpack,Fashion,1,1299,20,1299,259.8,1039.2,870.33,168.87,Wallet,Shipped,
+ORD-00170,23-11-2025,CUST-0312,Priya Nair,Delhi,Delhi,Website,PROD-007,Running Shoes,Fashion,1,1999,15,1999,299.85,1699.15,1239.38,459.77,Credit Card,Delivered,30-11-2025
+ORD-00171,04-02-2025,CUST-0079,Priya Nair,Ghaziabad,Uttar Pradesh,Mobile App,PROD-004,Smart Watch,Electronics,2,2499,5,4998,249.9,4748.1,3498.6,1249.5,Debit Card,Delivered,09-02-2025
+ORD-00172,16-08-2025,CUST-0143,Ayaan Singh,Kolkata,West Bengal,Website,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,Wallet,Delivered,22-08-2025
+ORD-00173,06-04-2025,CUST-0361,Saanvi Mehta,Chennai,Tamil Nadu,Marketplace,PROD-008,Backpack,Fashion,1,1234.05,20,1234.05,246.81,0,0,0,Debit Card,Returned,09-04-2025
+ORD-00174,22-12-2025,CUST-0089,Nikhil Nair,Chandigarh,Chandigarh,Website,PROD-015,Resistance Bands,Sports,5,499,0,2495,0,2495,1721.55,773.45,Wallet,Delivered,26-12-2025
+ORD-00175,13-06-2025,CUST-0081,Rohan Kumar,Chennai,Tamil Nadu,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,838.95,0,838.95,0,838.95,595.65,243.3,Net Banking,Delivered,20-06-2025
+ORD-00176,25-04-2025,CUST-0185,Kiara Saxena,Kochi,Kerala,Mobile App,PROD-002,Bluetooth Headphones,Electronics,5,1499,15,7495,1124.25,6370.75,5096.6,1274.15,Cash on Delivery,Shipped,
+ORD-00177,10-10-2025,CUST-0369,Myra Mishra,Kolkata,West Bengal,Mobile App,PROD-003,USB-C Cable,Electronics,2,299,0,598,0,0,0,0,Cash on Delivery,Cancelled,
+ORD-00178,22-10-2025,CUST-0177,Arjun Jain,Jaipur,Rajasthan,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1424.05,0,1424.05,0,1424.05,968.35,455.7,Net Banking,Shipped,
+ORD-00179,04-04-2025,CUST-0079,Ishaan Kumar,Chandigarh,Chandigarh,Website,PROD-013,Fiction Book,Books,4,331.55,5,1326.2,66.31,1259.89,1060.96,198.93,Debit Card,Delivered,09-04-2025
+ORD-00180,30-12-2025,CUST-0101,Rahul Jain,Chandigarh,Chandigarh,Mobile App,PROD-004,Smart Watch,Electronics,1,2499,20,2499,499.8,1999.2,1749.3,249.9,Credit Card,Delivered,02-01-2026
+ORD-00181,17-11-2025,CUST-0079,Sai Roy,Ghaziabad,Uttar Pradesh,Marketplace,PROD-005,Laptop Stand,Accessories,2,899,0,1798,0,1798,1312.54,485.46,Net Banking,Processing,
+ORD-00182,22-06-2025,CUST-0395,Riya Iyer,Mumbai,Maharashtra,Marketplace,PROD-014,Yoga Mat,Sports,4,949.05,0,3796.2,0,3796.2,2505.49,1290.71,Credit Card,Delivered,28-06-2025
+ORD-00183,20-10-2025,CUST-0155,Myra Reddy,Chennai,Tamil Nadu,Marketplace,PROD-007,Running Shoes,Fashion,2,2098.95,0,4197.9,0,0,0,0,Cash on Delivery,Cancelled,
+ORD-00184,02-06-2025,CUST-0105,Ananya Roy,Kolkata,West Bengal,Website,PROD-008,Backpack,Fashion,1,1299,0,1299,0,1299,870.33,428.67,Debit Card,Shipped,
+ORD-00185,13-06-2025,CUST-0264,Kiara Singh,Bengaluru,Karnataka,Mobile App,PROD-012,Notebook Set,Stationery,5,199,0,995,0,0,0,0,Credit Card,Returned,16-06-2025
+ORD-00186,27-08-2025,CUST-0316,Ira Reddy,Delhi,Delhi,Website,PROD-002,Bluetooth Headphones,Electronics,1,1424.05,0,1424.05,0,1424.05,968.35,455.7,Debit Card,Delivered,31-08-2025
+ORD-00187,23-10-2025,CUST-0158,Myra Sharma,Lucknow,Uttar Pradesh,Website,PROD-012,Notebook Set,Stationery,1,199,15,199,29.85,169.15,149.25,19.9,Cash on Delivery,Shipped,
+ORD-00188,16-09-2025,CUST-0254,Meera Kapoor,Delhi,Delhi,Mobile App,PROD-008,Backpack,Fashion,4,1299,0,5196,0,5196,3481.32,1714.68,Net Banking,Delivered,19-09-2025
+ORD-00189,05-01-2025,CUST-0207,Diya Verma,Bhopal,Madhya Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,UPI,Delivered,12-01-2025
+ORD-00190,19-10-2025,CUST-0231,Karan Jain,Kolkata,West Bengal,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,379.05,10,379.05,37.91,341.14,265.33,75.81,Net Banking,Processing,
+ORD-00191,15-12-2025,CUST-0286,Diya Patel,Pune,Maharashtra,Website,PROD-010,Coffee Mug,Home & Kitchen,1,249,25,249,62.25,0,0,0,Net Banking,Returned,18-12-2025
+ORD-00192,18-09-2025,CUST-0243,Aarohi Nair,Bhopal,Madhya Pradesh,Website,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Net Banking,Delivered,25-09-2025
+ORD-00193,21-09-2025,CUST-0379,Amit Joshi,Kolkata,West Bengal,Marketplace,PROD-003,USB-C Cable,Electronics,1,299,10,299,29.9,269.1,224.25,44.85,Debit Card,Processing,
+ORD-00194,17-09-2025,CUST-0189,Ananya Singh,Chennai,Tamil Nadu,Mobile App,PROD-014,Yoga Mat,Sports,1,1048.95,5,1048.95,52.45,996.5,692.31,304.19,Net Banking,Shipped,
+ORD-00195,07-06-2025,CUST-0336,Sneha Saxena,Ghaziabad,Uttar Pradesh,Marketplace,PROD-013,Fiction Book,Books,3,331.55,20,994.65,198.93,795.72,795.72,0,Credit Card,Shipped,
+ORD-00196,27-01-2025,CUST-0076,Amit Reddy,Kochi,Kerala,Website,PROD-010,Coffee Mug,Home & Kitchen,1,261.45,10,261.45,26.14,0,0,0,Net Banking,Returned,31-01-2025
+ORD-00197,25-12-2025,CUST-0211,Aarohi Roy,Bengaluru,Karnataka,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,5,1499,74.95,1424.05,1019.32,404.73,Wallet,Shipped,
+ORD-00198,01-02-2025,CUST-0193,Ananya Kumar,Ahmedabad,Gujarat,Mobile App,PROD-012,Notebook Set,Stationery,1,199,0,199,0,199,149.25,49.75,Net Banking,Shipped,
+ORD-00199,25-06-2025,CUST-0127,Krishna Jain,Ghaziabad,Uttar Pradesh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,399,15,399,59.85,339.15,279.3,59.85,Credit Card,Shipped,
+ORD-00200,02-06-2025,CUST-0287,Kavya Iyer,Pune,Maharashtra,Mobile App,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,UPI,Shipped,
+ORD-00201,21-10-2025,CUST-0412,Arjun Joshi,Chandigarh,Chandigarh,Website,PROD-011,Desk Lamp,Home & Kitchen,1,799,20,799,159.8,639.2,567.29,71.91,Debit Card,Delivered,28-10-2025
+ORD-00202,10-02-2025,CUST-0276,Krishna Jain,Hyderabad,Telangana,Marketplace,PROD-006,Cotton T-Shirt,Fashion,4,499,10,1996,199.6,1796.4,1297.4,499,Debit Card,Delivered,17-02-2025
+ORD-00203,12-03-2025,CUST-0272,Ayaan Reddy,Delhi,Delhi,Website,PROD-002,Bluetooth Headphones,Electronics,2,1499,10,2998,299.8,0,0,0,UPI,Cancelled,
+ORD-00204,31-07-2025,CUST-0081,Ira Kapoor,Delhi,Delhi,Mobile App,PROD-006,Cotton T-Shirt,Fashion,2,499,0,998,0,998,648.7,349.3,Wallet,Processing,
+ORD-00205,13-04-2025,CUST-0334,Riya Reddy,Indore,Madhya Pradesh,Marketplace,PROD-013,Fiction Book,Books,4,331.55,0,1326.2,0,0,0,0,Wallet,Returned,14-04-2025
+ORD-00206,20-01-2025,CUST-0204,Sneha Kapoor,Indore,Madhya Pradesh,Website,PROD-015,Resistance Bands,Sports,4,499,5,1996,99.8,1896.2,1377.24,518.96,Wallet,Delivered,27-01-2025
+ORD-00207,29-05-2025,CUST-0233,Rahul Jain,Mumbai,Maharashtra,Marketplace,PROD-015,Resistance Bands,Sports,1,523.95,0,523.95,0,523.95,361.53,162.42,Cash on Delivery,Delivered,01-06-2025
+ORD-00208,10-03-2025,CUST-0235,Rahul Iyer,Pune,Maharashtra,Marketplace,PROD-014,Yoga Mat,Sports,1,949.05,0,949.05,0,949.05,626.37,322.68,Credit Card,Delivered,16-03-2025
+ORD-00209,08-01-2025,CUST-0328,Nikhil Yadav,Bengaluru,Karnataka,Mobile App,PROD-012,Notebook Set,Stationery,1,199,0,199,0,199,149.25,49.75,Net Banking,Processing,
+ORD-00210,17-06-2025,CUST-0004,Krishna Yadav,Jaipur,Rajasthan,Website,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,Cash on Delivery,Delivered,19-06-2025
+ORD-00211,17-05-2025,CUST-0185,Rohan Reddy,Chennai,Tamil Nadu,Website,PROD-006,Cotton T-Shirt,Fashion,1,474.05,15,474.05,71.11,0,0,0,Wallet,Cancelled,
+ORD-00212,02-03-2025,CUST-0395,Ishaan Singh,Indore,Madhya Pradesh,Marketplace,PROD-008,Backpack,Fashion,1,1363.95,5,1363.95,68.2,0,0,0,Debit Card,Cancelled,
+ORD-00213,08-07-2025,CUST-0192,Ira Jain,Bengaluru,Karnataka,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,249,20,249,49.8,199.2,169.32,29.88,Net Banking,Shipped,
+ORD-00214,07-12-2025,CUST-0270,Saanvi Mishra,Chandigarh,Chandigarh,Marketplace,PROD-014,Yoga Mat,Sports,1,1048.95,0,1048.95,0,0,0,0,Debit Card,Returned,08-12-2025
+ORD-00215,09-02-2025,CUST-0104,Riya Jain,Indore,Madhya Pradesh,Website,PROD-015,Resistance Bands,Sports,2,523.95,0,1047.9,0,1047.9,723.05,324.85,Credit Card,Processing,
+ORD-00216,17-06-2025,CUST-0251,Aditya Mishra,Bhopal,Madhya Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,UPI,Processing,
+ORD-00217,21-08-2025,CUST-0371,Aarav Yadav,Lucknow,Uttar Pradesh,Mobile App,PROD-003,USB-C Cable,Electronics,1,284.05,5,284.05,14.2,269.85,213.04,56.81,UPI,Shipped,
+ORD-00218,22-04-2025,CUST-0242,Vivaan Joshi,Lucknow,Uttar Pradesh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,5,236.55,11.83,224.72,160.85,63.87,Credit Card,Delivered,23-04-2025
+ORD-00219,11-03-2025,CUST-0194,Aadhya Gupta,Pune,Maharashtra,Marketplace,PROD-013,Fiction Book,Books,2,349,15,698,104.7,593.3,558.4,34.9,Wallet,Shipped,
+ORD-00220,04-10-2025,CUST-0066,Neha Reddy,Lucknow,Uttar Pradesh,Website,PROD-003,USB-C Cable,Electronics,2,299,0,598,0,598,448.5,149.5,UPI,Shipped,
+ORD-00221,02-06-2025,CUST-0127,Saanvi Malhotra,Kolkata,West Bengal,Website,PROD-008,Backpack,Fashion,2,1363.95,10,2727.9,272.79,0,0,0,Debit Card,Returned,04-06-2025
+ORD-00222,07-04-2025,CUST-0215,Meera Sharma,Kochi,Kerala,Website,PROD-015,Resistance Bands,Sports,3,474.05,15,1422.15,213.32,0,0,0,Credit Card,Cancelled,
+ORD-00223,04-02-2025,CUST-0023,Aadhya Nair,Hyderabad,Telangana,Website,PROD-002,Bluetooth Headphones,Electronics,2,1424.05,5,2848.1,142.41,0,0,0,Net Banking,Cancelled,
+ORD-00224,22-04-2025,CUST-0375,Riya Das,Chennai,Tamil Nadu,Marketplace,PROD-013,Fiction Book,Books,3,366.45,0,1099.35,0,1099.35,879.48,219.87,Net Banking,Delivered,29-04-2025
+ORD-00225,11-12-2025,CUST-0114,Ira Joshi,Ahmedabad,Gujarat,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,UPI,Processing,
+ORD-00226,13-10-2025,CUST-0177,Rahul Yadav,Lucknow,Uttar Pradesh,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,3,249,20,747,149.4,597.6,507.96,89.64,Debit Card,Shipped,
+ORD-00227,23-12-2025,CUST-0243,Ayaan Reddy,Kochi,Kerala,Mobile App,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Wallet,Processing,
+ORD-00228,15-03-2025,CUST-0272,Arjun Yadav,Kolkata,West Bengal,Website,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,Debit Card,Processing,
+ORD-00229,15-04-2025,CUST-0371,Amit Mehta,Mumbai,Maharashtra,Website,PROD-006,Cotton T-Shirt,Fashion,2,499,20,998,199.6,798.4,648.7,149.7,Debit Card,Processing,
+ORD-00230,13-07-2025,CUST-0301,Neha Jain,Hyderabad,Telangana,Website,PROD-011,Desk Lamp,Home & Kitchen,2,759.05,0,1518.1,0,0,0,0,Cash on Delivery,Returned,20-07-2025
+ORD-00231,17-04-2025,CUST-0061,Neha Kapoor,Hyderabad,Telangana,Website,PROD-014,Yoga Mat,Sports,3,949.05,0,2847.15,0,2847.15,1879.12,968.03,Wallet,Delivered,23-04-2025
+ORD-00232,06-11-2025,CUST-0195,Saanvi Jain,Pune,Maharashtra,Marketplace,PROD-012,Notebook Set,Stationery,1,208.95,20,208.95,41.79,0,0,0,Debit Card,Returned,09-11-2025
+ORD-00233,07-06-2025,CUST-0241,Karan Das,Mumbai,Maharashtra,Website,PROD-005,Laptop Stand,Accessories,1,899,20,899,179.8,0,0,0,Debit Card,Returned,13-06-2025
+ORD-00234,10-06-2025,CUST-0300,Riya Chopra,Delhi,Delhi,Mobile App,PROD-007,Running Shoes,Fashion,1,1999,15,1999,299.85,1699.15,1239.38,459.77,Credit Card,Delivered,15-06-2025
+ORD-00235,11-04-2025,CUST-0336,Priya Das,Jaipur,Rajasthan,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,499,10,499,49.9,449.1,324.35,124.75,Cash on Delivery,Processing,
+ORD-00236,25-11-2025,CUST-0280,Myra Kumar,Bengaluru,Karnataka,Marketplace,PROD-012,Notebook Set,Stationery,1,199,0,199,0,199,149.25,49.75,Wallet,Delivered,01-12-2025
+ORD-00237,31-01-2025,CUST-0071,Amit Reddy,Kochi,Kerala,Website,PROD-009,Water Bottle,Home & Kitchen,1,379.05,15,379.05,56.86,322.19,265.33,56.86,Wallet,Delivered,04-02-2025
+ORD-00238,19-03-2025,CUST-0342,Kavya Roy,Ghaziabad,Uttar Pradesh,Mobile App,PROD-001,Wireless Mouse,Electronics,1,569.05,5,569.05,28.45,0,0,0,Wallet,Cancelled,
+ORD-00239,07-09-2025,CUST-0370,Krishna Jain,Delhi,Delhi,Mobile App,PROD-001,Wireless Mouse,Electronics,1,569.05,10,569.05,56.91,512.14,409.72,102.42,UPI,Processing,
+ORD-00240,15-09-2025,CUST-0077,Ayaan Mehta,Mumbai,Maharashtra,Marketplace,PROD-014,Yoga Mat,Sports,2,999,5,1998,99.9,1898.1,1318.68,579.42,Net Banking,Delivered,20-09-2025
+ORD-00241,10-05-2025,CUST-0290,Ayaan Reddy,Pune,Maharashtra,Mobile App,PROD-014,Yoga Mat,Sports,1,949.05,15,949.05,142.36,806.69,626.37,180.32,Wallet,Shipped,
+ORD-00242,11-02-2025,CUST-0194,Kiara Kapoor,Mumbai,Maharashtra,Website,PROD-011,Desk Lamp,Home & Kitchen,5,759.05,10,3795.25,379.52,3415.73,2694.63,721.1,Wallet,Shipped,
+ORD-00243,05-01-2025,CUST-0290,Pooja Singh,Ahmedabad,Gujarat,Marketplace,PROD-012,Notebook Set,Stationery,1,199,5,199,9.95,0,0,0,UPI,Returned,08-01-2025
+ORD-00244,28-04-2025,CUST-0039,Priya Iyer,Jaipur,Rajasthan,Marketplace,PROD-004,Smart Watch,Electronics,3,2623.95,10,7871.85,787.18,7084.67,5510.3,1574.37,Net Banking,Delivered,29-04-2025
+ORD-00245,03-12-2025,CUST-0074,Karan Yadav,Hyderabad,Telangana,Website,PROD-001,Wireless Mouse,Electronics,1,569.05,15,569.05,85.36,483.69,409.72,73.97,Debit Card,Processing,
+ORD-00246,25-03-2025,CUST-0170,Aadhya Patel,Ahmedabad,Gujarat,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,249,15,249,37.35,211.65,169.32,42.33,Wallet,Processing,
+ORD-00247,10-02-2025,CUST-0039,Ananya Roy,Kolkata,West Bengal,Marketplace,PROD-009,Water Bottle,Home & Kitchen,2,379.05,0,758.1,0,758.1,530.67,227.43,Net Banking,Delivered,17-02-2025
+ORD-00248,23-07-2025,CUST-0284,Aadhya Chopra,Jaipur,Rajasthan,Website,PROD-013,Fiction Book,Books,1,349,10,349,34.9,314.1,279.2,34.9,Wallet,Delivered,26-07-2025
+ORD-00249,27-10-2025,CUST-0038,Aditya Iyer,Kochi,Kerala,Website,PROD-011,Desk Lamp,Home & Kitchen,1,799,15,799,119.85,679.15,567.29,111.86,Cash on Delivery,Delivered,02-11-2025
+ORD-00250,31-12-2025,CUST-0003,Ishaan Nair,Pune,Maharashtra,Mobile App,PROD-013,Fiction Book,Books,2,349,15,698,104.7,593.3,558.4,34.9,Debit Card,Delivered,01-01-2026
+ORD-00251,22-02-2025,CUST-0209,Vihaan Sharma,Lucknow,Uttar Pradesh,Website,PROD-003,USB-C Cable,Electronics,1,313.95,5,313.95,15.7,298.25,235.46,62.79,Debit Card,Processing,
+ORD-00252,11-10-2025,CUST-0199,Karan Gupta,Delhi,Delhi,Marketplace,PROD-002,Bluetooth Headphones,Electronics,2,1499,15,2998,449.7,2548.3,2038.64,509.66,Net Banking,Delivered,15-10-2025
+ORD-00253,05-05-2025,CUST-0138,Myra Patel,Bengaluru,Karnataka,Website,PROD-010,Coffee Mug,Home & Kitchen,1,249,10,249,24.9,224.1,169.32,54.78,Credit Card,Delivered,08-05-2025
+ORD-00254,11-08-2025,CUST-0370,Rahul Kapoor,Pune,Maharashtra,Marketplace,PROD-005,Laptop Stand,Accessories,1,854.05,5,854.05,42.7,811.35,623.46,187.89,Net Banking,Delivered,13-08-2025
+ORD-00255,11-04-2025,CUST-0195,Sneha Das,Pune,Maharashtra,Mobile App,PROD-008,Backpack,Fashion,1,1299,0,1299,0,0,0,0,Debit Card,Returned,16-04-2025
+ORD-00256,09-08-2025,CUST-0309,Rohan Mehta,Bengaluru,Karnataka,Mobile App,PROD-014,Yoga Mat,Sports,3,1048.95,10,3146.85,314.69,2832.16,2076.92,755.24,Debit Card,Delivered,12-08-2025
+ORD-00257,01-04-2025,CUST-0167,Aadhya Iyer,Ghaziabad,Uttar Pradesh,Mobile App,PROD-007,Running Shoes,Fashion,4,1999,0,7996,0,0,0,0,Debit Card,Returned,03-04-2025
+ORD-00258,28-02-2025,CUST-0394,Kiara Sharma,Bengaluru,Karnataka,Marketplace,PROD-015,Resistance Bands,Sports,2,523.95,10,1047.9,104.79,0,0,0,Cash on Delivery,Cancelled,
+ORD-00259,29-12-2025,CUST-0408,Ira Kapoor,Chandigarh,Chandigarh,Website,PROD-004,Smart Watch,Electronics,1,2374.05,0,2374.05,0,0,0,0,Wallet,Returned,05-01-2026
+ORD-00260,05-06-2025,CUST-0230,Meera Kapoor,Kochi,Kerala,Marketplace,PROD-004,Smart Watch,Electronics,1,2499,0,2499,0,2499,1749.3,749.7,Cash on Delivery,Shipped,
+ORD-00261,01-10-2025,CUST-0185,Rohan Jain,Lucknow,Uttar Pradesh,Marketplace,PROD-009,Water Bottle,Home & Kitchen,4,399,15,1596,239.4,1356.6,1117.2,239.4,Wallet,Delivered,08-10-2025
+ORD-00262,13-02-2025,CUST-0314,Vivaan Saxena,Bengaluru,Karnataka,Marketplace,PROD-002,Bluetooth Headphones,Electronics,2,1499,10,2998,299.8,0,0,0,Wallet,Cancelled,
+ORD-00263,28-11-2025,CUST-0133,Ayaan Mishra,Mumbai,Maharashtra,Marketplace,PROD-007,Running Shoes,Fashion,4,1999,0,7996,0,7996,4957.52,3038.48,Net Banking,Delivered,29-11-2025
+ORD-00264,13-10-2025,CUST-0354,Aarohi Patel,Kolkata,West Bengal,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,2,249,0,498,0,498,338.64,159.36,UPI,Shipped,
+ORD-00265,05-09-2025,CUST-0073,Diya Joshi,Mumbai,Maharashtra,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1424.05,20,1424.05,284.81,0,0,0,Cash on Delivery,Returned,11-09-2025
+ORD-00266,16-04-2025,CUST-0232,Ananya Gupta,Bhopal,Madhya Pradesh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,399,5,399,19.95,0,0,0,UPI,Cancelled,
+ORD-00267,30-12-2025,CUST-0380,Ayaan Mishra,Ahmedabad,Gujarat,Website,PROD-002,Bluetooth Headphones,Electronics,1,1424.05,0,1424.05,0,0,0,0,Net Banking,Returned,01-01-2026
+ORD-00268,23-03-2025,CUST-0096,Rahul Chopra,Kochi,Kerala,Mobile App,PROD-006,Cotton T-Shirt,Fashion,2,499,20,998,199.6,798.4,648.7,149.7,UPI,Shipped,
+ORD-00269,11-11-2025,CUST-0110,Reyansh Iyer,Delhi,Delhi,Marketplace,PROD-015,Resistance Bands,Sports,1,499,10,499,49.9,0,0,0,UPI,Cancelled,
+ORD-00270,23-10-2025,CUST-0059,Krishna Kapoor,Pune,Maharashtra,Marketplace,PROD-002,Bluetooth Headphones,Electronics,2,1499,10,2998,299.8,2698.2,2038.64,659.56,Wallet,Delivered,27-10-2025
+ORD-00271,10-06-2025,CUST-0235,Meera Kumar,Pune,Maharashtra,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,5,236.55,11.83,224.72,160.85,63.87,Wallet,Delivered,17-06-2025
+ORD-00272,02-06-2025,CUST-0157,Vihaan Kumar,Pune,Maharashtra,Mobile App,PROD-015,Resistance Bands,Sports,2,499,0,998,0,998,688.62,309.38,Wallet,Delivered,04-06-2025
+ORD-00273,14-03-2025,CUST-0250,Rahul Jain,Kolkata,West Bengal,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,418.95,10,418.95,41.9,377.05,293.26,83.79,Wallet,Shipped,
+ORD-00274,30-03-2025,CUST-0318,Vivaan Malhotra,Pune,Maharashtra,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,0,0,0,Cash on Delivery,Returned,03-04-2025
+ORD-00275,11-03-2025,CUST-0351,Myra Chopra,Ahmedabad,Gujarat,Marketplace,PROD-004,Smart Watch,Electronics,3,2623.95,20,7871.85,1574.37,6297.48,5510.3,787.18,Cash on Delivery,Shipped,
+ORD-00276,08-09-2025,CUST-0116,Kiara Joshi,Chennai,Tamil Nadu,Website,PROD-003,USB-C Cable,Electronics,1,299,0,299,0,299,224.25,74.75,Cash on Delivery,Delivered,11-09-2025
+ORD-00277,17-10-2025,CUST-0059,Krishna Jain,Mumbai,Maharashtra,Mobile App,PROD-012,Notebook Set,Stationery,2,208.95,5,417.9,20.89,397.01,313.42,83.59,Net Banking,Processing,
+ORD-00278,22-01-2025,CUST-0335,Karan Reddy,Mumbai,Maharashtra,Mobile App,PROD-013,Fiction Book,Books,2,349,10,698,69.8,0,0,0,UPI,Cancelled,
+ORD-00279,19-08-2025,CUST-0416,Ayaan Mehta,Chandigarh,Chandigarh,Marketplace,PROD-005,Laptop Stand,Accessories,1,899,15,899,134.85,764.15,656.27,107.88,Net Banking,Delivered,26-08-2025
+ORD-00280,19-12-2025,CUST-0072,Sneha Mehta,Bengaluru,Karnataka,Website,PROD-006,Cotton T-Shirt,Fashion,3,499,10,1497,149.7,1347.3,973.05,374.25,UPI,Processing,
+ORD-00281,19-10-2025,CUST-0150,Ishaan Saxena,Pune,Maharashtra,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,499,10,499,49.9,0,0,0,Net Banking,Cancelled,
+ORD-00282,14-12-2025,CUST-0336,Arjun Patel,Indore,Madhya Pradesh,Website,PROD-014,Yoga Mat,Sports,1,999,20,999,199.8,799.2,659.34,139.86,Credit Card,Delivered,17-12-2025
+ORD-00283,31-12-2025,CUST-0324,Krishna Chopra,Jaipur,Rajasthan,Mobile App,PROD-006,Cotton T-Shirt,Fashion,3,499,15,1497,224.55,1272.45,973.05,299.4,Cash on Delivery,Delivered,05-01-2026
+ORD-00284,08-02-2025,CUST-0143,Rohan Malhotra,Lucknow,Uttar Pradesh,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,2,799,15,1598,239.7,0,0,0,Cash on Delivery,Cancelled,
+ORD-00285,17-06-2025,CUST-0033,Sneha Jain,Bhopal,Madhya Pradesh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,15,236.55,35.48,201.07,160.85,40.22,Credit Card,Shipped,
+ORD-00286,08-08-2025,CUST-0296,Arjun Saxena,Pune,Maharashtra,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,Debit Card,Processing,
+ORD-00287,16-12-2025,CUST-0081,Saanvi Nair,Delhi,Delhi,Website,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,Cash on Delivery,Delivered,23-12-2025
+ORD-00288,14-04-2025,CUST-0048,Rahul Malhotra,Bengaluru,Karnataka,Mobile App,PROD-012,Notebook Set,Stationery,3,199,20,597,119.4,0,0,0,UPI,Returned,17-04-2025
+ORD-00289,10-07-2025,CUST-0359,Karan Reddy,Ahmedabad,Gujarat,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,3,799,0,2397,0,2397,1701.87,695.13,Wallet,Delivered,16-07-2025
+ORD-00290,16-02-2025,CUST-0116,Aarohi Nair,Bengaluru,Karnataka,Website,PROD-012,Notebook Set,Stationery,1,189.05,0,189.05,0,189.05,141.79,47.26,UPI,Processing,
+ORD-00291,23-12-2025,CUST-0037,Ayaan Yadav,Bhopal,Madhya Pradesh,Website,PROD-006,Cotton T-Shirt,Fashion,3,499,25,1497,374.25,1122.75,973.05,149.7,Wallet,Delivered,27-12-2025
+ORD-00292,22-02-2025,CUST-0386,Pooja Patel,Kolkata,West Bengal,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,20,1499,299.8,0,0,0,Wallet,Returned,01-03-2025
+ORD-00293,15-03-2025,CUST-0110,Rahul Patel,Jaipur,Rajasthan,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,Net Banking,Delivered,21-03-2025
+ORD-00294,18-12-2025,CUST-0302,Neha Yadav,Bengaluru,Karnataka,Mobile App,PROD-008,Backpack,Fashion,3,1234.05,0,3702.15,0,0,0,0,Cash on Delivery,Returned,19-12-2025
+ORD-00295,11-06-2025,CUST-0308,Meera Roy,Hyderabad,Telangana,Mobile App,PROD-013,Fiction Book,Books,1,331.55,0,331.55,0,331.55,265.24,66.31,Wallet,Processing,
+ORD-00296,14-01-2025,CUST-0261,Reyansh Yadav,Lucknow,Uttar Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,3,999,20,2997,599.4,2397.6,1978.02,419.58,Wallet,Processing,
+ORD-00297,28-01-2025,CUST-0256,Rahul Roy,Kolkata,West Bengal,Website,PROD-013,Fiction Book,Books,3,349,20,1047,209.4,837.6,837.6,0,Net Banking,Delivered,30-01-2025
+ORD-00298,07-01-2025,CUST-0350,Sai Kapoor,Kolkata,West Bengal,Website,PROD-006,Cotton T-Shirt,Fashion,4,523.95,0,2095.8,0,2095.8,1362.27,733.53,UPI,Delivered,12-01-2025
+ORD-00299,28-10-2025,CUST-0147,Rahul Mishra,Kochi,Kerala,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1424.05,0,1424.05,0,1424.05,968.35,455.7,Cash on Delivery,Shipped,
+ORD-00300,26-12-2025,CUST-0159,Aditya Mishra,Bengaluru,Karnataka,Website,PROD-007,Running Shoes,Fashion,1,2098.95,10,2098.95,209.9,1889.05,1301.35,587.7,Credit Card,Delivered,27-12-2025
+ORD-00301,02-10-2025,CUST-0224,Neha Reddy,Chennai,Tamil Nadu,Website,PROD-006,Cotton T-Shirt,Fashion,1,474.05,10,474.05,47.41,0,0,0,Credit Card,Cancelled,
+ORD-00302,14-02-2025,CUST-0380,Priya Kumar,Delhi,Delhi,Website,PROD-015,Resistance Bands,Sports,1,523.95,5,523.95,26.2,497.75,361.53,136.22,UPI,Delivered,20-02-2025
+ORD-00303,29-12-2025,CUST-0401,Amit Iyer,Lucknow,Uttar Pradesh,Website,PROD-003,USB-C Cable,Electronics,2,299,0,598,0,598,448.5,149.5,Debit Card,Processing,
+ORD-00304,06-03-2025,CUST-0414,Ira Iyer,Kochi,Kerala,Marketplace,PROD-012,Notebook Set,Stationery,2,189.05,0,378.1,0,378.1,283.58,94.52,UPI,Delivered,09-03-2025
+ORD-00305,15-05-2025,CUST-0185,Vivaan Kapoor,Jaipur,Rajasthan,Marketplace,PROD-012,Notebook Set,Stationery,4,199,10,796,79.6,716.4,597,119.4,Credit Card,Processing,
+ORD-00306,08-07-2025,CUST-0060,Ayaan Mishra,Ahmedabad,Gujarat,Website,PROD-003,USB-C Cable,Electronics,1,313.95,0,313.95,0,0,0,0,UPI,Cancelled,
+ORD-00307,07-01-2025,CUST-0284,Sneha Chopra,Bengaluru,Karnataka,Website,PROD-004,Smart Watch,Electronics,1,2499,5,2499,124.95,0,0,0,Debit Card,Returned,08-01-2025
+ORD-00308,08-05-2025,CUST-0258,Priya Verma,Ghaziabad,Uttar Pradesh,Website,PROD-007,Running Shoes,Fashion,3,1899.05,0,5697.15,0,5697.15,3532.23,2164.92,Credit Card,Delivered,09-05-2025
+ORD-00309,22-09-2025,CUST-0160,Ananya Gupta,Chandigarh,Chandigarh,Marketplace,PROD-001,Wireless Mouse,Electronics,4,599,0,2396,0,2396,1725.12,670.88,Cash on Delivery,Delivered,29-09-2025
+ORD-00310,05-01-2025,CUST-0125,Saanvi Malhotra,Bhopal,Madhya Pradesh,Marketplace,PROD-006,Cotton T-Shirt,Fashion,1,499,10,499,49.9,449.1,324.35,124.75,Cash on Delivery,Processing,
+ORD-00311,11-04-2025,CUST-0013,Ayaan Jain,Bengaluru,Karnataka,Mobile App,PROD-012,Notebook Set,Stationery,3,199,15,597,89.55,507.45,447.75,59.7,Wallet,Delivered,15-04-2025
+ORD-00312,22-12-2025,CUST-0373,Ishaan Singh,Chandigarh,Chandigarh,Website,PROD-015,Resistance Bands,Sports,1,499,0,499,0,0,0,0,Net Banking,Cancelled,
+ORD-00313,02-05-2025,CUST-0023,Kavya Reddy,Bhopal,Madhya Pradesh,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Cash on Delivery,Delivered,03-05-2025
+ORD-00314,25-12-2025,CUST-0069,Rahul Yadav,Ghaziabad,Uttar Pradesh,Website,PROD-015,Resistance Bands,Sports,1,474.05,25,474.05,118.51,355.54,327.09,28.45,Net Banking,Delivered,30-12-2025
+ORD-00315,18-10-2025,CUST-0162,Kavya Yadav,Chennai,Tamil Nadu,Marketplace,PROD-001,Wireless Mouse,Electronics,1,599,20,599,119.8,479.2,431.28,47.92,Wallet,Delivered,25-10-2025
+ORD-00316,17-06-2025,CUST-0300,Vihaan Patel,Bengaluru,Karnataka,Website,PROD-006,Cotton T-Shirt,Fashion,1,499,0,499,0,0,0,0,Credit Card,Returned,24-06-2025
+ORD-00317,19-08-2025,CUST-0158,Saanvi Iyer,Kochi,Kerala,Website,PROD-008,Backpack,Fashion,1,1299,0,1299,0,1299,870.33,428.67,UPI,Delivered,23-08-2025
+ORD-00318,22-03-2025,CUST-0168,Arjun Gupta,Delhi,Delhi,Marketplace,PROD-013,Fiction Book,Books,2,366.45,15,732.9,109.94,622.96,586.32,36.64,Credit Card,Delivered,29-03-2025
+ORD-00319,02-07-2025,CUST-0208,Pooja Nair,Chandigarh,Chandigarh,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,10,1999,199.9,1799.1,1239.38,559.72,Wallet,Delivered,03-07-2025
+ORD-00320,09-10-2025,CUST-0400,Ayaan Patel,Mumbai,Maharashtra,Website,PROD-004,Smart Watch,Electronics,1,2499,0,2499,0,2499,1749.3,749.7,Cash on Delivery,Delivered,10-10-2025
+ORD-00321,10-07-2025,CUST-0039,Aarav Gupta,Ghaziabad,Uttar Pradesh,Website,PROD-011,Desk Lamp,Home & Kitchen,2,838.95,10,1677.9,167.79,1510.11,1191.31,318.8,Wallet,Delivered,17-07-2025
+ORD-00322,16-08-2025,CUST-0026,Sai Saxena,Mumbai,Maharashtra,Mobile App,PROD-013,Fiction Book,Books,1,349,20,349,69.8,279.2,279.2,0,Wallet,Delivered,20-08-2025
+ORD-00323,22-07-2025,CUST-0141,Krishna Nair,Pune,Maharashtra,Website,PROD-008,Backpack,Fashion,1,1299,10,1299,129.9,1169.1,870.33,298.77,UPI,Delivered,24-07-2025
+ORD-00324,11-11-2025,CUST-0246,Vivaan Gupta,Kolkata,West Bengal,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,2,249,10,498,49.8,448.2,338.64,109.56,Cash on Delivery,Processing,
+ORD-00325,12-03-2025,CUST-0411,Kiara Sharma,Hyderabad,Telangana,Mobile App,PROD-007,Running Shoes,Fashion,1,2098.95,20,2098.95,419.79,0,0,0,Wallet,Cancelled,
+ORD-00326,03-07-2025,CUST-0139,Sai Sharma,Lucknow,Uttar Pradesh,Mobile App,PROD-008,Backpack,Fashion,1,1363.95,5,1363.95,68.2,1295.75,913.85,381.9,Net Banking,Delivered,07-07-2025
+ORD-00327,23-04-2025,CUST-0184,Karan Saxena,Kochi,Kerala,Website,PROD-001,Wireless Mouse,Electronics,3,569.05,15,1707.15,256.07,1451.08,1229.15,221.93,Credit Card,Shipped,
+ORD-00328,21-02-2025,CUST-0409,Aadhya Malhotra,Kochi,Kerala,Website,PROD-004,Smart Watch,Electronics,2,2374.05,0,4748.1,0,4748.1,3323.67,1424.43,Credit Card,Delivered,26-02-2025
+ORD-00329,02-05-2025,CUST-0015,Rohan Malhotra,Indore,Madhya Pradesh,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,249,15,249,37.35,211.65,169.32,42.33,Net Banking,Processing,
+ORD-00330,14-03-2025,CUST-0252,Vivaan Gupta,Lucknow,Uttar Pradesh,Website,PROD-010,Coffee Mug,Home & Kitchen,4,249,15,996,149.4,846.6,677.28,169.32,Credit Card,Delivered,16-03-2025
+ORD-00331,05-11-2025,CUST-0104,Sneha Patel,Indore,Madhya Pradesh,Mobile App,PROD-004,Smart Watch,Electronics,1,2499,5,2499,124.95,2374.05,1749.3,624.75,Wallet,Processing,
+ORD-00332,01-04-2025,CUST-0361,Kavya Patel,Delhi,Delhi,Website,PROD-015,Resistance Bands,Sports,3,474.05,15,1422.15,213.32,1208.83,981.28,227.55,Net Banking,Delivered,06-04-2025
+ORD-00333,06-07-2025,CUST-0155,Ananya Patel,Ghaziabad,Uttar Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,1,1499,20,1499,299.8,1199.2,1019.32,179.88,Wallet,Delivered,09-07-2025
+ORD-00334,12-08-2025,CUST-0288,Rohan Roy,Bengaluru,Karnataka,Mobile App,PROD-013,Fiction Book,Books,2,349,5,698,34.9,0,0,0,Credit Card,Cancelled,
+ORD-00335,07-12-2025,CUST-0001,Rohan Saxena,Bengaluru,Karnataka,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,3,249,5,747,37.35,709.65,507.96,201.69,Net Banking,Delivered,13-12-2025
+ORD-00336,17-01-2025,CUST-0290,Vihaan Kapoor,Hyderabad,Telangana,Website,PROD-003,USB-C Cable,Electronics,2,313.95,20,627.9,125.58,0,0,0,Debit Card,Cancelled,
+ORD-00337,09-02-2025,CUST-0344,Rahul Das,Chandigarh,Chandigarh,Mobile App,PROD-004,Smart Watch,Electronics,1,2374.05,0,2374.05,0,0,0,0,UPI,Cancelled,
+ORD-00338,16-05-2025,CUST-0001,Vivaan Yadav,Kochi,Kerala,Mobile App,PROD-004,Smart Watch,Electronics,1,2499,0,2499,0,2499,1749.3,749.7,Wallet,Delivered,22-05-2025
+ORD-00339,03-08-2025,CUST-0193,Vihaan Kapoor,Pune,Maharashtra,Marketplace,PROD-003,USB-C Cable,Electronics,3,299,5,897,44.85,852.15,672.75,179.4,Wallet,Processing,
+ORD-00340,18-12-2025,CUST-0134,Vihaan Gupta,Chennai,Tamil Nadu,Mobile App,PROD-004,Smart Watch,Electronics,1,2374.05,0,2374.05,0,2374.05,1661.84,712.21,Credit Card,Delivered,21-12-2025
+ORD-00341,12-07-2025,CUST-0315,Nikhil Kapoor,Pune,Maharashtra,Marketplace,PROD-003,USB-C Cable,Electronics,2,284.05,10,568.1,56.81,511.29,426.08,85.21,UPI,Processing,
+ORD-00342,09-08-2025,CUST-0106,Reyansh Chopra,Delhi,Delhi,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,1,799,20,799,159.8,639.2,567.29,71.91,Net Banking,Delivered,12-08-2025
+ORD-00343,04-10-2025,CUST-0282,Amit Kapoor,Delhi,Delhi,Website,PROD-005,Laptop Stand,Accessories,2,854.05,0,1708.1,0,1708.1,1246.91,461.19,UPI,Shipped,
+ORD-00344,04-07-2025,CUST-0014,Reyansh Kumar,Jaipur,Rajasthan,Marketplace,PROD-001,Wireless Mouse,Electronics,1,628.95,0,628.95,0,628.95,452.84,176.11,Debit Card,Delivered,05-07-2025
+ORD-00345,11-02-2025,CUST-0047,Rahul Jain,Jaipur,Rajasthan,Mobile App,PROD-008,Backpack,Fashion,3,1299,0,3897,0,3897,2610.99,1286.01,Credit Card,Shipped,
+ORD-00346,09-07-2025,CUST-0135,Ayaan Iyer,Chennai,Tamil Nadu,Marketplace,PROD-015,Resistance Bands,Sports,1,474.05,0,474.05,0,474.05,327.09,146.96,UPI,Shipped,
+ORD-00347,19-03-2025,CUST-0212,Karan Saxena,Kochi,Kerala,Website,PROD-013,Fiction Book,Books,2,349,0,698,0,698,558.4,139.6,Net Banking,Processing,
+ORD-00348,01-02-2025,CUST-0294,Nikhil Reddy,Ahmedabad,Gujarat,Mobile App,PROD-014,Yoga Mat,Sports,1,1048.95,10,1048.95,104.89,0,0,0,Debit Card,Returned,05-02-2025
+ORD-00349,10-02-2025,CUST-0410,Riya Roy,Ghaziabad,Uttar Pradesh,Website,PROD-007,Running Shoes,Fashion,3,2098.95,10,6296.85,629.68,5667.17,3904.05,1763.12,UPI,Processing,
+ORD-00350,18-08-2025,CUST-0022,Ira Gupta,Kochi,Kerala,Marketplace,PROD-003,USB-C Cable,Electronics,4,299,0,1196,0,1196,897,299,Cash on Delivery,Delivered,20-08-2025
+ORD-00351,14-04-2025,CUST-0414,Aditya Gupta,Pune,Maharashtra,Mobile App,PROD-014,Yoga Mat,Sports,2,999,15,1998,299.7,0,0,0,Net Banking,Cancelled,
+ORD-00352,23-07-2025,CUST-0403,Rohan Roy,Indore,Madhya Pradesh,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,0,0,0,Net Banking,Returned,24-07-2025
+ORD-00353,03-08-2025,CUST-0055,Riya Singh,Ghaziabad,Uttar Pradesh,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1573.95,0,1573.95,0,0,0,0,Net Banking,Returned,04-08-2025
+ORD-00354,26-06-2025,CUST-0243,Vivaan Kumar,Ghaziabad,Uttar Pradesh,Mobile App,PROD-015,Resistance Bands,Sports,1,499,5,499,24.95,474.05,344.31,129.74,Cash on Delivery,Processing,
+ORD-00355,15-03-2025,CUST-0122,Vivaan Kapoor,Kolkata,West Bengal,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,2,236.55,10,473.1,47.31,425.79,321.71,104.08,Debit Card,Delivered,21-03-2025
+ORD-00356,11-01-2025,CUST-0117,Arjun Joshi,Chandigarh,Chandigarh,Marketplace,PROD-006,Cotton T-Shirt,Fashion,3,499,0,1497,0,1497,973.05,523.95,Cash on Delivery,Shipped,
+ORD-00357,14-06-2025,CUST-0209,Neha Kapoor,Hyderabad,Telangana,Marketplace,PROD-005,Laptop Stand,Accessories,2,854.05,10,1708.1,170.81,1537.29,1246.91,290.38,Debit Card,Shipped,
+ORD-00358,29-01-2025,CUST-0269,Nikhil Saxena,Kolkata,West Bengal,Website,PROD-009,Water Bottle,Home & Kitchen,2,418.95,0,837.9,0,837.9,586.53,251.37,Credit Card,Delivered,05-02-2025
+ORD-00359,09-04-2025,CUST-0185,Rohan Mehta,Delhi,Delhi,Mobile App,PROD-015,Resistance Bands,Sports,3,499,15,1497,224.55,1272.45,1032.93,239.52,Debit Card,Shipped,
+ORD-00360,26-08-2025,CUST-0305,Saanvi Kumar,Hyderabad,Telangana,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,379.05,20,379.05,75.81,303.24,265.33,37.91,Net Banking,Delivered,30-08-2025
+ORD-00361,10-10-2025,CUST-0047,Ishaan Sharma,Bhopal,Madhya Pradesh,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,499,15,499,74.85,0,0,0,UPI,Returned,16-10-2025
+ORD-00362,25-03-2025,CUST-0106,Krishna Chopra,Ahmedabad,Gujarat,Marketplace,PROD-014,Yoga Mat,Sports,2,999,20,1998,399.6,1598.4,1318.68,279.72,UPI,Delivered,31-03-2025
+ORD-00363,16-12-2025,CUST-0115,Krishna Roy,Ghaziabad,Uttar Pradesh,Mobile App,PROD-001,Wireless Mouse,Electronics,1,599,0,599,0,0,0,0,Wallet,Returned,17-12-2025
+ORD-00364,30-12-2025,CUST-0239,Ishaan Mishra,Jaipur,Rajasthan,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,1,799,20,799,159.8,639.2,567.29,71.91,Cash on Delivery,Delivered,01-01-2026
+ORD-00365,27-10-2025,CUST-0305,Meera Joshi,Lucknow,Uttar Pradesh,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,25,1499,374.75,0,0,0,Wallet,Cancelled,
+ORD-00366,25-02-2025,CUST-0336,Rohan Joshi,Chandigarh,Chandigarh,Website,PROD-008,Backpack,Fashion,1,1299,25,1299,324.75,974.25,870.33,103.92,Credit Card,Delivered,28-02-2025
+ORD-00367,22-09-2025,CUST-0164,Priya Patel,Kolkata,West Bengal,Marketplace,PROD-013,Fiction Book,Books,1,366.45,0,366.45,0,0,0,0,UPI,Cancelled,
+ORD-00368,02-12-2025,CUST-0299,Rohan Saxena,Kolkata,West Bengal,Website,PROD-008,Backpack,Fashion,5,1299,0,6495,0,6495,4351.65,2143.35,Debit Card,Shipped,
+ORD-00369,24-04-2025,CUST-0088,Amit Jain,Lucknow,Uttar Pradesh,Website,PROD-011,Desk Lamp,Home & Kitchen,1,799,15,799,119.85,679.15,567.29,111.86,Debit Card,Delivered,01-05-2025
+ORD-00370,19-02-2025,CUST-0172,Rahul Gupta,Kochi,Kerala,Website,PROD-008,Backpack,Fashion,1,1363.95,0,1363.95,0,1363.95,913.85,450.1,Debit Card,Delivered,25-02-2025
+ORD-00371,25-04-2025,CUST-0151,Saanvi Singh,Pune,Maharashtra,Mobile App,PROD-012,Notebook Set,Stationery,3,199,5,597,29.85,567.15,447.75,119.4,UPI,Delivered,30-04-2025
+ORD-00372,21-11-2025,CUST-0062,Pooja Yadav,Indore,Madhya Pradesh,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,2,249,10,498,49.8,448.2,338.64,109.56,Debit Card,Delivered,26-11-2025
+ORD-00373,31-07-2025,CUST-0235,Arjun Das,Pune,Maharashtra,Marketplace,PROD-001,Wireless Mouse,Electronics,3,599,0,1797,0,1797,1293.84,503.16,Credit Card,Shipped,
+ORD-00374,11-02-2025,CUST-0232,Krishna Mehta,Ahmedabad,Gujarat,Website,PROD-008,Backpack,Fashion,1,1299,25,1299,324.75,974.25,870.33,103.92,Net Banking,Delivered,12-02-2025
+ORD-00375,23-03-2025,CUST-0207,Ira Kapoor,Ghaziabad,Uttar Pradesh,Mobile App,PROD-008,Backpack,Fashion,2,1299,15,2598,389.7,2208.3,1740.66,467.64,UPI,Shipped,
+ORD-00376,20-01-2025,CUST-0272,Reyansh Sharma,Indore,Madhya Pradesh,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,379.05,5,379.05,18.95,360.1,265.33,94.77,UPI,Delivered,27-01-2025
+ORD-00377,17-11-2025,CUST-0197,Aarohi Saxena,Chennai,Tamil Nadu,Mobile App,PROD-012,Notebook Set,Stationery,1,199,10,199,19.9,179.1,149.25,29.85,Credit Card,Delivered,18-11-2025
+ORD-00378,03-02-2025,CUST-0306,Aarohi Das,Bhopal,Madhya Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,1,999,20,999,199.8,799.2,659.34,139.86,Wallet,Processing,
+ORD-00379,10-03-2025,CUST-0010,Ayaan Reddy,Bengaluru,Karnataka,Marketplace,PROD-006,Cotton T-Shirt,Fashion,5,499,5,2495,124.75,0,0,0,Credit Card,Returned,14-03-2025
+ORD-00380,19-04-2025,CUST-0334,Sneha Verma,Pune,Maharashtra,Mobile App,PROD-012,Notebook Set,Stationery,1,189.05,10,189.05,18.91,0,0,0,Wallet,Cancelled,
+ORD-00381,11-05-2025,CUST-0011,Vivaan Singh,Ahmedabad,Gujarat,Mobile App,PROD-013,Fiction Book,Books,1,331.55,0,331.55,0,331.55,265.24,66.31,Cash on Delivery,Delivered,17-05-2025
+ORD-00382,14-07-2025,CUST-0352,Rahul Sharma,Hyderabad,Telangana,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,5,1499,74.95,0,0,0,Cash on Delivery,Cancelled,
+ORD-00383,05-12-2025,CUST-0054,Aarohi Roy,Bhopal,Madhya Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,2,1573.95,0,3147.9,0,3147.9,2140.57,1007.33,Debit Card,Delivered,09-12-2025
+ORD-00384,28-02-2025,CUST-0268,Reyansh Malhotra,Kochi,Kerala,Marketplace,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,Cash on Delivery,Delivered,07-03-2025
+ORD-00385,01-06-2025,CUST-0121,Aarav Sharma,Bhopal,Madhya Pradesh,Marketplace,PROD-003,USB-C Cable,Electronics,1,299,5,299,14.95,284.05,224.25,59.8,UPI,Shipped,
+ORD-00386,26-02-2025,CUST-0039,Neha Singh,Kochi,Kerala,Mobile App,PROD-014,Yoga Mat,Sports,2,949.05,5,1898.1,94.91,1803.19,1252.75,550.44,Wallet,Processing,
+ORD-00387,29-04-2025,CUST-0090,Pooja Verma,Delhi,Delhi,Mobile App,PROD-008,Backpack,Fashion,5,1299,0,6495,0,6495,4351.65,2143.35,Debit Card,Delivered,06-05-2025
+ORD-00388,13-12-2025,CUST-0340,Rahul Kumar,Delhi,Delhi,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,474.05,0,474.05,0,0,0,0,Debit Card,Returned,15-12-2025
+ORD-00389,13-08-2025,CUST-0059,Aadhya Yadav,Chandigarh,Chandigarh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,249,15,249,37.35,211.65,169.32,42.33,Debit Card,Delivered,15-08-2025
+ORD-00390,17-07-2025,CUST-0372,Vivaan Kumar,Mumbai,Maharashtra,Website,PROD-012,Notebook Set,Stationery,3,199,15,597,89.55,507.45,447.75,59.7,Cash on Delivery,Delivered,23-07-2025
+ORD-00391,30-10-2025,CUST-0314,Aarav Patel,Ghaziabad,Uttar Pradesh,Mobile App,PROD-008,Backpack,Fashion,3,1299,10,3897,389.7,3507.3,2610.99,896.31,Cash on Delivery,Shipped,
+ORD-00392,27-02-2025,CUST-0361,Pooja Mishra,Ahmedabad,Gujarat,Marketplace,PROD-015,Resistance Bands,Sports,1,499,0,499,0,499,344.31,154.69,Net Banking,Delivered,28-02-2025
+ORD-00393,17-10-2025,CUST-0353,Rohan Roy,Lucknow,Uttar Pradesh,Website,PROD-004,Smart Watch,Electronics,4,2499,10,9996,999.6,8996.4,6997.2,1999.2,Cash on Delivery,Processing,
+ORD-00394,05-12-2025,CUST-0286,Nikhil Roy,Bengaluru,Karnataka,Website,PROD-012,Notebook Set,Stationery,1,199,0,199,0,0,0,0,UPI,Returned,12-12-2025
+ORD-00395,26-11-2025,CUST-0385,Myra Das,Chandigarh,Chandigarh,Website,PROD-015,Resistance Bands,Sports,1,499,15,499,74.85,424.15,344.31,79.84,Debit Card,Delivered,27-11-2025
+ORD-00396,23-05-2025,CUST-0041,Saanvi Nair,Kolkata,West Bengal,Marketplace,PROD-001,Wireless Mouse,Electronics,1,599,10,599,59.9,0,0,0,Cash on Delivery,Returned,25-05-2025
+ORD-00397,15-02-2025,CUST-0010,Vihaan Yadav,Bhopal,Madhya Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,0,0,0,UPI,Cancelled,
+ORD-00398,13-10-2025,CUST-0156,Nikhil Mishra,Ghaziabad,Uttar Pradesh,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,418.95,0,418.95,0,0,0,0,Credit Card,Cancelled,
+ORD-00399,02-12-2025,CUST-0233,Ananya Jain,Chandigarh,Chandigarh,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,1,759.05,0,759.05,0,759.05,538.93,220.12,Net Banking,Delivered,09-12-2025
+ORD-00400,31-08-2025,CUST-0114,Aarav Das,Mumbai,Maharashtra,Mobile App,PROD-012,Notebook Set,Stationery,2,189.05,10,378.1,37.81,0,0,0,Wallet,Returned,06-09-2025
+ORD-00401,30-05-2025,CUST-0072,Amit Chopra,Indore,Madhya Pradesh,Website,PROD-009,Water Bottle,Home & Kitchen,1,379.05,10,379.05,37.91,341.14,265.33,75.81,Debit Card,Delivered,03-06-2025
+ORD-00402,09-11-2025,CUST-0367,Ananya Singh,Hyderabad,Telangana,Mobile App,PROD-004,Smart Watch,Electronics,1,2499,20,2499,499.8,1999.2,1749.3,249.9,UPI,Shipped,
+ORD-00403,21-11-2025,CUST-0302,Aarohi Patel,Jaipur,Rajasthan,Mobile App,PROD-014,Yoga Mat,Sports,2,999,0,1998,0,0,0,0,UPI,Cancelled,
+ORD-00404,29-09-2025,CUST-0400,Kavya Kumar,Jaipur,Rajasthan,Marketplace,PROD-012,Notebook Set,Stationery,1,208.95,20,208.95,41.79,167.16,156.71,10.45,Net Banking,Processing,
+ORD-00405,30-03-2025,CUST-0197,Ira Roy,Ghaziabad,Uttar Pradesh,Marketplace,PROD-012,Notebook Set,Stationery,3,208.95,0,626.85,0,626.85,470.14,156.71,Credit Card,Delivered,04-04-2025
+ORD-00406,21-05-2025,CUST-0212,Meera Mishra,Kochi,Kerala,Mobile App,PROD-007,Running Shoes,Fashion,4,1999,25,7996,1999,5997,4957.52,1039.48,Wallet,Delivered,23-05-2025
+ORD-00407,08-10-2025,CUST-0108,Meera Joshi,Ahmedabad,Gujarat,Marketplace,PROD-014,Yoga Mat,Sports,1,1048.95,15,1048.95,157.34,891.61,692.31,199.3,Debit Card,Delivered,10-10-2025
+ORD-00408,11-12-2025,CUST-0356,Rahul Das,Lucknow,Uttar Pradesh,Marketplace,PROD-003,USB-C Cable,Electronics,5,299,10,1495,149.5,1345.5,1121.25,224.25,UPI,Processing,
+ORD-00409,30-06-2025,CUST-0274,Ishaan Chopra,Ahmedabad,Gujarat,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,10,399,39.9,0,0,0,Net Banking,Cancelled,
+ORD-00410,24-02-2025,CUST-0403,Sai Joshi,Hyderabad,Telangana,Marketplace,PROD-001,Wireless Mouse,Electronics,1,569.05,0,569.05,0,569.05,409.72,159.33,Debit Card,Delivered,03-03-2025
+ORD-00411,16-03-2025,CUST-0017,Diya Nair,Kochi,Kerala,Website,PROD-014,Yoga Mat,Sports,1,999,15,999,149.85,849.15,659.34,189.81,Net Banking,Processing,
+ORD-00412,12-12-2025,CUST-0402,Sneha Joshi,Kolkata,West Bengal,Marketplace,PROD-012,Notebook Set,Stationery,2,208.95,0,417.9,0,417.9,313.42,104.48,Wallet,Delivered,17-12-2025
+ORD-00413,25-01-2025,CUST-0381,Krishna Mehta,Lucknow,Uttar Pradesh,Marketplace,PROD-015,Resistance Bands,Sports,1,499,5,499,24.95,474.05,344.31,129.74,Cash on Delivery,Delivered,26-01-2025
+ORD-00414,26-04-2025,CUST-0280,Neha Roy,Kochi,Kerala,Website,PROD-015,Resistance Bands,Sports,2,499,10,998,99.8,898.2,688.62,209.58,Wallet,Processing,
+ORD-00415,10-04-2025,CUST-0264,Vihaan Yadav,Bengaluru,Karnataka,Website,PROD-005,Laptop Stand,Accessories,1,854.05,25,854.05,213.51,640.54,623.46,17.08,Cash on Delivery,Delivered,16-04-2025
+ORD-00416,23-05-2025,CUST-0364,Kavya Patel,Delhi,Delhi,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,399,279.3,119.7,Credit Card,Delivered,27-05-2025
+ORD-00417,15-06-2025,CUST-0155,Myra Saxena,Chandigarh,Chandigarh,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,261.45,20,261.45,52.29,0,0,0,Debit Card,Cancelled,
+ORD-00418,07-02-2025,CUST-0259,Sai Chopra,Lucknow,Uttar Pradesh,Marketplace,PROD-013,Fiction Book,Books,2,349,10,698,69.8,628.2,558.4,69.8,Net Banking,Delivered,14-02-2025
+ORD-00419,26-07-2025,CUST-0112,Karan Roy,Pune,Maharashtra,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,20,1499,299.8,1199.2,1019.32,179.88,Cash on Delivery,Delivered,29-07-2025
+ORD-00420,15-10-2025,CUST-0124,Nikhil Roy,Ahmedabad,Gujarat,Marketplace,PROD-014,Yoga Mat,Sports,2,949.05,10,1898.1,189.81,1708.29,1252.75,455.54,Credit Card,Delivered,19-10-2025
+ORD-00421,21-01-2025,CUST-0371,Ishaan Sharma,Kolkata,West Bengal,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,3,759.05,5,2277.15,113.86,2163.29,1616.78,546.51,Debit Card,Delivered,26-01-2025
+ORD-00422,21-09-2025,CUST-0099,Ananya Mishra,Indore,Madhya Pradesh,Website,PROD-013,Fiction Book,Books,1,349,5,349,17.45,0,0,0,UPI,Cancelled,
+ORD-00423,27-03-2025,CUST-0323,Karan Mehta,Hyderabad,Telangana,Marketplace,PROD-013,Fiction Book,Books,1,331.55,0,331.55,0,0,0,0,Cash on Delivery,Cancelled,
+ORD-00424,23-02-2025,CUST-0383,Priya Patel,Ahmedabad,Gujarat,Website,PROD-004,Smart Watch,Electronics,1,2499,10,2499,249.9,0,0,0,Cash on Delivery,Returned,24-02-2025
+ORD-00425,19-06-2025,CUST-0117,Kavya Iyer,Lucknow,Uttar Pradesh,Mobile App,PROD-001,Wireless Mouse,Electronics,1,599,0,599,0,599,431.28,167.72,Cash on Delivery,Delivered,24-06-2025
+ORD-00426,19-08-2025,CUST-0004,Rahul Roy,Ahmedabad,Gujarat,Website,PROD-011,Desk Lamp,Home & Kitchen,1,799,0,799,0,799,567.29,231.71,Wallet,Delivered,24-08-2025
+ORD-00427,27-10-2025,CUST-0352,Ishaan Roy,Mumbai,Maharashtra,Website,PROD-001,Wireless Mouse,Electronics,2,628.95,0,1257.9,0,1257.9,905.69,352.21,Debit Card,Delivered,03-11-2025
+ORD-00428,13-08-2025,CUST-0113,Arjun Yadav,Bengaluru,Karnataka,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,10,1999,199.9,1799.1,1239.38,559.72,Debit Card,Processing,
+ORD-00429,21-11-2025,CUST-0285,Arjun Singh,Delhi,Delhi,Website,PROD-003,USB-C Cable,Electronics,1,299,20,299,59.8,239.2,224.25,14.95,UPI,Processing,
+ORD-00430,21-10-2025,CUST-0380,Nikhil Malhotra,Chennai,Tamil Nadu,Website,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,10,236.55,23.66,212.89,160.85,52.04,Cash on Delivery,Delivered,27-10-2025
+ORD-00431,27-11-2025,CUST-0100,Vihaan Kumar,Ghaziabad,Uttar Pradesh,Marketplace,PROD-014,Yoga Mat,Sports,1,999,0,999,0,0,0,0,Net Banking,Returned,30-11-2025
+ORD-00432,28-01-2025,CUST-0282,Aditya Joshi,Jaipur,Rajasthan,Marketplace,PROD-014,Yoga Mat,Sports,2,1048.95,25,2097.9,524.48,0,0,0,UPI,Cancelled,
+ORD-00433,09-05-2025,CUST-0336,Ayaan Singh,Pune,Maharashtra,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,1349.1,1019.32,329.78,Net Banking,Delivered,15-05-2025
+ORD-00434,05-02-2025,CUST-0157,Rohan Saxena,Ghaziabad,Uttar Pradesh,Website,PROD-015,Resistance Bands,Sports,1,499,5,499,24.95,0,0,0,Net Banking,Cancelled,
+ORD-00435,18-10-2025,CUST-0403,Ayaan Chopra,Delhi,Delhi,Mobile App,PROD-006,Cotton T-Shirt,Fashion,3,499,20,1497,299.4,1197.6,973.05,224.55,Debit Card,Delivered,20-10-2025
+ORD-00436,10-03-2025,CUST-0157,Myra Jain,Jaipur,Rajasthan,Website,PROD-011,Desk Lamp,Home & Kitchen,2,799,20,1598,319.6,1278.4,1134.58,143.82,Credit Card,Delivered,17-03-2025
+ORD-00437,27-11-2025,CUST-0101,Krishna Gupta,Indore,Madhya Pradesh,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,249,0,249,0,249,169.32,79.68,UPI,Processing,
+ORD-00438,10-01-2025,CUST-0109,Kavya Verma,Ghaziabad,Uttar Pradesh,Marketplace,PROD-014,Yoga Mat,Sports,1,1048.95,0,1048.95,0,1048.95,692.31,356.64,Debit Card,Shipped,
+ORD-00439,06-10-2025,CUST-0396,Riya Joshi,Pune,Maharashtra,Website,PROD-015,Resistance Bands,Sports,5,499,5,2495,124.75,2370.25,1721.55,648.7,Cash on Delivery,Shipped,
+ORD-00440,14-09-2025,CUST-0413,Meera Kumar,Ahmedabad,Gujarat,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,379.05,5,379.05,18.95,360.1,265.33,94.77,Credit Card,Delivered,21-09-2025
+ORD-00441,17-08-2025,CUST-0248,Diya Verma,Bhopal,Madhya Pradesh,Website,PROD-003,USB-C Cable,Electronics,1,299,20,299,59.8,0,0,0,Cash on Delivery,Cancelled,
+ORD-00442,29-04-2025,CUST-0199,Myra Nair,Lucknow,Uttar Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,0,0,0,UPI,Returned,02-05-2025
+ORD-00443,29-11-2025,CUST-0135,Riya Jain,Chandigarh,Chandigarh,Marketplace,PROD-006,Cotton T-Shirt,Fashion,1,499,20,499,99.8,0,0,0,Credit Card,Cancelled,
+ORD-00444,12-07-2025,CUST-0115,Aarohi Yadav,Lucknow,Uttar Pradesh,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,759.05,10,759.05,75.91,683.14,538.93,144.21,Debit Card,Delivered,16-07-2025
+ORD-00445,07-09-2025,CUST-0085,Ayaan Gupta,Indore,Madhya Pradesh,Marketplace,PROD-013,Fiction Book,Books,1,366.45,10,366.45,36.65,329.8,293.16,36.64,Wallet,Delivered,11-09-2025
+ORD-00446,24-05-2025,CUST-0339,Ayaan Chopra,Bhopal,Madhya Pradesh,Mobile App,PROD-004,Smart Watch,Electronics,1,2623.95,0,2623.95,0,0,0,0,Wallet,Returned,25-05-2025
+ORD-00447,28-02-2025,CUST-0211,Aarav Reddy,Bengaluru,Karnataka,Website,PROD-008,Backpack,Fashion,2,1363.95,5,2727.9,136.4,0,0,0,Credit Card,Cancelled,
+ORD-00448,21-10-2025,CUST-0076,Vivaan Kumar,Indore,Madhya Pradesh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,10,236.55,23.66,212.89,160.85,52.04,Credit Card,Processing,
+ORD-00449,22-09-2025,CUST-0373,Priya Joshi,Indore,Madhya Pradesh,Website,PROD-007,Running Shoes,Fashion,2,1899.05,10,3798.1,379.81,0,0,0,Credit Card,Cancelled,
+ORD-00450,18-08-2025,CUST-0308,Arjun Saxena,Hyderabad,Telangana,Website,PROD-010,Coffee Mug,Home & Kitchen,5,249,15,1245,186.75,0,0,0,Net Banking,Returned,22-08-2025
+ORD-00451,04-12-2025,CUST-0303,Aditya Reddy,Indore,Madhya Pradesh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,399,15,399,59.85,339.15,279.3,59.85,Cash on Delivery,Shipped,
+ORD-00452,09-03-2025,CUST-0311,Vihaan Kumar,Ahmedabad,Gujarat,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1573.95,10,1573.95,157.4,1416.55,1070.29,346.26,Net Banking,Shipped,
+ORD-00453,04-11-2025,CUST-0309,Kiara Sharma,Mumbai,Maharashtra,Marketplace,PROD-001,Wireless Mouse,Electronics,3,569.05,10,1707.15,170.72,1536.43,1229.15,307.28,Wallet,Shipped,
+ORD-00454,09-08-2025,CUST-0247,Sneha Yadav,Kolkata,West Bengal,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,418.95,20,418.95,83.79,335.16,293.26,41.9,Net Banking,Delivered,16-08-2025
+ORD-00455,23-12-2025,CUST-0043,Ishaan Roy,Kochi,Kerala,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,249,0,249,0,249,169.32,79.68,Cash on Delivery,Delivered,30-12-2025
+ORD-00456,12-05-2025,CUST-0061,Aarohi Sharma,Ghaziabad,Uttar Pradesh,Mobile App,PROD-004,Smart Watch,Electronics,1,2374.05,15,2374.05,356.11,2017.94,1661.84,356.1,Wallet,Processing,
+ORD-00457,16-04-2025,CUST-0130,Krishna Jain,Bengaluru,Karnataka,Mobile App,PROD-012,Notebook Set,Stationery,3,189.05,5,567.15,28.36,538.79,425.36,113.43,Net Banking,Shipped,
+ORD-00458,07-07-2025,CUST-0402,Kiara Kapoor,Kolkata,West Bengal,Website,PROD-010,Coffee Mug,Home & Kitchen,1,249,10,249,24.9,224.1,169.32,54.78,Debit Card,Processing,
+ORD-00459,14-10-2025,CUST-0204,Neha Patel,Pune,Maharashtra,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,418.95,25,418.95,104.74,0,0,0,UPI,Returned,20-10-2025
+ORD-00460,28-04-2025,CUST-0206,Sneha Das,Hyderabad,Telangana,Marketplace,PROD-008,Backpack,Fashion,2,1234.05,20,2468.1,493.62,1974.48,1653.63,320.85,Net Banking,Processing,
+ORD-00461,23-12-2025,CUST-0075,Myra Roy,Kochi,Kerala,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,2,759.05,0,1518.1,0,1518.1,1077.85,440.25,UPI,Delivered,30-12-2025
+ORD-00462,02-02-2025,CUST-0315,Rahul Mishra,Bhopal,Madhya Pradesh,Mobile App,PROD-005,Laptop Stand,Accessories,1,854.05,0,854.05,0,854.05,623.46,230.59,Wallet,Shipped,
+ORD-00463,02-11-2025,CUST-0337,Kavya Mishra,Jaipur,Rajasthan,Mobile App,PROD-001,Wireless Mouse,Electronics,4,599,15,2396,359.4,2036.6,1725.12,311.48,Credit Card,Delivered,04-11-2025
+ORD-00464,18-01-2025,CUST-0019,Diya Reddy,Ghaziabad,Uttar Pradesh,Marketplace,PROD-013,Fiction Book,Books,2,349,10,698,69.8,628.2,558.4,69.8,UPI,Delivered,24-01-2025
+ORD-00465,22-03-2025,CUST-0301,Reyansh Mishra,Ahmedabad,Gujarat,Website,PROD-002,Bluetooth Headphones,Electronics,5,1499,15,7495,1124.25,6370.75,5096.6,1274.15,Wallet,Shipped,
+ORD-00466,27-12-2025,CUST-0179,Diya Iyer,Indore,Madhya Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,3,1573.95,10,4721.85,472.19,4249.66,3210.86,1038.8,Net Banking,Processing,
+ORD-00467,10-04-2025,CUST-0055,Kiara Gupta,Bengaluru,Karnataka,Marketplace,PROD-008,Backpack,Fashion,4,1299,10,5196,519.6,4676.4,3481.32,1195.08,Debit Card,Shipped,
+ORD-00468,24-06-2025,CUST-0129,Rohan Nair,Chandigarh,Chandigarh,Mobile App,PROD-002,Bluetooth Headphones,Electronics,3,1573.95,20,4721.85,944.37,0,0,0,Net Banking,Returned,29-06-2025
+ORD-00469,05-09-2025,CUST-0015,Myra Singh,Ahmedabad,Gujarat,Mobile App,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,UPI,Shipped,
+ORD-00470,15-07-2025,CUST-0181,Aarohi Jain,Kochi,Kerala,Website,PROD-011,Desk Lamp,Home & Kitchen,2,799,0,1598,0,1598,1134.58,463.42,Wallet,Delivered,19-07-2025
+ORD-00471,15-05-2025,CUST-0092,Myra Das,Mumbai,Maharashtra,Mobile App,PROD-004,Smart Watch,Electronics,1,2499,5,2499,124.95,2374.05,1749.3,624.75,Credit Card,Processing,
+ORD-00472,21-10-2025,CUST-0103,Ayaan Reddy,Jaipur,Rajasthan,Mobile App,PROD-005,Laptop Stand,Accessories,1,899,15,899,134.85,0,0,0,Credit Card,Cancelled,
+ORD-00473,28-04-2025,CUST-0062,Kavya Gupta,Bengaluru,Karnataka,Marketplace,PROD-004,Smart Watch,Electronics,3,2499,15,7497,1124.55,0,0,0,Wallet,Returned,29-04-2025
+ORD-00474,10-09-2025,CUST-0318,Ananya Kapoor,Chandigarh,Chandigarh,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,15,236.55,35.48,201.07,160.85,40.22,Debit Card,Shipped,
+ORD-00475,09-09-2025,CUST-0296,Arjun Verma,Kolkata,West Bengal,Marketplace,PROD-003,USB-C Cable,Electronics,5,299,20,1495,299,1196,1121.25,74.75,Cash on Delivery,Delivered,16-09-2025
+ORD-00476,02-09-2025,CUST-0266,Saanvi Das,Jaipur,Rajasthan,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,399,279.3,119.7,UPI,Delivered,08-09-2025
+ORD-00477,07-01-2025,CUST-0133,Sai Jain,Pune,Maharashtra,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,10,799,79.9,719.1,567.29,151.81,Credit Card,Processing,
+ORD-00478,18-05-2025,CUST-0215,Rohan Malhotra,Jaipur,Rajasthan,Mobile App,PROD-008,Backpack,Fashion,4,1299,0,5196,0,5196,3481.32,1714.68,Cash on Delivery,Shipped,
+ORD-00479,24-05-2025,CUST-0052,Neha Iyer,Ahmedabad,Gujarat,Website,PROD-008,Backpack,Fashion,1,1363.95,0,1363.95,0,1363.95,913.85,450.1,Net Banking,Delivered,31-05-2025
+ORD-00480,10-08-2025,CUST-0091,Ira Kapoor,Jaipur,Rajasthan,Website,PROD-014,Yoga Mat,Sports,1,999,0,999,0,0,0,0,Wallet,Returned,11-08-2025
+ORD-00481,22-09-2025,CUST-0291,Vivaan Yadav,Chennai,Tamil Nadu,Website,PROD-009,Water Bottle,Home & Kitchen,2,399,15,798,119.7,678.3,558.6,119.7,Wallet,Processing,
+ORD-00482,25-03-2025,CUST-0172,Krishna Malhotra,Jaipur,Rajasthan,Mobile App,PROD-001,Wireless Mouse,Electronics,1,569.05,0,569.05,0,0,0,0,Net Banking,Cancelled,
+ORD-00483,13-10-2025,CUST-0348,Meera Mehta,Mumbai,Maharashtra,Marketplace,PROD-015,Resistance Bands,Sports,3,499,0,1497,0,1497,1032.93,464.07,Net Banking,Delivered,20-10-2025
+ORD-00484,29-11-2025,CUST-0262,Myra Nair,Pune,Maharashtra,Website,PROD-011,Desk Lamp,Home & Kitchen,1,799,25,799,199.75,599.25,567.29,31.96,Cash on Delivery,Delivered,05-12-2025
+ORD-00485,11-11-2025,CUST-0216,Rahul Roy,Ahmedabad,Gujarat,Marketplace,PROD-005,Laptop Stand,Accessories,1,899,20,899,179.8,0,0,0,Cash on Delivery,Returned,14-11-2025
+ORD-00486,06-02-2025,CUST-0137,Meera Yadav,Ahmedabad,Gujarat,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,Cash on Delivery,Delivered,12-02-2025
+ORD-00487,05-07-2025,CUST-0012,Arjun Reddy,Bengaluru,Karnataka,Marketplace,PROD-012,Notebook Set,Stationery,2,199,20,398,79.6,318.4,298.5,19.9,Debit Card,Delivered,12-07-2025
+ORD-00488,25-12-2025,CUST-0281,Vivaan Sharma,Mumbai,Maharashtra,Mobile App,PROD-012,Notebook Set,Stationery,1,189.05,0,189.05,0,189.05,141.79,47.26,Net Banking,Delivered,29-12-2025
+ORD-00489,12-02-2025,CUST-0378,Ishaan Nair,Chennai,Tamil Nadu,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,Credit Card,Delivered,14-02-2025
+ORD-00490,09-03-2025,CUST-0244,Saanvi Jain,Chandigarh,Chandigarh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,3,399,0,1197,0,1197,837.9,359.1,Net Banking,Delivered,16-03-2025
+ORD-00491,16-08-2025,CUST-0234,Rahul Saxena,Ghaziabad,Uttar Pradesh,Mobile App,PROD-003,USB-C Cable,Electronics,4,299,10,1196,119.6,1076.4,897,179.4,Net Banking,Processing,
+ORD-00492,24-11-2025,CUST-0046,Saanvi Joshi,Lucknow,Uttar Pradesh,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,20,799,159.8,639.2,567.29,71.91,Cash on Delivery,Delivered,01-12-2025
+ORD-00493,14-05-2025,CUST-0274,Aarav Kapoor,Pune,Maharashtra,Mobile App,PROD-003,USB-C Cable,Electronics,1,299,0,299,0,299,224.25,74.75,Debit Card,Delivered,18-05-2025
+ORD-00494,05-01-2025,CUST-0192,Reyansh Chopra,Kochi,Kerala,Marketplace,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,Cash on Delivery,Delivered,10-01-2025
+ORD-00495,22-07-2025,CUST-0135,Aditya Chopra,Chandigarh,Chandigarh,Marketplace,PROD-004,Smart Watch,Electronics,1,2499,15,2499,374.85,2124.15,1749.3,374.85,Credit Card,Shipped,
+ORD-00496,22-09-2025,CUST-0381,Kiara Iyer,Chennai,Tamil Nadu,Mobile App,PROD-013,Fiction Book,Books,2,349,10,698,69.8,0,0,0,Credit Card,Cancelled,
+ORD-00497,05-02-2025,CUST-0359,Meera Kapoor,Ghaziabad,Uttar Pradesh,Website,PROD-003,USB-C Cable,Electronics,1,299,0,299,0,299,224.25,74.75,Debit Card,Shipped,
+ORD-00498,10-01-2025,CUST-0065,Rohan Nair,Mumbai,Maharashtra,Marketplace,PROD-003,USB-C Cable,Electronics,1,299,10,299,29.9,269.1,224.25,44.85,UPI,Delivered,13-01-2025
+ORD-00499,30-04-2025,CUST-0410,Myra Malhotra,Kolkata,West Bengal,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,5,1499,74.95,1424.05,1019.32,404.73,Wallet,Delivered,07-05-2025
+ORD-00500,17-01-2025,CUST-0201,Aditya Jain,Delhi,Delhi,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,499,15,499,74.85,424.15,324.35,99.8,Credit Card,Delivered,24-01-2025
+ORD-00501,09-04-2025,CUST-0128,Aadhya Nair,Mumbai,Maharashtra,Website,PROD-015,Resistance Bands,Sports,3,474.05,15,1422.15,213.32,0,0,0,Wallet,Returned,15-04-2025
+ORD-00502,18-01-2025,CUST-0200,Priya Joshi,Ahmedabad,Gujarat,Mobile App,PROD-004,Smart Watch,Electronics,1,2623.95,15,2623.95,393.59,2230.36,1836.76,393.6,Credit Card,Delivered,22-01-2025
+ORD-00503,19-11-2025,CUST-0327,Ishaan Mehta,Mumbai,Maharashtra,Mobile App,PROD-012,Notebook Set,Stationery,1,208.95,20,208.95,41.79,167.16,156.71,10.45,UPI,Delivered,23-11-2025
+ORD-00504,08-12-2025,CUST-0407,Krishna Saxena,Pune,Maharashtra,Website,PROD-004,Smart Watch,Electronics,4,2499,0,9996,0,9996,6997.2,2998.8,Cash on Delivery,Delivered,10-12-2025
+ORD-00505,05-05-2025,CUST-0080,Diya Gupta,Bhopal,Madhya Pradesh,Website,PROD-001,Wireless Mouse,Electronics,4,599,10,2396,239.6,2156.4,1725.12,431.28,Credit Card,Processing,
+ORD-00506,13-09-2025,CUST-0079,Rohan Jain,Delhi,Delhi,Website,PROD-002,Bluetooth Headphones,Electronics,2,1424.05,0,2848.1,0,2848.1,1936.71,911.39,Credit Card,Delivered,19-09-2025
+ORD-00507,07-09-2025,CUST-0011,Rohan Yadav,Kochi,Kerala,Mobile App,PROD-004,Smart Watch,Electronics,1,2499,10,2499,249.9,2249.1,1749.3,499.8,Wallet,Shipped,
+ORD-00508,10-03-2025,CUST-0357,Myra Mehta,Lucknow,Uttar Pradesh,Marketplace,PROD-005,Laptop Stand,Accessories,3,899,5,2697,134.85,2562.15,1968.81,593.34,Credit Card,Delivered,15-03-2025
+ORD-00509,06-10-2025,CUST-0083,Aditya Mishra,Indore,Madhya Pradesh,Website,PROD-006,Cotton T-Shirt,Fashion,1,523.95,5,523.95,26.2,0,0,0,Cash on Delivery,Returned,11-10-2025
+ORD-00510,01-06-2025,CUST-0260,Aadhya Kumar,Kochi,Kerala,Website,PROD-014,Yoga Mat,Sports,1,949.05,5,949.05,47.45,0,0,0,Net Banking,Cancelled,
+ORD-00511,06-07-2025,CUST-0420,Aadhya Mehta,Ahmedabad,Gujarat,Marketplace,PROD-013,Fiction Book,Books,2,331.55,0,663.1,0,663.1,530.48,132.62,Wallet,Processing,
+ORD-00512,12-09-2025,CUST-0165,Vihaan Singh,Kolkata,West Bengal,Marketplace,PROD-013,Fiction Book,Books,2,349,10,698,69.8,0,0,0,Wallet,Cancelled,
+ORD-00513,04-02-2025,CUST-0099,Vihaan Verma,Hyderabad,Telangana,Marketplace,PROD-001,Wireless Mouse,Electronics,3,569.05,0,1707.15,0,1707.15,1229.15,478,Wallet,Delivered,08-02-2025
+ORD-00514,18-07-2025,CUST-0114,Meera Gupta,Chennai,Tamil Nadu,Website,PROD-011,Desk Lamp,Home & Kitchen,1,838.95,10,838.95,83.89,755.06,595.65,159.41,Credit Card,Delivered,21-07-2025
+ORD-00515,02-12-2025,CUST-0032,Diya Jain,Kochi,Kerala,Marketplace,PROD-008,Backpack,Fashion,4,1299,15,5196,779.4,0,0,0,Cash on Delivery,Cancelled,
+ORD-00516,08-07-2025,CUST-0037,Amit Joshi,Lucknow,Uttar Pradesh,Website,PROD-013,Fiction Book,Books,2,349,15,698,104.7,593.3,558.4,34.9,Credit Card,Delivered,14-07-2025
+ORD-00517,23-09-2025,CUST-0337,Ayaan Saxena,Hyderabad,Telangana,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,Credit Card,Delivered,28-09-2025
+ORD-00518,13-10-2025,CUST-0235,Rohan Chopra,Pune,Maharashtra,Website,PROD-012,Notebook Set,Stationery,2,208.95,15,417.9,62.69,0,0,0,Credit Card,Cancelled,
+ORD-00519,03-04-2025,CUST-0227,Kavya Malhotra,Lucknow,Uttar Pradesh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,399,279.3,119.7,Net Banking,Processing,
+ORD-00520,16-06-2025,CUST-0166,Meera Reddy,Chandigarh,Chandigarh,Marketplace,PROD-014,Yoga Mat,Sports,1,999,15,999,149.85,0,0,0,Net Banking,Cancelled,
+ORD-00521,20-04-2025,CUST-0204,Aarav Verma,Pune,Maharashtra,Mobile App,PROD-007,Running Shoes,Fashion,2,1999,20,3998,799.6,3198.4,2478.76,719.64,Net Banking,Shipped,
+ORD-00522,09-01-2025,CUST-0162,Aarav Iyer,Chennai,Tamil Nadu,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,379.05,20,379.05,75.81,303.24,265.33,37.91,Net Banking,Delivered,11-01-2025
+ORD-00523,12-10-2025,CUST-0071,Krishna Malhotra,Jaipur,Rajasthan,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,4,236.55,0,946.2,0,946.2,643.42,302.78,Credit Card,Delivered,14-10-2025
+ORD-00524,30-04-2025,CUST-0040,Neha Das,Ghaziabad,Uttar Pradesh,Mobile App,PROD-005,Laptop Stand,Accessories,3,899,0,2697,0,2697,1968.81,728.19,Credit Card,Delivered,06-05-2025
+ORD-00525,07-09-2025,CUST-0154,Vivaan Saxena,Ghaziabad,Uttar Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,3,949.05,10,2847.15,284.71,0,0,0,UPI,Cancelled,
+ORD-00526,29-01-2025,CUST-0395,Ayaan Roy,Kolkata,West Bengal,Website,PROD-015,Resistance Bands,Sports,2,499,0,998,0,0,0,0,Wallet,Returned,30-01-2025
+ORD-00527,20-11-2025,CUST-0077,Ananya Mishra,Lucknow,Uttar Pradesh,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,10,1999,199.9,1799.1,1239.38,559.72,Credit Card,Processing,
+ORD-00528,20-03-2025,CUST-0295,Aarohi Gupta,Kochi,Kerala,Website,PROD-001,Wireless Mouse,Electronics,2,599,25,1198,299.5,898.5,862.56,35.94,Cash on Delivery,Processing,
+ORD-00529,29-05-2025,CUST-0382,Vivaan Jain,Jaipur,Rajasthan,Mobile App,PROD-013,Fiction Book,Books,1,331.55,0,331.55,0,331.55,265.24,66.31,Debit Card,Processing,
+ORD-00530,13-02-2025,CUST-0287,Reyansh Kapoor,Kochi,Kerala,Mobile App,PROD-007,Running Shoes,Fashion,1,1999,15,1999,299.85,1699.15,1239.38,459.77,Wallet,Delivered,17-02-2025
+ORD-00531,20-10-2025,CUST-0137,Karan Chopra,Hyderabad,Telangana,Mobile App,PROD-004,Smart Watch,Electronics,2,2623.95,25,5247.9,1311.97,3935.93,3673.53,262.4,Wallet,Delivered,21-10-2025
+ORD-00532,22-10-2025,CUST-0177,Meera Sharma,Pune,Maharashtra,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,5,1499,74.95,1424.05,1019.32,404.73,Credit Card,Delivered,25-10-2025
+ORD-00533,29-06-2025,CUST-0419,Ayaan Mehta,Bengaluru,Karnataka,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,3,261.45,15,784.35,117.65,666.7,533.36,133.34,Debit Card,Shipped,
+ORD-00534,21-03-2025,CUST-0076,Pooja Joshi,Hyderabad,Telangana,Website,PROD-013,Fiction Book,Books,2,331.55,0,663.1,0,663.1,530.48,132.62,Debit Card,Processing,
+ORD-00535,22-12-2025,CUST-0276,Reyansh Mehta,Pune,Maharashtra,Marketplace,PROD-013,Fiction Book,Books,1,331.55,5,331.55,16.58,314.97,265.24,49.73,Net Banking,Delivered,28-12-2025
+ORD-00536,13-05-2025,CUST-0343,Aarav Yadav,Bhopal,Madhya Pradesh,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,399,15,399,59.85,0,0,0,Wallet,Cancelled,
+ORD-00537,27-09-2025,CUST-0317,Krishna Verma,Kochi,Kerala,Mobile App,PROD-001,Wireless Mouse,Electronics,1,599,0,599,0,0,0,0,Wallet,Cancelled,
+ORD-00538,05-01-2025,CUST-0150,Pooja Yadav,Chandigarh,Chandigarh,Website,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,Cash on Delivery,Delivered,06-01-2025
+ORD-00539,18-09-2025,CUST-0102,Aarohi Nair,Lucknow,Uttar Pradesh,Marketplace,PROD-012,Notebook Set,Stationery,1,208.95,0,208.95,0,208.95,156.71,52.24,Wallet,Delivered,20-09-2025
+ORD-00540,12-01-2025,CUST-0010,Diya Malhotra,Jaipur,Rajasthan,Mobile App,PROD-001,Wireless Mouse,Electronics,1,599,10,599,59.9,539.1,431.28,107.82,Wallet,Shipped,
+ORD-00541,04-06-2025,CUST-0132,Nikhil Yadav,Kochi,Kerala,Website,PROD-004,Smart Watch,Electronics,5,2499,25,12495,3123.75,9371.25,8746.5,624.75,Net Banking,Delivered,10-06-2025
+ORD-00542,24-05-2025,CUST-0196,Aarohi Roy,Mumbai,Maharashtra,Marketplace,PROD-004,Smart Watch,Electronics,1,2499,20,2499,499.8,0,0,0,Wallet,Cancelled,
+ORD-00543,27-04-2025,CUST-0169,Saanvi Jain,Indore,Madhya Pradesh,Website,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Credit Card,Processing,
+ORD-00544,01-12-2025,CUST-0353,Rohan Mishra,Chandigarh,Chandigarh,Website,PROD-003,USB-C Cable,Electronics,2,299,10,598,59.8,538.2,448.5,89.7,Cash on Delivery,Delivered,04-12-2025
+ORD-00545,16-03-2025,CUST-0273,Neha Singh,Mumbai,Maharashtra,Website,PROD-011,Desk Lamp,Home & Kitchen,4,799,20,3196,639.2,2556.8,2269.16,287.64,Debit Card,Processing,
+ORD-00546,16-03-2025,CUST-0382,Kavya Iyer,Kolkata,West Bengal,Website,PROD-012,Notebook Set,Stationery,1,199,0,199,0,199,149.25,49.75,Credit Card,Delivered,20-03-2025
+ORD-00547,24-02-2025,CUST-0291,Meera Reddy,Ghaziabad,Uttar Pradesh,Marketplace,PROD-003,USB-C Cable,Electronics,1,313.95,15,313.95,47.09,266.86,235.46,31.4,Credit Card,Delivered,01-03-2025
+ORD-00548,29-04-2025,CUST-0310,Myra Malhotra,Bengaluru,Karnataka,Website,PROD-011,Desk Lamp,Home & Kitchen,1,799,0,799,0,799,567.29,231.71,Cash on Delivery,Processing,
+ORD-00549,09-09-2025,CUST-0139,Ira Reddy,Kolkata,West Bengal,Marketplace,PROD-008,Backpack,Fashion,1,1234.05,0,1234.05,0,0,0,0,Wallet,Returned,10-09-2025
+ORD-00550,14-04-2025,CUST-0251,Rohan Das,Chandigarh,Chandigarh,Mobile App,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,Credit Card,Processing,
+ORD-00551,07-08-2025,CUST-0314,Neha Saxena,Bhopal,Madhya Pradesh,Marketplace,PROD-007,Running Shoes,Fashion,2,1999,10,3998,399.8,3598.2,2478.76,1119.44,Net Banking,Delivered,11-08-2025
+ORD-00552,26-09-2025,CUST-0022,Nikhil Reddy,Mumbai,Maharashtra,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,3,838.95,15,2516.85,377.53,2139.32,1786.96,352.36,Net Banking,Shipped,
+ORD-00553,22-07-2025,CUST-0204,Nikhil Joshi,Hyderabad,Telangana,Mobile App,PROD-012,Notebook Set,Stationery,1,189.05,5,189.05,9.45,179.6,141.79,37.81,Cash on Delivery,Delivered,26-07-2025
+ORD-00554,27-03-2025,CUST-0331,Saanvi Gupta,Indore,Madhya Pradesh,Marketplace,PROD-007,Running Shoes,Fashion,1,2098.95,20,2098.95,419.79,1679.16,1301.35,377.81,Net Banking,Delivered,31-03-2025
+ORD-00555,27-02-2025,CUST-0166,Saanvi Sharma,Bengaluru,Karnataka,Website,PROD-003,USB-C Cable,Electronics,2,313.95,20,627.9,125.58,502.32,470.92,31.4,Cash on Delivery,Shipped,
+ORD-00556,30-10-2025,CUST-0355,Rahul Kumar,Mumbai,Maharashtra,Marketplace,PROD-015,Resistance Bands,Sports,2,499,0,998,0,998,688.62,309.38,Wallet,Delivered,02-11-2025
+ORD-00557,05-03-2025,CUST-0363,Aadhya Mishra,Mumbai,Maharashtra,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,5,1499,74.95,1424.05,1019.32,404.73,Credit Card,Processing,
+ORD-00558,13-07-2025,CUST-0077,Sai Patel,Ghaziabad,Uttar Pradesh,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,15,399,59.85,0,0,0,Wallet,Returned,19-07-2025
+ORD-00559,27-01-2025,CUST-0093,Vihaan Patel,Chennai,Tamil Nadu,Website,PROD-007,Running Shoes,Fashion,1,1999,15,1999,299.85,0,0,0,UPI,Cancelled,
+ORD-00560,15-11-2025,CUST-0312,Nikhil Kapoor,Lucknow,Uttar Pradesh,Website,PROD-013,Fiction Book,Books,1,349,5,349,17.45,0,0,0,Credit Card,Returned,16-11-2025
+ORD-00561,29-10-2025,CUST-0004,Ayaan Jain,Ghaziabad,Uttar Pradesh,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,759.05,5,759.05,37.95,721.1,538.93,182.17,Net Banking,Processing,
+ORD-00562,18-11-2025,CUST-0179,Vivaan Patel,Bengaluru,Karnataka,Website,PROD-009,Water Bottle,Home & Kitchen,3,399,0,1197,0,1197,837.9,359.1,Wallet,Delivered,24-11-2025
+ORD-00563,23-10-2025,CUST-0092,Sai Joshi,Delhi,Delhi,Marketplace,PROD-014,Yoga Mat,Sports,2,949.05,0,1898.1,0,1898.1,1252.75,645.35,Wallet,Delivered,27-10-2025
+ORD-00564,21-12-2025,CUST-0297,Diya Verma,Jaipur,Rajasthan,Website,PROD-012,Notebook Set,Stationery,2,199,15,398,59.7,0,0,0,Debit Card,Cancelled,
+ORD-00565,15-06-2025,CUST-0034,Ishaan Kapoor,Chandigarh,Chandigarh,Website,PROD-006,Cotton T-Shirt,Fashion,3,499,15,1497,224.55,1272.45,973.05,299.4,UPI,Processing,
+ORD-00566,22-12-2025,CUST-0108,Meera Verma,Hyderabad,Telangana,Website,PROD-014,Yoga Mat,Sports,1,1048.95,10,1048.95,104.89,0,0,0,Net Banking,Cancelled,
+ORD-00567,19-11-2025,CUST-0148,Ira Roy,Indore,Madhya Pradesh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,5,418.95,5,2094.75,104.74,0,0,0,Debit Card,Returned,25-11-2025
+ORD-00568,27-09-2025,CUST-0255,Aarohi Kapoor,Ghaziabad,Uttar Pradesh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,5,249,5,1245,62.25,1182.75,846.6,336.15,Credit Card,Processing,
+ORD-00569,09-11-2025,CUST-0321,Sneha Singh,Mumbai,Maharashtra,Marketplace,PROD-004,Smart Watch,Electronics,2,2374.05,25,4748.1,1187.03,3561.07,3323.67,237.4,Credit Card,Delivered,13-11-2025
+ORD-00570,12-11-2025,CUST-0109,Aarav Mehta,Kochi,Kerala,Marketplace,PROD-007,Running Shoes,Fashion,1,2098.95,0,2098.95,0,0,0,0,Debit Card,Cancelled,
+ORD-00571,11-05-2025,CUST-0059,Priya Das,Pune,Maharashtra,Mobile App,PROD-013,Fiction Book,Books,1,366.45,0,366.45,0,0,0,0,Cash on Delivery,Returned,12-05-2025
+ORD-00572,19-10-2025,CUST-0345,Myra Kapoor,Pune,Maharashtra,Website,PROD-010,Coffee Mug,Home & Kitchen,4,249,15,996,149.4,0,0,0,Wallet,Returned,22-10-2025
+ORD-00573,11-03-2025,CUST-0402,Amit Chopra,Indore,Madhya Pradesh,Marketplace,PROD-008,Backpack,Fashion,1,1363.95,5,1363.95,68.2,1295.75,913.85,381.9,UPI,Delivered,15-03-2025
+ORD-00574,24-09-2025,CUST-0296,Priya Das,Lucknow,Uttar Pradesh,Mobile App,PROD-005,Laptop Stand,Accessories,2,943.95,10,1887.9,188.79,1699.11,1378.17,320.94,UPI,Delivered,26-09-2025
+ORD-00575,18-03-2025,CUST-0085,Riya Roy,Ahmedabad,Gujarat,Mobile App,PROD-005,Laptop Stand,Accessories,3,899,0,2697,0,2697,1968.81,728.19,Credit Card,Processing,
+ORD-00576,01-11-2025,CUST-0212,Aditya Kapoor,Bhopal,Madhya Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,3,1499,15,4497,674.55,3822.45,3057.96,764.49,Debit Card,Delivered,04-11-2025
+ORD-00577,20-08-2025,CUST-0402,Vivaan Mehta,Bengaluru,Karnataka,Website,PROD-014,Yoga Mat,Sports,4,999,0,3996,0,3996,2637.36,1358.64,Cash on Delivery,Delivered,23-08-2025
+ORD-00578,17-09-2025,CUST-0376,Pooja Mishra,Hyderabad,Telangana,Mobile App,PROD-001,Wireless Mouse,Electronics,2,599,20,1198,239.6,958.4,862.56,95.84,Debit Card,Delivered,21-09-2025
+ORD-00579,15-03-2025,CUST-0371,Vivaan Nair,Ahmedabad,Gujarat,Mobile App,PROD-013,Fiction Book,Books,3,366.45,15,1099.35,164.9,934.45,879.48,54.97,Wallet,Delivered,17-03-2025
+ORD-00580,25-09-2025,CUST-0240,Nikhil Verma,Chandigarh,Chandigarh,Website,PROD-002,Bluetooth Headphones,Electronics,1,1573.95,20,1573.95,314.79,1259.16,1070.29,188.87,Net Banking,Delivered,28-09-2025
+ORD-00581,04-12-2025,CUST-0103,Reyansh Joshi,Ahmedabad,Gujarat,Mobile App,PROD-012,Notebook Set,Stationery,1,199,10,199,19.9,179.1,149.25,29.85,Net Banking,Delivered,07-12-2025
+ORD-00582,13-06-2025,CUST-0008,Meera Jain,Bengaluru,Karnataka,Marketplace,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,UPI,Delivered,14-06-2025
+ORD-00583,16-04-2025,CUST-0294,Ayaan Kumar,Bhopal,Madhya Pradesh,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,0,0,0,Debit Card,Returned,19-04-2025
+ORD-00584,10-11-2025,CUST-0055,Aadhya Verma,Delhi,Delhi,Website,PROD-015,Resistance Bands,Sports,1,499,5,499,24.95,474.05,344.31,129.74,Cash on Delivery,Shipped,
+ORD-00585,20-07-2025,CUST-0171,Amit Mehta,Ghaziabad,Uttar Pradesh,Marketplace,PROD-003,USB-C Cable,Electronics,2,299,20,598,119.6,478.4,448.5,29.9,Wallet,Delivered,23-07-2025
+ORD-00586,01-10-2025,CUST-0417,Sneha Nair,Ghaziabad,Uttar Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,4,1499,15,5996,899.4,5096.6,4077.28,1019.32,Cash on Delivery,Delivered,02-10-2025
+ORD-00587,08-06-2025,CUST-0316,Krishna Malhotra,Hyderabad,Telangana,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,2,799,15,1598,239.7,1358.3,1134.58,223.72,Credit Card,Delivered,10-06-2025
+ORD-00588,25-12-2025,CUST-0034,Myra Singh,Jaipur,Rajasthan,Mobile App,PROD-015,Resistance Bands,Sports,2,499,15,998,149.7,848.3,688.62,159.68,Cash on Delivery,Shipped,
+ORD-00589,25-08-2025,CUST-0053,Aadhya Singh,Ghaziabad,Uttar Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,1,1048.95,15,1048.95,157.34,891.61,692.31,199.3,Net Banking,Delivered,30-08-2025
+ORD-00590,29-11-2025,CUST-0318,Ayaan Jain,Ghaziabad,Uttar Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,2,1499,10,2998,299.8,2698.2,2038.64,659.56,Cash on Delivery,Shipped,
+ORD-00591,16-07-2025,CUST-0291,Sneha Das,Kolkata,West Bengal,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1573.95,15,1573.95,236.09,0,0,0,Wallet,Returned,20-07-2025
+ORD-00592,01-05-2025,CUST-0304,Meera Nair,Chandigarh,Chandigarh,Mobile App,PROD-003,USB-C Cable,Electronics,2,313.95,0,627.9,0,627.9,470.92,156.98,Net Banking,Shipped,
+ORD-00593,19-02-2025,CUST-0056,Priya Roy,Mumbai,Maharashtra,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,Debit Card,Processing,
+ORD-00594,11-09-2025,CUST-0387,Rahul Sharma,Indore,Madhya Pradesh,Website,PROD-011,Desk Lamp,Home & Kitchen,2,799,0,1598,0,1598,1134.58,463.42,Wallet,Processing,
+ORD-00595,18-03-2025,CUST-0349,Nikhil Das,Jaipur,Rajasthan,Mobile App,PROD-008,Backpack,Fashion,1,1363.95,5,1363.95,68.2,1295.75,913.85,381.9,Net Banking,Delivered,20-03-2025
+ORD-00596,14-12-2025,CUST-0005,Meera Mishra,Mumbai,Maharashtra,Mobile App,PROD-005,Laptop Stand,Accessories,3,899,20,2697,539.4,2157.6,1968.81,188.79,Credit Card,Processing,
+ORD-00597,31-05-2025,CUST-0287,Amit Malhotra,Delhi,Delhi,Website,PROD-001,Wireless Mouse,Electronics,1,569.05,10,569.05,56.91,0,0,0,Debit Card,Cancelled,
+ORD-00598,16-01-2025,CUST-0196,Ira Jain,Bhopal,Madhya Pradesh,Website,PROD-004,Smart Watch,Electronics,1,2499,10,2499,249.9,2249.1,1749.3,499.8,Wallet,Shipped,
+ORD-00599,30-03-2025,CUST-0148,Pooja Patel,Chandigarh,Chandigarh,Website,PROD-008,Backpack,Fashion,1,1299,10,1299,129.9,1169.1,870.33,298.77,UPI,Shipped,
+ORD-00600,06-02-2025,CUST-0044,Arjun Chopra,Ahmedabad,Gujarat,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,15,799,119.85,679.15,567.29,111.86,Wallet,Shipped,
+ORD-00601,06-11-2025,CUST-0420,Saanvi Yadav,Kolkata,West Bengal,Mobile App,PROD-015,Resistance Bands,Sports,1,523.95,0,523.95,0,523.95,361.53,162.42,Credit Card,Processing,
+ORD-00602,06-04-2025,CUST-0138,Ira Jain,Bhopal,Madhya Pradesh,Marketplace,PROD-007,Running Shoes,Fashion,2,1999,10,3998,399.8,3598.2,2478.76,1119.44,Debit Card,Processing,
+ORD-00603,18-01-2025,CUST-0073,Neha Mishra,Ghaziabad,Uttar Pradesh,Mobile App,PROD-001,Wireless Mouse,Electronics,2,569.05,10,1138.1,113.81,1024.29,819.43,204.86,Cash on Delivery,Shipped,
+ORD-00604,22-09-2025,CUST-0380,Priya Gupta,Jaipur,Rajasthan,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,0,0,0,Wallet,Cancelled,
+ORD-00605,04-10-2025,CUST-0241,Saanvi Mishra,Lucknow,Uttar Pradesh,Mobile App,PROD-013,Fiction Book,Books,2,349,10,698,69.8,0,0,0,Net Banking,Returned,05-10-2025
+ORD-00606,19-06-2025,CUST-0356,Kavya Roy,Chennai,Tamil Nadu,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,25,1999,499.75,1499.25,1239.38,259.87,Debit Card,Delivered,20-06-2025
+ORD-00607,16-10-2025,CUST-0150,Sneha Roy,Ghaziabad,Uttar Pradesh,Website,PROD-005,Laptop Stand,Accessories,1,899,5,899,44.95,854.05,656.27,197.78,Debit Card,Delivered,22-10-2025
+ORD-00608,06-09-2025,CUST-0144,Krishna Iyer,Chennai,Tamil Nadu,Website,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,Wallet,Delivered,11-09-2025
+ORD-00609,27-02-2025,CUST-0414,Sai Iyer,Ahmedabad,Gujarat,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,249,10,249,24.9,224.1,169.32,54.78,Credit Card,Shipped,
+ORD-00610,06-09-2025,CUST-0079,Amit Kapoor,Mumbai,Maharashtra,Mobile App,PROD-003,USB-C Cable,Electronics,2,299,15,598,89.7,508.3,448.5,59.8,Cash on Delivery,Delivered,11-09-2025
+ORD-00611,02-05-2025,CUST-0177,Vivaan Iyer,Ghaziabad,Uttar Pradesh,Website,PROD-011,Desk Lamp,Home & Kitchen,1,799,10,799,79.9,0,0,0,UPI,Cancelled,
+ORD-00612,27-03-2025,CUST-0243,Krishna Patel,Hyderabad,Telangana,Marketplace,PROD-008,Backpack,Fashion,1,1363.95,0,1363.95,0,1363.95,913.85,450.1,Cash on Delivery,Shipped,
+ORD-00613,07-01-2025,CUST-0022,Vihaan Jain,Lucknow,Uttar Pradesh,Marketplace,PROD-005,Laptop Stand,Accessories,4,899,5,3596,179.8,0,0,0,Debit Card,Cancelled,
+ORD-00614,10-08-2025,CUST-0051,Krishna Saxena,Chennai,Tamil Nadu,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,3,249,15,747,112.05,634.95,507.96,126.99,Cash on Delivery,Delivered,17-08-2025
+ORD-00615,12-12-2025,CUST-0354,Sai Das,Lucknow,Uttar Pradesh,Marketplace,PROD-012,Notebook Set,Stationery,1,199,10,199,19.9,179.1,149.25,29.85,UPI,Delivered,18-12-2025
+ORD-00616,11-12-2025,CUST-0229,Diya Reddy,Lucknow,Uttar Pradesh,Marketplace,PROD-001,Wireless Mouse,Electronics,3,569.05,0,1707.15,0,1707.15,1229.15,478,Debit Card,Delivered,17-12-2025
+ORD-00617,09-05-2025,CUST-0112,Meera Singh,Ghaziabad,Uttar Pradesh,Marketplace,PROD-004,Smart Watch,Electronics,1,2374.05,10,2374.05,237.41,0,0,0,UPI,Cancelled,
+ORD-00618,14-02-2025,CUST-0357,Sai Iyer,Kochi,Kerala,Mobile App,PROD-014,Yoga Mat,Sports,2,1048.95,5,2097.9,104.89,1993.01,1384.61,608.4,Cash on Delivery,Delivered,15-02-2025
+ORD-00619,05-12-2025,CUST-0132,Sai Gupta,Kochi,Kerala,Mobile App,PROD-015,Resistance Bands,Sports,1,499,5,499,24.95,474.05,344.31,129.74,UPI,Shipped,
+ORD-00620,15-07-2025,CUST-0252,Kavya Mehta,Bengaluru,Karnataka,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Cash on Delivery,Shipped,
+ORD-00621,02-04-2025,CUST-0330,Vihaan Nair,Hyderabad,Telangana,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,1,799,0,799,0,799,567.29,231.71,Debit Card,Processing,
+ORD-00622,22-02-2025,CUST-0255,Arjun Sharma,Kochi,Kerala,Website,PROD-001,Wireless Mouse,Electronics,1,599,10,599,59.9,539.1,431.28,107.82,Wallet,Shipped,
+ORD-00623,19-07-2025,CUST-0363,Karan Kapoor,Ghaziabad,Uttar Pradesh,Mobile App,PROD-005,Laptop Stand,Accessories,1,899,0,899,0,899,656.27,242.73,Cash on Delivery,Delivered,24-07-2025
+ORD-00624,26-07-2025,CUST-0197,Rohan Kapoor,Lucknow,Uttar Pradesh,Website,PROD-014,Yoga Mat,Sports,2,949.05,15,1898.1,284.71,1613.39,1252.75,360.64,Net Banking,Delivered,27-07-2025
+ORD-00625,02-10-2025,CUST-0332,Aditya Malhotra,Kolkata,West Bengal,Marketplace,PROD-015,Resistance Bands,Sports,5,499,0,2495,0,2495,1721.55,773.45,Debit Card,Delivered,08-10-2025
+ORD-00626,11-02-2025,CUST-0021,Aadhya Mehta,Bengaluru,Karnataka,Mobile App,PROD-014,Yoga Mat,Sports,1,999,15,999,149.85,849.15,659.34,189.81,Wallet,Processing,
+ORD-00627,19-07-2025,CUST-0225,Neha Mehta,Mumbai,Maharashtra,Website,PROD-015,Resistance Bands,Sports,1,499,10,499,49.9,0,0,0,UPI,Cancelled,
+ORD-00628,09-04-2025,CUST-0277,Rahul Joshi,Kolkata,West Bengal,Mobile App,PROD-001,Wireless Mouse,Electronics,2,599,10,1198,119.8,1078.2,862.56,215.64,Net Banking,Delivered,16-04-2025
+ORD-00629,19-08-2025,CUST-0414,Rahul Mishra,Kolkata,West Bengal,Mobile App,PROD-001,Wireless Mouse,Electronics,1,569.05,0,569.05,0,569.05,409.72,159.33,Wallet,Delivered,21-08-2025
+ORD-00630,02-10-2025,CUST-0073,Myra Sharma,Delhi,Delhi,Mobile App,PROD-003,USB-C Cable,Electronics,2,284.05,0,568.1,0,0,0,0,Net Banking,Cancelled,
+ORD-00631,24-01-2025,CUST-0407,Vihaan Nair,Ahmedabad,Gujarat,Marketplace,PROD-004,Smart Watch,Electronics,2,2499,0,4998,0,4998,3498.6,1499.4,Credit Card,Delivered,27-01-2025
+ORD-00632,30-10-2025,CUST-0113,Aditya Mehta,Ghaziabad,Uttar Pradesh,Mobile App,PROD-002,Bluetooth Headphones,Electronics,3,1499,0,4497,0,0,0,0,Debit Card,Returned,04-11-2025
+ORD-00633,14-12-2025,CUST-0407,Reyansh Verma,Lucknow,Uttar Pradesh,Marketplace,PROD-007,Running Shoes,Fashion,1,2098.95,25,2098.95,524.74,1574.21,1301.35,272.86,Credit Card,Delivered,17-12-2025
+ORD-00634,21-06-2025,CUST-0190,Kiara Kumar,Bengaluru,Karnataka,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,0,0,0,Credit Card,Cancelled,
+ORD-00635,25-10-2025,CUST-0009,Nikhil Kapoor,Kolkata,West Bengal,Website,PROD-001,Wireless Mouse,Electronics,1,628.95,15,628.95,94.34,0,0,0,UPI,Returned,27-10-2025
+ORD-00636,04-01-2025,CUST-0356,Sneha Kapoor,Indore,Madhya Pradesh,Marketplace,PROD-003,USB-C Cable,Electronics,4,313.95,10,1255.8,125.58,1130.22,941.85,188.37,Credit Card,Delivered,08-01-2025
+ORD-00637,16-04-2025,CUST-0355,Vivaan Roy,Hyderabad,Telangana,Website,PROD-003,USB-C Cable,Electronics,2,299,10,598,59.8,538.2,448.5,89.7,Wallet,Delivered,21-04-2025
+ORD-00638,13-09-2025,CUST-0286,Ayaan Mehta,Pune,Maharashtra,Website,PROD-010,Coffee Mug,Home & Kitchen,4,249,10,996,99.6,896.4,677.28,219.12,Net Banking,Shipped,
+ORD-00639,18-02-2025,CUST-0395,Rahul Mehta,Lucknow,Uttar Pradesh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,261.45,15,261.45,39.22,222.23,177.79,44.44,UPI,Delivered,22-02-2025
+ORD-00640,10-04-2025,CUST-0344,Kavya Verma,Jaipur,Rajasthan,Website,PROD-002,Bluetooth Headphones,Electronics,2,1499,10,2998,299.8,2698.2,2038.64,659.56,Wallet,Delivered,12-04-2025
+ORD-00641,06-07-2025,CUST-0023,Vihaan Verma,Kochi,Kerala,Marketplace,PROD-005,Laptop Stand,Accessories,1,943.95,0,943.95,0,0,0,0,Credit Card,Returned,10-07-2025
+ORD-00642,22-03-2025,CUST-0228,Riya Saxena,Indore,Madhya Pradesh,Mobile App,PROD-013,Fiction Book,Books,1,331.55,10,331.55,33.16,298.39,265.24,33.15,Cash on Delivery,Delivered,28-03-2025
+ORD-00643,12-04-2025,CUST-0122,Neha Chopra,Pune,Maharashtra,Website,PROD-012,Notebook Set,Stationery,2,189.05,0,378.1,0,378.1,283.58,94.52,Cash on Delivery,Delivered,13-04-2025
+ORD-00644,23-04-2025,CUST-0233,Sai Yadav,Bengaluru,Karnataka,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,5,1499,74.95,1424.05,1019.32,404.73,Credit Card,Delivered,28-04-2025
+ORD-00645,23-08-2025,CUST-0017,Rohan Saxena,Hyderabad,Telangana,Website,PROD-012,Notebook Set,Stationery,1,199,5,199,9.95,189.05,149.25,39.8,Debit Card,Delivered,25-08-2025
+ORD-00646,11-03-2025,CUST-0152,Meera Kumar,Kochi,Kerala,Marketplace,PROD-002,Bluetooth Headphones,Electronics,3,1499,5,4497,224.85,4272.15,3057.96,1214.19,Net Banking,Delivered,13-03-2025
+ORD-00647,29-03-2025,CUST-0251,Pooja Mehta,Kolkata,West Bengal,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,4,236.55,15,946.2,141.93,0,0,0,Cash on Delivery,Returned,03-04-2025
+ORD-00648,25-08-2025,CUST-0297,Ayaan Saxena,Hyderabad,Telangana,Website,PROD-005,Laptop Stand,Accessories,1,899,5,899,44.95,854.05,656.27,197.78,Net Banking,Delivered,29-08-2025
+ORD-00649,03-01-2025,CUST-0018,Ira Mishra,Bhopal,Madhya Pradesh,Mobile App,PROD-007,Running Shoes,Fashion,5,1999,0,9995,0,0,0,0,Cash on Delivery,Returned,08-01-2025
+ORD-00650,23-12-2025,CUST-0355,Neha Chopra,Lucknow,Uttar Pradesh,Website,PROD-014,Yoga Mat,Sports,1,949.05,5,949.05,47.45,0,0,0,Credit Card,Returned,24-12-2025
+ORD-00651,03-07-2025,CUST-0157,Sai Nair,Jaipur,Rajasthan,Marketplace,PROD-005,Laptop Stand,Accessories,1,854.05,25,854.05,213.51,0,0,0,Wallet,Cancelled,
+ORD-00652,26-10-2025,CUST-0208,Sai Malhotra,Chandigarh,Chandigarh,Marketplace,PROD-001,Wireless Mouse,Electronics,4,599,5,2396,119.8,0,0,0,Cash on Delivery,Cancelled,
+ORD-00653,27-12-2025,CUST-0171,Aarohi Verma,Indore,Madhya Pradesh,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,10,799,79.9,0,0,0,Cash on Delivery,Cancelled,
+ORD-00654,19-05-2025,CUST-0042,Meera Das,Kochi,Kerala,Marketplace,PROD-012,Notebook Set,Stationery,4,199,10,796,79.6,0,0,0,UPI,Cancelled,
+ORD-00655,21-09-2025,CUST-0317,Vivaan Malhotra,Kolkata,West Bengal,Mobile App,PROD-015,Resistance Bands,Sports,2,474.05,20,948.1,189.62,758.48,654.19,104.29,Credit Card,Delivered,25-09-2025
+ORD-00656,28-11-2025,CUST-0277,Vihaan Kapoor,Bengaluru,Karnataka,Marketplace,PROD-009,Water Bottle,Home & Kitchen,2,399,10,798,79.8,718.2,558.6,159.6,Net Banking,Delivered,30-11-2025
+ORD-00657,26-12-2025,CUST-0349,Ira Iyer,Pune,Maharashtra,Website,PROD-004,Smart Watch,Electronics,2,2499,15,4998,749.7,4248.3,3498.6,749.7,UPI,Delivered,31-12-2025
+ORD-00658,10-07-2025,CUST-0273,Priya Jain,Jaipur,Rajasthan,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,474.05,10,474.05,47.41,0,0,0,Cash on Delivery,Cancelled,
+ORD-00659,14-11-2025,CUST-0042,Aadhya Kumar,Hyderabad,Telangana,Mobile App,PROD-006,Cotton T-Shirt,Fashion,2,474.05,20,948.1,189.62,758.48,616.26,142.22,UPI,Shipped,
+ORD-00660,25-02-2025,CUST-0267,Rahul Sharma,Bengaluru,Karnataka,Mobile App,PROD-003,USB-C Cable,Electronics,1,299,10,299,29.9,0,0,0,Cash on Delivery,Returned,27-02-2025
+ORD-00661,16-12-2025,CUST-0331,Aarav Joshi,Jaipur,Rajasthan,Website,PROD-009,Water Bottle,Home & Kitchen,4,399,5,1596,79.8,0,0,0,UPI,Cancelled,
+ORD-00662,12-01-2025,CUST-0297,Ananya Das,Ahmedabad,Gujarat,Mobile App,PROD-014,Yoga Mat,Sports,3,1048.95,15,3146.85,472.03,2674.82,2076.92,597.9,Net Banking,Delivered,16-01-2025
+ORD-00663,07-12-2025,CUST-0068,Nikhil Joshi,Chennai,Tamil Nadu,Website,PROD-012,Notebook Set,Stationery,1,199,10,199,19.9,179.1,149.25,29.85,Debit Card,Processing,
+ORD-00664,27-04-2025,CUST-0234,Sai Roy,Bengaluru,Karnataka,Website,PROD-008,Backpack,Fashion,1,1234.05,0,1234.05,0,1234.05,826.81,407.24,Wallet,Delivered,30-04-2025
+ORD-00665,02-10-2025,CUST-0022,Ananya Saxena,Bengaluru,Karnataka,Website,PROD-005,Laptop Stand,Accessories,1,899,0,899,0,899,656.27,242.73,Cash on Delivery,Delivered,03-10-2025
+ORD-00666,14-05-2025,CUST-0076,Diya Nair,Ahmedabad,Gujarat,Marketplace,PROD-006,Cotton T-Shirt,Fashion,1,474.05,10,474.05,47.41,426.64,308.13,118.51,Credit Card,Delivered,17-05-2025
+ORD-00667,01-10-2025,CUST-0164,Arjun Sharma,Kochi,Kerala,Marketplace,PROD-005,Laptop Stand,Accessories,1,899,0,899,0,899,656.27,242.73,Net Banking,Delivered,05-10-2025
+ORD-00668,17-09-2025,CUST-0342,Arjun Saxena,Kochi,Kerala,Marketplace,PROD-006,Cotton T-Shirt,Fashion,2,499,0,998,0,998,648.7,349.3,Cash on Delivery,Processing,
+ORD-00669,23-06-2025,CUST-0283,Vihaan Joshi,Bengaluru,Karnataka,Website,PROD-012,Notebook Set,Stationery,1,189.05,5,189.05,9.45,0,0,0,Cash on Delivery,Cancelled,
+ORD-00670,13-11-2025,CUST-0329,Reyansh Saxena,Delhi,Delhi,Marketplace,PROD-014,Yoga Mat,Sports,1,999,5,999,49.95,949.05,659.34,289.71,Credit Card,Processing,
+ORD-00671,23-05-2025,CUST-0045,Aarohi Yadav,Ahmedabad,Gujarat,Website,PROD-004,Smart Watch,Electronics,1,2499,10,2499,249.9,0,0,0,Cash on Delivery,Cancelled,
+ORD-00672,12-06-2025,CUST-0219,Diya Yadav,Kolkata,West Bengal,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,2,249,20,498,99.6,398.4,338.64,59.76,UPI,Delivered,18-06-2025
+ORD-00673,26-05-2025,CUST-0228,Neha Chopra,Mumbai,Maharashtra,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,523.95,25,523.95,130.99,392.96,340.57,52.39,Debit Card,Delivered,01-06-2025
+ORD-00674,25-03-2025,CUST-0307,Aditya Patel,Bengaluru,Karnataka,Website,PROD-013,Fiction Book,Books,2,349,20,698,139.6,0,0,0,Debit Card,Returned,30-03-2025
+ORD-00675,01-09-2025,CUST-0004,Ira Iyer,Kochi,Kerala,Mobile App,PROD-014,Yoga Mat,Sports,1,1048.95,0,1048.95,0,1048.95,692.31,356.64,Credit Card,Shipped,
+ORD-00676,12-10-2025,CUST-0196,Ishaan Jain,Hyderabad,Telangana,Mobile App,PROD-008,Backpack,Fashion,2,1299,15,2598,389.7,2208.3,1740.66,467.64,UPI,Delivered,19-10-2025
+ORD-00677,04-06-2025,CUST-0002,Arjun Iyer,Hyderabad,Telangana,Mobile App,PROD-014,Yoga Mat,Sports,2,999,5,1998,99.9,1898.1,1318.68,579.42,Wallet,Delivered,11-06-2025
+ORD-00678,22-11-2025,CUST-0353,Rahul Reddy,Kolkata,West Bengal,Website,PROD-008,Backpack,Fashion,1,1299,10,1299,129.9,1169.1,870.33,298.77,UPI,Delivered,26-11-2025
+ORD-00679,22-05-2025,CUST-0224,Pooja Iyer,Ghaziabad,Uttar Pradesh,Marketplace,PROD-008,Backpack,Fashion,5,1299,0,6495,0,6495,4351.65,2143.35,Wallet,Shipped,
+ORD-00680,01-09-2025,CUST-0084,Riya Verma,Delhi,Delhi,Website,PROD-012,Notebook Set,Stationery,3,208.95,5,626.85,31.34,0,0,0,Debit Card,Returned,04-09-2025
+ORD-00681,25-08-2025,CUST-0326,Kavya Malhotra,Chennai,Tamil Nadu,Website,PROD-015,Resistance Bands,Sports,2,474.05,5,948.1,47.41,900.69,654.19,246.5,Debit Card,Delivered,29-08-2025
+ORD-00682,30-05-2025,CUST-0094,Karan Singh,Kochi,Kerala,Marketplace,PROD-009,Water Bottle,Home & Kitchen,2,399,0,798,0,0,0,0,Credit Card,Cancelled,
+ORD-00683,06-10-2025,CUST-0358,Rohan Malhotra,Chennai,Tamil Nadu,Website,PROD-006,Cotton T-Shirt,Fashion,3,499,15,1497,224.55,0,0,0,Net Banking,Cancelled,
+ORD-00684,24-10-2025,CUST-0249,Ira Das,Chennai,Tamil Nadu,Website,PROD-006,Cotton T-Shirt,Fashion,3,523.95,0,1571.85,0,1571.85,1021.7,550.15,UPI,Delivered,31-10-2025
+ORD-00685,22-04-2025,CUST-0270,Pooja Jain,Ghaziabad,Uttar Pradesh,Marketplace,PROD-003,USB-C Cable,Electronics,1,313.95,15,313.95,47.09,0,0,0,Net Banking,Cancelled,
+ORD-00686,26-12-2025,CUST-0009,Myra Malhotra,Mumbai,Maharashtra,Mobile App,PROD-013,Fiction Book,Books,3,331.55,5,994.65,49.73,0,0,0,Wallet,Returned,28-12-2025
+ORD-00687,05-07-2025,CUST-0089,Rohan Joshi,Lucknow,Uttar Pradesh,Website,PROD-003,USB-C Cable,Electronics,3,313.95,20,941.85,188.37,0,0,0,Wallet,Returned,08-07-2025
+ORD-00688,02-03-2025,CUST-0067,Aditya Chopra,Chennai,Tamil Nadu,Marketplace,PROD-004,Smart Watch,Electronics,1,2499,10,2499,249.9,2249.1,1749.3,499.8,UPI,Delivered,04-03-2025
+ORD-00689,09-02-2025,CUST-0407,Priya Mishra,Hyderabad,Telangana,Marketplace,PROD-001,Wireless Mouse,Electronics,2,569.05,15,1138.1,170.72,967.38,819.43,147.95,UPI,Delivered,10-02-2025
+ORD-00690,29-08-2025,CUST-0050,Sneha Singh,Ahmedabad,Gujarat,Marketplace,PROD-002,Bluetooth Headphones,Electronics,3,1499,0,4497,0,4497,3057.96,1439.04,Credit Card,Delivered,05-09-2025
+ORD-00691,28-10-2025,CUST-0383,Krishna Saxena,Mumbai,Maharashtra,Mobile App,PROD-015,Resistance Bands,Sports,1,474.05,10,474.05,47.41,426.64,327.09,99.55,Debit Card,Delivered,04-11-2025
+ORD-00692,24-03-2025,CUST-0035,Vihaan Saxena,Lucknow,Uttar Pradesh,Website,PROD-014,Yoga Mat,Sports,1,999,15,999,149.85,849.15,659.34,189.81,Net Banking,Processing,
+ORD-00693,22-04-2025,CUST-0051,Kavya Mehta,Delhi,Delhi,Marketplace,PROD-012,Notebook Set,Stationery,1,208.95,0,208.95,0,0,0,0,Wallet,Cancelled,
+ORD-00694,01-09-2025,CUST-0195,Ira Mehta,Bengaluru,Karnataka,Marketplace,PROD-006,Cotton T-Shirt,Fashion,2,474.05,0,948.1,0,0,0,0,Credit Card,Returned,04-09-2025
+ORD-00695,28-07-2025,CUST-0070,Myra Malhotra,Mumbai,Maharashtra,Marketplace,PROD-002,Bluetooth Headphones,Electronics,2,1499,0,2998,0,2998,2038.64,959.36,Debit Card,Processing,
+ORD-00696,13-10-2025,CUST-0308,Neha Joshi,Kolkata,West Bengal,Marketplace,PROD-012,Notebook Set,Stationery,1,189.05,0,189.05,0,189.05,141.79,47.26,Cash on Delivery,Delivered,17-10-2025
+ORD-00697,26-04-2025,CUST-0411,Myra Malhotra,Hyderabad,Telangana,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,25,399,99.75,0,0,0,UPI,Returned,27-04-2025
+ORD-00698,12-12-2025,CUST-0044,Vihaan Patel,Ahmedabad,Gujarat,Mobile App,PROD-008,Backpack,Fashion,2,1363.95,5,2727.9,136.4,0,0,0,Cash on Delivery,Cancelled,
+ORD-00699,22-12-2025,CUST-0174,Reyansh Roy,Mumbai,Maharashtra,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,4,249,15,996,149.4,846.6,677.28,169.32,UPI,Delivered,24-12-2025
+ORD-00700,30-04-2025,CUST-0405,Sneha Yadav,Ghaziabad,Uttar Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,1,1048.95,5,1048.95,52.45,996.5,692.31,304.19,Cash on Delivery,Delivered,07-05-2025
+ORD-00701,08-12-2025,CUST-0233,Vihaan Singh,Chennai,Tamil Nadu,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,4,261.45,25,1045.8,261.45,784.35,711.14,73.21,Cash on Delivery,Delivered,15-12-2025
+ORD-00702,12-09-2025,CUST-0035,Myra Sharma,Bhopal,Madhya Pradesh,Website,PROD-004,Smart Watch,Electronics,2,2374.05,0,4748.1,0,4748.1,3323.67,1424.43,Cash on Delivery,Delivered,19-09-2025
+ORD-00703,06-11-2025,CUST-0339,Karan Mishra,Mumbai,Maharashtra,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,838.95,0,838.95,0,0,0,0,Cash on Delivery,Returned,07-11-2025
+ORD-00704,14-04-2025,CUST-0277,Kiara Sharma,Lucknow,Uttar Pradesh,Website,PROD-005,Laptop Stand,Accessories,2,899,5,1798,89.9,1708.1,1312.54,395.56,Cash on Delivery,Delivered,21-04-2025
+ORD-00705,02-03-2025,CUST-0091,Kiara Joshi,Jaipur,Rajasthan,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,15,1999,299.85,1699.15,1239.38,459.77,Credit Card,Delivered,03-03-2025
+ORD-00706,09-09-2025,CUST-0346,Myra Jain,Kochi,Kerala,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,10,1999,199.9,1799.1,1239.38,559.72,Net Banking,Delivered,14-09-2025
+ORD-00707,20-10-2025,CUST-0254,Riya Yadav,Delhi,Delhi,Marketplace,PROD-008,Backpack,Fashion,1,1363.95,15,1363.95,204.59,1159.36,913.85,245.51,Wallet,Shipped,
+ORD-00708,30-06-2025,CUST-0188,Diya Saxena,Ghaziabad,Uttar Pradesh,Website,PROD-013,Fiction Book,Books,4,331.55,0,1326.2,0,1326.2,1060.96,265.24,Wallet,Delivered,02-07-2025
+ORD-00709,24-06-2025,CUST-0339,Ayaan Reddy,Kolkata,West Bengal,Website,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Wallet,Delivered,25-06-2025
+ORD-00710,09-06-2025,CUST-0011,Kiara Das,Mumbai,Maharashtra,Website,PROD-010,Coffee Mug,Home & Kitchen,1,249,10,249,24.9,224.1,169.32,54.78,Cash on Delivery,Delivered,11-06-2025
+ORD-00711,03-12-2025,CUST-0241,Riya Sharma,Chennai,Tamil Nadu,Mobile App,PROD-014,Yoga Mat,Sports,1,999,10,999,99.9,899.1,659.34,239.76,Cash on Delivery,Delivered,09-12-2025
+ORD-00712,20-10-2025,CUST-0346,Reyansh Das,Mumbai,Maharashtra,Mobile App,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,0,0,0,Net Banking,Cancelled,
+ORD-00713,08-12-2025,CUST-0275,Reyansh Joshi,Hyderabad,Telangana,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,499,0,499,0,499,324.35,174.65,UPI,Shipped,
+ORD-00714,02-06-2025,CUST-0049,Riya Das,Bhopal,Madhya Pradesh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,0,236.55,0,0,0,0,UPI,Returned,07-06-2025
+ORD-00715,18-10-2025,CUST-0155,Aarohi Joshi,Kochi,Kerala,Mobile App,PROD-013,Fiction Book,Books,1,349,5,349,17.45,331.55,279.2,52.35,Wallet,Delivered,24-10-2025
+ORD-00716,04-10-2025,CUST-0093,Nikhil Sharma,Lucknow,Uttar Pradesh,Marketplace,PROD-006,Cotton T-Shirt,Fashion,1,523.95,5,523.95,26.2,497.75,340.57,157.18,Wallet,Shipped,
+ORD-00717,22-09-2025,CUST-0273,Sneha Roy,Chennai,Tamil Nadu,Mobile App,PROD-014,Yoga Mat,Sports,1,999,5,999,49.95,0,0,0,Net Banking,Cancelled,
+ORD-00718,17-11-2025,CUST-0351,Karan Joshi,Hyderabad,Telangana,Mobile App,PROD-001,Wireless Mouse,Electronics,1,599,5,599,29.95,569.05,431.28,137.77,Cash on Delivery,Delivered,23-11-2025
+ORD-00719,13-06-2025,CUST-0147,Rahul Kumar,Chandigarh,Chandigarh,Mobile App,PROD-014,Yoga Mat,Sports,3,999,0,2997,0,2997,1978.02,1018.98,Wallet,Shipped,
+ORD-00720,04-11-2025,CUST-0159,Saanvi Kapoor,Delhi,Delhi,Marketplace,PROD-004,Smart Watch,Electronics,1,2499,0,2499,0,2499,1749.3,749.7,Cash on Delivery,Delivered,11-11-2025
+ORD-00721,05-08-2025,CUST-0405,Sneha Iyer,Bengaluru,Karnataka,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,3,799,0,2397,0,2397,1701.87,695.13,Net Banking,Delivered,08-08-2025
+ORD-00722,01-04-2025,CUST-0043,Ananya Roy,Kochi,Kerala,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,3,799,20,2397,479.4,1917.6,1701.87,215.73,UPI,Delivered,02-04-2025
+ORD-00723,28-07-2025,CUST-0072,Ayaan Singh,Kolkata,West Bengal,Marketplace,PROD-015,Resistance Bands,Sports,1,474.05,10,474.05,47.41,0,0,0,Wallet,Returned,03-08-2025
+ORD-00724,14-09-2025,CUST-0129,Myra Gupta,Kochi,Kerala,Website,PROD-015,Resistance Bands,Sports,1,523.95,10,523.95,52.4,471.55,361.53,110.02,Net Banking,Processing,
+ORD-00725,04-03-2025,CUST-0217,Reyansh Patel,Bhopal,Madhya Pradesh,Website,PROD-013,Fiction Book,Books,3,366.45,0,1099.35,0,1099.35,879.48,219.87,Credit Card,Shipped,
+ORD-00726,20-04-2025,CUST-0192,Rohan Singh,Delhi,Delhi,Mobile App,PROD-005,Laptop Stand,Accessories,1,943.95,0,943.95,0,943.95,689.08,254.87,Net Banking,Shipped,
+ORD-00727,05-08-2025,CUST-0158,Aarav Roy,Pune,Maharashtra,Website,PROD-008,Backpack,Fashion,2,1299,20,2598,519.6,2078.4,1740.66,337.74,Wallet,Shipped,
+ORD-00728,06-12-2025,CUST-0197,Ishaan Malhotra,Chennai,Tamil Nadu,Marketplace,PROD-013,Fiction Book,Books,4,349,10,1396,139.6,1256.4,1116.8,139.6,UPI,Processing,
+ORD-00729,01-10-2025,CUST-0155,Aditya Reddy,Indore,Madhya Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,1,949.05,5,949.05,47.45,901.6,626.37,275.23,Credit Card,Shipped,
+ORD-00730,24-03-2025,CUST-0042,Amit Kapoor,Kochi,Kerala,Mobile App,PROD-015,Resistance Bands,Sports,1,499,0,499,0,499,344.31,154.69,Wallet,Delivered,27-03-2025
+ORD-00731,31-07-2025,CUST-0134,Aarohi Gupta,Chandigarh,Chandigarh,Mobile App,PROD-015,Resistance Bands,Sports,3,474.05,10,1422.15,142.22,1279.93,981.28,298.65,Cash on Delivery,Delivered,06-08-2025
+ORD-00732,05-11-2025,CUST-0027,Rahul Kumar,Bhopal,Madhya Pradesh,Marketplace,PROD-012,Notebook Set,Stationery,3,199,15,597,89.55,507.45,447.75,59.7,Cash on Delivery,Delivered,12-11-2025
+ORD-00733,25-11-2025,CUST-0043,Vihaan Kumar,Pune,Maharashtra,Website,PROD-003,USB-C Cable,Electronics,1,299,0,299,0,299,224.25,74.75,Net Banking,Processing,
+ORD-00734,29-11-2025,CUST-0245,Pooja Patel,Kochi,Kerala,Mobile App,PROD-013,Fiction Book,Books,1,349,10,349,34.9,314.1,279.2,34.9,Credit Card,Delivered,03-12-2025
+ORD-00735,18-12-2025,CUST-0094,Aadhya Yadav,Mumbai,Maharashtra,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,3,249,15,747,112.05,634.95,507.96,126.99,Credit Card,Shipped,
+ORD-00736,11-01-2025,CUST-0102,Krishna Kumar,Indore,Madhya Pradesh,Website,PROD-001,Wireless Mouse,Electronics,4,599,10,2396,239.6,2156.4,1725.12,431.28,Cash on Delivery,Delivered,15-01-2025
+ORD-00737,13-11-2025,CUST-0061,Aarav Mishra,Bengaluru,Karnataka,Mobile App,PROD-007,Running Shoes,Fashion,2,1999,0,3998,0,3998,2478.76,1519.24,Cash on Delivery,Processing,
+ORD-00738,11-12-2025,CUST-0137,Ishaan Kapoor,Chandigarh,Chandigarh,Mobile App,PROD-008,Backpack,Fashion,1,1299,10,1299,129.9,0,0,0,Credit Card,Returned,18-12-2025
+ORD-00739,09-08-2025,CUST-0097,Ira Kumar,Bhopal,Madhya Pradesh,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,0,0,0,Credit Card,Cancelled,
+ORD-00740,15-01-2025,CUST-0299,Priya Nair,Indore,Madhya Pradesh,Website,PROD-005,Laptop Stand,Accessories,4,899,0,3596,0,3596,2625.08,970.92,UPI,Delivered,18-01-2025
+ORD-00741,29-08-2025,CUST-0197,Rohan Chopra,Ahmedabad,Gujarat,Marketplace,PROD-003,USB-C Cable,Electronics,3,299,25,897,224.25,672.75,672.75,0,Net Banking,Delivered,04-09-2025
+ORD-00742,12-05-2025,CUST-0182,Meera Roy,Indore,Madhya Pradesh,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,Wallet,Delivered,16-05-2025
+ORD-00743,24-01-2025,CUST-0190,Arjun Jain,Kolkata,West Bengal,Website,PROD-001,Wireless Mouse,Electronics,1,599,10,599,59.9,0,0,0,Net Banking,Cancelled,
+ORD-00744,02-04-2025,CUST-0046,Ananya Mishra,Indore,Madhya Pradesh,Mobile App,PROD-005,Laptop Stand,Accessories,1,899,5,899,44.95,854.05,656.27,197.78,Credit Card,Shipped,
+ORD-00745,14-05-2025,CUST-0383,Diya Chopra,Chandigarh,Chandigarh,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,25,1499,374.75,0,0,0,Debit Card,Returned,17-05-2025
+ORD-00746,10-11-2025,CUST-0378,Myra Patel,Kolkata,West Bengal,Marketplace,PROD-014,Yoga Mat,Sports,2,999,0,1998,0,1998,1318.68,679.32,Wallet,Delivered,13-11-2025
+ORD-00747,22-11-2025,CUST-0241,Krishna Kumar,Hyderabad,Telangana,Marketplace,PROD-013,Fiction Book,Books,1,331.55,0,331.55,0,331.55,265.24,66.31,Cash on Delivery,Delivered,23-11-2025
+ORD-00748,12-08-2025,CUST-0288,Myra Nair,Jaipur,Rajasthan,Mobile App,PROD-002,Bluetooth Headphones,Electronics,5,1424.05,20,7120.25,1424.05,5696.2,4841.77,854.43,UPI,Delivered,18-08-2025
+ORD-00749,17-03-2025,CUST-0384,Aarohi Iyer,Bengaluru,Karnataka,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,0,0,0,Wallet,Returned,19-03-2025
+ORD-00750,27-10-2025,CUST-0093,Ira Gupta,Kochi,Kerala,Website,PROD-004,Smart Watch,Electronics,2,2623.95,25,5247.9,1311.97,3935.93,3673.53,262.4,Cash on Delivery,Processing,
+ORD-00751,13-12-2025,CUST-0055,Amit Das,Kolkata,West Bengal,Website,PROD-002,Bluetooth Headphones,Electronics,3,1424.05,0,4272.15,0,4272.15,2905.06,1367.09,UPI,Delivered,18-12-2025
+ORD-00752,11-02-2025,CUST-0337,Aarav Das,Ahmedabad,Gujarat,Website,PROD-008,Backpack,Fashion,3,1299,10,3897,389.7,3507.3,2610.99,896.31,Wallet,Delivered,16-02-2025
+ORD-00753,15-11-2025,CUST-0025,Sneha Joshi,Bengaluru,Karnataka,Mobile App,PROD-008,Backpack,Fashion,1,1363.95,15,1363.95,204.59,1159.36,913.85,245.51,UPI,Delivered,22-11-2025
+ORD-00754,06-02-2025,CUST-0395,Pooja Yadav,Chennai,Tamil Nadu,Website,PROD-009,Water Bottle,Home & Kitchen,4,399,5,1596,79.8,1516.2,1117.2,399,UPI,Delivered,08-02-2025
+ORD-00755,17-04-2025,CUST-0411,Ira Joshi,Mumbai,Maharashtra,Marketplace,PROD-003,USB-C Cable,Electronics,1,299,5,299,14.95,284.05,224.25,59.8,Net Banking,Delivered,21-04-2025
+ORD-00756,09-03-2025,CUST-0199,Myra Iyer,Hyderabad,Telangana,Marketplace,PROD-006,Cotton T-Shirt,Fashion,2,523.95,15,1047.9,157.19,890.71,681.14,209.57,Net Banking,Shipped,
+ORD-00757,05-08-2025,CUST-0048,Vivaan Mishra,Bengaluru,Karnataka,Mobile App,PROD-002,Bluetooth Headphones,Electronics,2,1573.95,15,3147.9,472.19,2675.71,2140.57,535.14,Cash on Delivery,Shipped,
+ORD-00758,13-12-2025,CUST-0332,Aarohi Gupta,Lucknow,Uttar Pradesh,Mobile App,PROD-004,Smart Watch,Electronics,2,2499,10,4998,499.8,0,0,0,Cash on Delivery,Cancelled,
+ORD-00759,12-08-2025,CUST-0154,Amit Reddy,Bengaluru,Karnataka,Marketplace,PROD-002,Bluetooth Headphones,Electronics,3,1499,5,4497,224.85,0,0,0,Cash on Delivery,Cancelled,
+ORD-00760,01-06-2025,CUST-0218,Ira Singh,Lucknow,Uttar Pradesh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,0,236.55,0,236.55,160.85,75.7,Wallet,Delivered,06-06-2025
+ORD-00761,19-10-2025,CUST-0009,Vihaan Nair,Kochi,Kerala,Website,PROD-014,Yoga Mat,Sports,1,949.05,0,949.05,0,949.05,626.37,322.68,Credit Card,Processing,
+ORD-00762,21-07-2025,CUST-0371,Saanvi Nair,Pune,Maharashtra,Marketplace,PROD-001,Wireless Mouse,Electronics,1,599,20,599,119.8,479.2,431.28,47.92,Debit Card,Processing,
+ORD-00763,24-06-2025,CUST-0310,Krishna Singh,Mumbai,Maharashtra,Mobile App,PROD-015,Resistance Bands,Sports,3,499,0,1497,0,0,0,0,Net Banking,Cancelled,
+ORD-00764,10-01-2025,CUST-0208,Pooja Roy,Jaipur,Rajasthan,Marketplace,PROD-001,Wireless Mouse,Electronics,1,599,0,599,0,0,0,0,Cash on Delivery,Cancelled,
+ORD-00765,05-06-2025,CUST-0065,Arjun Sharma,Kochi,Kerala,Website,PROD-010,Coffee Mug,Home & Kitchen,3,249,10,747,74.7,672.3,507.96,164.34,UPI,Delivered,06-06-2025
+ORD-00766,09-01-2025,CUST-0075,Rahul Reddy,Jaipur,Rajasthan,Mobile App,PROD-012,Notebook Set,Stationery,4,199,15,796,119.4,0,0,0,Wallet,Cancelled,
+ORD-00767,03-10-2025,CUST-0060,Sai Patel,Jaipur,Rajasthan,Marketplace,PROD-004,Smart Watch,Electronics,1,2499,15,2499,374.85,2124.15,1749.3,374.85,Wallet,Shipped,
+ORD-00768,16-08-2025,CUST-0292,Amit Yadav,Hyderabad,Telangana,Website,PROD-008,Backpack,Fashion,1,1363.95,15,1363.95,204.59,1159.36,913.85,245.51,Debit Card,Delivered,19-08-2025
+ORD-00769,05-01-2025,CUST-0306,Neha Jain,Chandigarh,Chandigarh,Mobile App,PROD-002,Bluetooth Headphones,Electronics,2,1499,10,2998,299.8,2698.2,2038.64,659.56,UPI,Shipped,
+ORD-00770,07-09-2025,CUST-0419,Pooja Kapoor,Indore,Madhya Pradesh,Website,PROD-007,Running Shoes,Fashion,1,2098.95,10,2098.95,209.9,0,0,0,Wallet,Cancelled,
+ORD-00771,01-02-2025,CUST-0214,Nikhil Kapoor,Mumbai,Maharashtra,Website,PROD-009,Water Bottle,Home & Kitchen,1,418.95,10,418.95,41.9,377.05,293.26,83.79,Cash on Delivery,Delivered,07-02-2025
+ORD-00772,15-11-2025,CUST-0099,Myra Malhotra,Bengaluru,Karnataka,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,759.05,10,759.05,75.91,683.14,538.93,144.21,Credit Card,Delivered,21-11-2025
+ORD-00773,17-09-2025,CUST-0337,Saanvi Patel,Chandigarh,Chandigarh,Mobile App,PROD-004,Smart Watch,Electronics,2,2623.95,10,5247.9,524.79,0,0,0,Wallet,Returned,23-09-2025
+ORD-00774,31-12-2025,CUST-0319,Reyansh Joshi,Kochi,Kerala,Marketplace,PROD-007,Running Shoes,Fashion,4,1999,15,7996,1199.4,6796.6,4957.52,1839.08,Wallet,Shipped,
+ORD-00775,14-02-2025,CUST-0407,Ira Kapoor,Ghaziabad,Uttar Pradesh,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,0,799,0,799,567.29,231.71,Credit Card,Shipped,
+ORD-00776,18-04-2025,CUST-0082,Sai Mishra,Pune,Maharashtra,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,0,0,0,UPI,Cancelled,
+ORD-00777,22-06-2025,CUST-0175,Sneha Malhotra,Hyderabad,Telangana,Website,PROD-007,Running Shoes,Fashion,1,2098.95,0,2098.95,0,2098.95,1301.35,797.6,Net Banking,Shipped,
+ORD-00778,17-05-2025,CUST-0054,Rohan Verma,Ghaziabad,Uttar Pradesh,Mobile App,PROD-015,Resistance Bands,Sports,1,523.95,10,523.95,52.4,0,0,0,Cash on Delivery,Cancelled,
+ORD-00779,26-02-2025,CUST-0022,Aarohi Singh,Chandigarh,Chandigarh,Website,PROD-002,Bluetooth Headphones,Electronics,2,1424.05,10,2848.1,284.81,2563.29,1936.71,626.58,Wallet,Processing,
+ORD-00780,02-03-2025,CUST-0256,Neha Singh,Bhopal,Madhya Pradesh,Website,PROD-014,Yoga Mat,Sports,1,999,5,999,49.95,949.05,659.34,289.71,Wallet,Shipped,
+ORD-00781,06-07-2025,CUST-0126,Amit Kapoor,Jaipur,Rajasthan,Mobile App,PROD-006,Cotton T-Shirt,Fashion,3,499,0,1497,0,1497,973.05,523.95,Debit Card,Shipped,
+ORD-00782,16-09-2025,CUST-0341,Ayaan Patel,Pune,Maharashtra,Marketplace,PROD-003,USB-C Cable,Electronics,1,299,5,299,14.95,0,0,0,Cash on Delivery,Cancelled,
+ORD-00783,27-04-2025,CUST-0407,Priya Malhotra,Indore,Madhya Pradesh,Website,PROD-003,USB-C Cable,Electronics,3,299,5,897,44.85,852.15,672.75,179.4,Cash on Delivery,Shipped,
+ORD-00784,16-03-2025,CUST-0206,Karan Kumar,Mumbai,Maharashtra,Mobile App,PROD-013,Fiction Book,Books,1,331.55,15,331.55,49.73,281.82,265.24,16.58,UPI,Delivered,19-03-2025
+ORD-00785,21-07-2025,CUST-0030,Rahul Mishra,Indore,Madhya Pradesh,Mobile App,PROD-013,Fiction Book,Books,1,349,20,349,69.8,279.2,279.2,0,Cash on Delivery,Processing,
+ORD-00786,25-07-2025,CUST-0161,Kavya Malhotra,Bhopal,Madhya Pradesh,Website,PROD-015,Resistance Bands,Sports,2,499,10,998,99.8,0,0,0,Debit Card,Cancelled,
+ORD-00787,28-09-2025,CUST-0320,Sneha Roy,Ahmedabad,Gujarat,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,4,249,10,996,99.6,896.4,677.28,219.12,Cash on Delivery,Delivered,03-10-2025
+ORD-00788,24-12-2025,CUST-0044,Vivaan Jain,Kochi,Kerala,Mobile App,PROD-006,Cotton T-Shirt,Fashion,3,499,15,1497,224.55,1272.45,973.05,299.4,Cash on Delivery,Delivered,27-12-2025
+ORD-00789,06-03-2025,CUST-0160,Aarohi Das,Lucknow,Uttar Pradesh,Marketplace,PROD-009,Water Bottle,Home & Kitchen,5,379.05,0,1895.25,0,1895.25,1326.67,568.58,Credit Card,Processing,
+ORD-00790,12-01-2025,CUST-0156,Neha Chopra,Hyderabad,Telangana,Marketplace,PROD-001,Wireless Mouse,Electronics,3,599,10,1797,179.7,0,0,0,UPI,Returned,19-01-2025
+ORD-00791,31-01-2025,CUST-0334,Vihaan Nair,Mumbai,Maharashtra,Mobile App,PROD-014,Yoga Mat,Sports,1,999,10,999,99.9,899.1,659.34,239.76,Net Banking,Delivered,07-02-2025
+ORD-00792,03-01-2025,CUST-0322,Priya Jain,Ghaziabad,Uttar Pradesh,Marketplace,PROD-008,Backpack,Fashion,1,1363.95,0,1363.95,0,0,0,0,Credit Card,Cancelled,
+ORD-00793,29-06-2025,CUST-0194,Aarohi Reddy,Ahmedabad,Gujarat,Website,PROD-005,Laptop Stand,Accessories,1,943.95,15,943.95,141.59,802.36,689.08,113.28,Debit Card,Delivered,05-07-2025
+ORD-00794,22-09-2025,CUST-0218,Amit Chopra,Mumbai,Maharashtra,Website,PROD-010,Coffee Mug,Home & Kitchen,1,249,15,249,37.35,211.65,169.32,42.33,UPI,Delivered,28-09-2025
+ORD-00795,01-02-2025,CUST-0270,Aadhya Saxena,Mumbai,Maharashtra,Marketplace,PROD-007,Running Shoes,Fashion,3,1999,5,5997,299.85,5697.15,3718.14,1979.01,Net Banking,Delivered,07-02-2025
+ORD-00796,22-07-2025,CUST-0251,Neha Chopra,Jaipur,Rajasthan,Website,PROD-014,Yoga Mat,Sports,1,999,5,999,49.95,0,0,0,Credit Card,Cancelled,
+ORD-00797,16-09-2025,CUST-0061,Rohan Mehta,Chandigarh,Chandigarh,Mobile App,PROD-003,USB-C Cable,Electronics,1,313.95,5,313.95,15.7,298.25,235.46,62.79,Cash on Delivery,Processing,
+ORD-00798,17-01-2025,CUST-0057,Vihaan Malhotra,Ghaziabad,Uttar Pradesh,Marketplace,PROD-012,Notebook Set,Stationery,1,189.05,10,189.05,18.91,0,0,0,Debit Card,Returned,21-01-2025
+ORD-00799,21-01-2025,CUST-0015,Sneha Patel,Chennai,Tamil Nadu,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,5,399,19.95,379.05,279.3,99.75,Net Banking,Delivered,25-01-2025
+ORD-00800,04-08-2025,CUST-0379,Myra Sharma,Hyderabad,Telangana,Website,PROD-001,Wireless Mouse,Electronics,4,599,0,2396,0,2396,1725.12,670.88,Net Banking,Delivered,11-08-2025
+ORD-00801,28-06-2025,CUST-0232,Nikhil Das,Chennai,Tamil Nadu,Mobile App,PROD-002,Bluetooth Headphones,Electronics,3,1573.95,5,4721.85,236.09,4485.76,3210.86,1274.9,Cash on Delivery,Processing,
+ORD-00802,07-11-2025,CUST-0077,Pooja Das,Kochi,Kerala,Website,PROD-003,USB-C Cable,Electronics,2,299,10,598,59.8,538.2,448.5,89.7,Net Banking,Shipped,
+ORD-00803,07-12-2025,CUST-0024,Priya Nair,Pune,Maharashtra,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,249,0,249,0,249,169.32,79.68,Debit Card,Processing,
+ORD-00804,27-11-2025,CUST-0363,Ishaan Jain,Ahmedabad,Gujarat,Marketplace,PROD-002,Bluetooth Headphones,Electronics,3,1573.95,10,4721.85,472.19,0,0,0,UPI,Returned,04-12-2025
+ORD-00805,26-11-2025,CUST-0292,Aarohi Mehta,Ghaziabad,Uttar Pradesh,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,418.95,20,418.95,83.79,0,0,0,Net Banking,Returned,27-11-2025
+ORD-00806,10-01-2025,CUST-0126,Amit Saxena,Chennai,Tamil Nadu,Mobile App,PROD-002,Bluetooth Headphones,Electronics,2,1424.05,10,2848.1,284.81,0,0,0,UPI,Returned,12-01-2025
+ORD-00807,01-10-2025,CUST-0224,Sai Chopra,Chandigarh,Chandigarh,Website,PROD-010,Coffee Mug,Home & Kitchen,1,249,10,249,24.9,224.1,169.32,54.78,Net Banking,Delivered,04-10-2025
+ORD-00808,12-06-2025,CUST-0074,Sai Iyer,Lucknow,Uttar Pradesh,Website,PROD-007,Running Shoes,Fashion,1,1899.05,0,1899.05,0,1899.05,1177.41,721.64,Credit Card,Delivered,15-06-2025
+ORD-00809,07-06-2025,CUST-0030,Ishaan Yadav,Bengaluru,Karnataka,Website,PROD-007,Running Shoes,Fashion,2,1999,0,3998,0,3998,2478.76,1519.24,Debit Card,Delivered,13-06-2025
+ORD-00810,14-03-2025,CUST-0386,Meera Saxena,Delhi,Delhi,Website,PROD-007,Running Shoes,Fashion,3,1899.05,0,5697.15,0,5697.15,3532.23,2164.92,Cash on Delivery,Delivered,16-03-2025
+ORD-00811,18-09-2025,CUST-0284,Ira Gupta,Delhi,Delhi,Mobile App,PROD-013,Fiction Book,Books,1,349,20,349,69.8,279.2,279.2,0,UPI,Delivered,22-09-2025
+ORD-00812,28-07-2025,CUST-0346,Vihaan Reddy,Lucknow,Uttar Pradesh,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,1,799,20,799,159.8,639.2,567.29,71.91,Wallet,Processing,
+ORD-00813,06-03-2025,CUST-0192,Kiara Kumar,Hyderabad,Telangana,Website,PROD-005,Laptop Stand,Accessories,2,943.95,5,1887.9,94.39,0,0,0,Net Banking,Returned,08-03-2025
+ORD-00814,05-08-2025,CUST-0149,Rahul Kumar,Chandigarh,Chandigarh,Website,PROD-015,Resistance Bands,Sports,2,499,0,998,0,998,688.62,309.38,UPI,Processing,
+ORD-00815,04-09-2025,CUST-0109,Riya Mishra,Pune,Maharashtra,Mobile App,PROD-005,Laptop Stand,Accessories,2,899,15,1798,269.7,0,0,0,UPI,Returned,10-09-2025
+ORD-00816,24-03-2025,CUST-0063,Amit Patel,Kolkata,West Bengal,Marketplace,PROD-012,Notebook Set,Stationery,1,189.05,0,189.05,0,0,0,0,Net Banking,Cancelled,
+ORD-00817,24-05-2025,CUST-0176,Rahul Iyer,Indore,Madhya Pradesh,Marketplace,PROD-015,Resistance Bands,Sports,1,499,10,499,49.9,0,0,0,Cash on Delivery,Cancelled,
+ORD-00818,20-05-2025,CUST-0169,Aarav Patel,Jaipur,Rajasthan,Marketplace,PROD-004,Smart Watch,Electronics,2,2499,0,4998,0,4998,3498.6,1499.4,UPI,Processing,
+ORD-00819,08-11-2025,CUST-0357,Rohan Kapoor,Kolkata,West Bengal,Mobile App,PROD-008,Backpack,Fashion,1,1299,0,1299,0,1299,870.33,428.67,Net Banking,Processing,
+ORD-00820,11-02-2025,CUST-0344,Saanvi Singh,Delhi,Delhi,Mobile App,PROD-013,Fiction Book,Books,3,366.45,10,1099.35,109.94,0,0,0,Cash on Delivery,Returned,18-02-2025
+ORD-00821,04-11-2025,CUST-0099,Saanvi Sharma,Mumbai,Maharashtra,Website,PROD-006,Cotton T-Shirt,Fashion,1,474.05,15,474.05,71.11,402.94,308.13,94.81,Wallet,Shipped,
+ORD-00822,11-01-2025,CUST-0315,Rahul Joshi,Hyderabad,Telangana,Marketplace,PROD-013,Fiction Book,Books,1,349,20,349,69.8,279.2,279.2,0,Credit Card,Delivered,18-01-2025
+ORD-00823,30-04-2025,CUST-0362,Meera Mehta,Indore,Madhya Pradesh,Website,PROD-008,Backpack,Fashion,4,1299,0,5196,0,0,0,0,Credit Card,Cancelled,
+ORD-00824,23-11-2025,CUST-0100,Priya Saxena,Jaipur,Rajasthan,Marketplace,PROD-007,Running Shoes,Fashion,1,2098.95,0,2098.95,0,2098.95,1301.35,797.6,Wallet,Delivered,28-11-2025
+ORD-00825,05-11-2025,CUST-0117,Nikhil Mishra,Bengaluru,Karnataka,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,10,236.55,23.66,212.89,160.85,52.04,Debit Card,Delivered,10-11-2025
+ORD-00826,09-04-2025,CUST-0287,Nikhil Nair,Ghaziabad,Uttar Pradesh,Website,PROD-014,Yoga Mat,Sports,2,1048.95,25,2097.9,524.48,1573.42,1384.61,188.81,Cash on Delivery,Delivered,15-04-2025
+ORD-00827,25-11-2025,CUST-0141,Vihaan Mishra,Kolkata,West Bengal,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,4,799,0,3196,0,0,0,0,Cash on Delivery,Returned,29-11-2025
+ORD-00828,05-07-2025,CUST-0273,Saanvi Das,Delhi,Delhi,Website,PROD-009,Water Bottle,Home & Kitchen,2,399,20,798,159.6,638.4,558.6,79.8,Cash on Delivery,Delivered,09-07-2025
+ORD-00829,10-04-2025,CUST-0217,Aditya Reddy,Bhopal,Madhya Pradesh,Website,PROD-006,Cotton T-Shirt,Fashion,1,474.05,10,474.05,47.41,426.64,308.13,118.51,Credit Card,Delivered,16-04-2025
+ORD-00830,18-06-2025,CUST-0304,Sneha Das,Jaipur,Rajasthan,Mobile App,PROD-005,Laptop Stand,Accessories,1,854.05,10,854.05,85.41,768.64,623.46,145.18,Credit Card,Shipped,
+ORD-00831,25-02-2025,CUST-0407,Ayaan Gupta,Chandigarh,Chandigarh,Marketplace,PROD-008,Backpack,Fashion,1,1234.05,0,1234.05,0,1234.05,826.81,407.24,Net Banking,Delivered,02-03-2025
+ORD-00832,13-08-2025,CUST-0194,Ananya Gupta,Mumbai,Maharashtra,Website,PROD-013,Fiction Book,Books,1,331.55,5,331.55,16.58,314.97,265.24,49.73,UPI,Delivered,14-08-2025
+ORD-00833,15-08-2025,CUST-0029,Kiara Verma,Mumbai,Maharashtra,Mobile App,PROD-001,Wireless Mouse,Electronics,1,569.05,10,569.05,56.91,0,0,0,Cash on Delivery,Cancelled,
+ORD-00834,25-07-2025,CUST-0320,Aarav Nair,Kochi,Kerala,Mobile App,PROD-002,Bluetooth Headphones,Electronics,2,1573.95,5,3147.9,157.4,0,0,0,Cash on Delivery,Cancelled,
+ORD-00835,08-08-2025,CUST-0169,Riya Mehta,Jaipur,Rajasthan,Website,PROD-015,Resistance Bands,Sports,2,474.05,0,948.1,0,948.1,654.19,293.91,UPI,Processing,
+ORD-00836,07-01-2025,CUST-0065,Rahul Mishra,Indore,Madhya Pradesh,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,2,249,10,498,49.8,448.2,338.64,109.56,Debit Card,Processing,
+ORD-00837,04-08-2025,CUST-0031,Arjun Joshi,Bengaluru,Karnataka,Marketplace,PROD-008,Backpack,Fashion,2,1299,5,2598,129.9,0,0,0,Cash on Delivery,Returned,05-08-2025
+ORD-00838,20-09-2025,CUST-0241,Ishaan Roy,Kochi,Kerala,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,2,838.95,0,1677.9,0,1677.9,1191.31,486.59,Debit Card,Delivered,22-09-2025
+ORD-00839,08-07-2025,CUST-0420,Amit Jain,Delhi,Delhi,Website,PROD-001,Wireless Mouse,Electronics,1,599,10,599,59.9,539.1,431.28,107.82,Cash on Delivery,Delivered,13-07-2025
+ORD-00840,26-06-2025,CUST-0097,Priya Kapoor,Kochi,Kerala,Marketplace,PROD-004,Smart Watch,Electronics,4,2499,10,9996,999.6,8996.4,6997.2,1999.2,Wallet,Delivered,29-06-2025
+ORD-00841,28-08-2025,CUST-0154,Ira Das,Pune,Maharashtra,Website,PROD-010,Coffee Mug,Home & Kitchen,2,261.45,15,522.9,78.44,444.46,355.57,88.89,UPI,Processing,
+ORD-00842,21-08-2025,CUST-0115,Rohan Reddy,Indore,Madhya Pradesh,Mobile App,PROD-015,Resistance Bands,Sports,2,499,0,998,0,998,688.62,309.38,Net Banking,Delivered,27-08-2025
+ORD-00843,20-04-2025,CUST-0193,Reyansh Yadav,Kochi,Kerala,Website,PROD-004,Smart Watch,Electronics,1,2499,15,2499,374.85,0,0,0,UPI,Cancelled,
+ORD-00844,05-07-2025,CUST-0100,Rahul Saxena,Bengaluru,Karnataka,Mobile App,PROD-001,Wireless Mouse,Electronics,1,569.05,0,569.05,0,569.05,409.72,159.33,UPI,Delivered,09-07-2025
+ORD-00845,16-01-2025,CUST-0284,Ayaan Kumar,Bhopal,Madhya Pradesh,Website,PROD-004,Smart Watch,Electronics,1,2499,0,2499,0,2499,1749.3,749.7,UPI,Delivered,19-01-2025
+ORD-00846,01-04-2025,CUST-0404,Nikhil Singh,Kolkata,West Bengal,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,0,0,0,Credit Card,Cancelled,
+ORD-00847,06-06-2025,CUST-0223,Nikhil Gupta,Lucknow,Uttar Pradesh,Website,PROD-008,Backpack,Fashion,1,1299,15,1299,194.85,0,0,0,Credit Card,Returned,11-06-2025
+ORD-00848,08-03-2025,CUST-0220,Rahul Reddy,Pune,Maharashtra,Website,PROD-013,Fiction Book,Books,1,349,10,349,34.9,314.1,279.2,34.9,Net Banking,Processing,
+ORD-00849,28-10-2025,CUST-0323,Sneha Iyer,Pune,Maharashtra,Website,PROD-004,Smart Watch,Electronics,3,2499,0,7497,0,7497,5247.9,2249.1,Net Banking,Delivered,29-10-2025
+ORD-00850,27-10-2025,CUST-0315,Aditya Kumar,Kochi,Kerala,Marketplace,PROD-015,Resistance Bands,Sports,1,499,15,499,74.85,0,0,0,Cash on Delivery,Cancelled,
+ORD-00851,27-11-2025,CUST-0192,Aarohi Kapoor,Bengaluru,Karnataka,Marketplace,PROD-013,Fiction Book,Books,1,349,5,349,17.45,331.55,279.2,52.35,Cash on Delivery,Delivered,03-12-2025
+ORD-00852,31-08-2025,CUST-0113,Nikhil Mehta,Ahmedabad,Gujarat,Mobile App,PROD-005,Laptop Stand,Accessories,2,943.95,10,1887.9,188.79,1699.11,1378.17,320.94,Credit Card,Delivered,02-09-2025
+ORD-00853,22-07-2025,CUST-0131,Kiara Gupta,Bengaluru,Karnataka,Website,PROD-004,Smart Watch,Electronics,1,2623.95,20,2623.95,524.79,0,0,0,UPI,Returned,25-07-2025
+ORD-00854,01-06-2025,CUST-0319,Ananya Chopra,Jaipur,Rajasthan,Mobile App,PROD-008,Backpack,Fashion,1,1234.05,0,1234.05,0,1234.05,826.81,407.24,Cash on Delivery,Processing,
+ORD-00855,10-08-2025,CUST-0227,Ayaan Iyer,Kolkata,West Bengal,Marketplace,PROD-007,Running Shoes,Fashion,1,1999,5,1999,99.95,1899.05,1239.38,659.67,UPI,Delivered,12-08-2025
+ORD-00856,03-07-2025,CUST-0041,Sneha Iyer,Lucknow,Uttar Pradesh,Website,PROD-015,Resistance Bands,Sports,1,523.95,15,523.95,78.59,0,0,0,UPI,Cancelled,
+ORD-00857,02-03-2025,CUST-0169,Krishna Joshi,Hyderabad,Telangana,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,0,0,0,Wallet,Cancelled,
+ORD-00858,21-05-2025,CUST-0395,Ishaan Joshi,Indore,Madhya Pradesh,Mobile App,PROD-004,Smart Watch,Electronics,2,2623.95,25,5247.9,1311.97,3935.93,3673.53,262.4,Cash on Delivery,Delivered,22-05-2025
+ORD-00859,27-07-2025,CUST-0390,Arjun Yadav,Ahmedabad,Gujarat,Website,PROD-014,Yoga Mat,Sports,2,999,10,1998,199.8,1798.2,1318.68,479.52,Credit Card,Processing,
+ORD-00860,18-04-2025,CUST-0175,Sneha Gupta,Kochi,Kerala,Mobile App,PROD-008,Backpack,Fashion,1,1363.95,10,1363.95,136.4,1227.55,913.85,313.7,Credit Card,Shipped,
+ORD-00861,08-08-2025,CUST-0016,Diya Patel,Jaipur,Rajasthan,Marketplace,PROD-013,Fiction Book,Books,4,349,5,1396,69.8,0,0,0,Credit Card,Returned,13-08-2025
+ORD-00862,06-06-2025,CUST-0218,Priya Yadav,Pune,Maharashtra,Marketplace,PROD-012,Notebook Set,Stationery,1,199,15,199,29.85,169.15,149.25,19.9,Net Banking,Delivered,10-06-2025
+ORD-00863,03-06-2025,CUST-0170,Riya Roy,Indore,Madhya Pradesh,Marketplace,PROD-006,Cotton T-Shirt,Fashion,2,474.05,10,948.1,94.81,853.29,616.26,237.03,Net Banking,Delivered,05-06-2025
+ORD-00864,20-07-2025,CUST-0056,Ananya Saxena,Kolkata,West Bengal,Mobile App,PROD-007,Running Shoes,Fashion,1,2098.95,5,2098.95,104.95,1994,1301.35,692.65,Wallet,Delivered,24-07-2025
+ORD-00865,05-06-2025,CUST-0309,Myra Sharma,Delhi,Delhi,Website,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,0,0,0,Credit Card,Returned,11-06-2025
+ORD-00866,05-02-2025,CUST-0269,Aditya Nair,Chennai,Tamil Nadu,Website,PROD-015,Resistance Bands,Sports,4,499,0,1996,0,0,0,0,Debit Card,Cancelled,
+ORD-00867,23-09-2025,CUST-0067,Kiara Chopra,Kolkata,West Bengal,Mobile App,PROD-001,Wireless Mouse,Electronics,1,599,15,599,89.85,509.15,431.28,77.87,Wallet,Delivered,24-09-2025
+ORD-00868,05-02-2025,CUST-0222,Amit Kapoor,Chandigarh,Chandigarh,Website,PROD-007,Running Shoes,Fashion,4,1999,15,7996,1199.4,6796.6,4957.52,1839.08,Net Banking,Delivered,08-02-2025
+ORD-00869,22-10-2025,CUST-0074,Saanvi Gupta,Chennai,Tamil Nadu,Mobile App,PROD-005,Laptop Stand,Accessories,2,899,10,1798,179.8,1618.2,1312.54,305.66,Net Banking,Delivered,23-10-2025
+ORD-00870,07-05-2025,CUST-0021,Neha Gupta,Jaipur,Rajasthan,Mobile App,PROD-009,Water Bottle,Home & Kitchen,1,399,10,399,39.9,359.1,279.3,79.8,Wallet,Shipped,
+ORD-00871,22-08-2025,CUST-0415,Pooja Kumar,Kolkata,West Bengal,Mobile App,PROD-006,Cotton T-Shirt,Fashion,2,499,10,998,99.8,898.2,648.7,249.5,Credit Card,Processing,
+ORD-00872,02-04-2025,CUST-0094,Rohan Saxena,Indore,Madhya Pradesh,Website,PROD-015,Resistance Bands,Sports,2,499,5,998,49.9,0,0,0,Cash on Delivery,Cancelled,
+ORD-00873,24-12-2025,CUST-0276,Ishaan Gupta,Indore,Madhya Pradesh,Marketplace,PROD-001,Wireless Mouse,Electronics,1,599,20,599,119.8,0,0,0,Wallet,Cancelled,
+ORD-00874,22-04-2025,CUST-0387,Vihaan Mishra,Mumbai,Maharashtra,Mobile App,PROD-015,Resistance Bands,Sports,1,523.95,25,523.95,130.99,392.96,361.53,31.43,Cash on Delivery,Delivered,23-04-2025
+ORD-00875,19-08-2025,CUST-0356,Priya Nair,Delhi,Delhi,Mobile App,PROD-003,USB-C Cable,Electronics,1,299,10,299,29.9,269.1,224.25,44.85,Debit Card,Delivered,25-08-2025
+ORD-00876,24-07-2025,CUST-0070,Ananya Nair,Mumbai,Maharashtra,Mobile App,PROD-014,Yoga Mat,Sports,1,999,0,999,0,0,0,0,Cash on Delivery,Cancelled,
+ORD-00877,04-02-2025,CUST-0083,Sai Sharma,Bengaluru,Karnataka,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,UPI,Shipped,
+ORD-00878,01-04-2025,CUST-0391,Aarav Iyer,Mumbai,Maharashtra,Website,PROD-005,Laptop Stand,Accessories,1,899,15,899,134.85,0,0,0,Cash on Delivery,Cancelled,
+ORD-00879,03-07-2025,CUST-0326,Sneha Mishra,Hyderabad,Telangana,Marketplace,PROD-003,USB-C Cable,Electronics,1,313.95,0,313.95,0,313.95,235.46,78.49,Wallet,Shipped,
+ORD-00880,04-12-2025,CUST-0003,Vivaan Yadav,Delhi,Delhi,Website,PROD-015,Resistance Bands,Sports,1,499,10,499,49.9,449.1,344.31,104.79,Credit Card,Processing,
+ORD-00881,11-07-2025,CUST-0099,Priya Gupta,Delhi,Delhi,Website,PROD-015,Resistance Bands,Sports,1,499,0,499,0,499,344.31,154.69,UPI,Delivered,14-07-2025
+ORD-00882,07-12-2025,CUST-0166,Kiara Mehta,Mumbai,Maharashtra,Marketplace,PROD-003,USB-C Cable,Electronics,2,313.95,0,627.9,0,0,0,0,Credit Card,Returned,10-12-2025
+ORD-00883,05-10-2025,CUST-0089,Aarav Yadav,Mumbai,Maharashtra,Marketplace,PROD-007,Running Shoes,Fashion,4,1999,0,7996,0,7996,4957.52,3038.48,Debit Card,Delivered,08-10-2025
+ORD-00884,07-01-2025,CUST-0189,Vivaan Gupta,Ahmedabad,Gujarat,Website,PROD-007,Running Shoes,Fashion,1,1999,0,1999,0,1999,1239.38,759.62,Cash on Delivery,Processing,
+ORD-00885,04-06-2025,CUST-0406,Kavya Saxena,Bhopal,Madhya Pradesh,Website,PROD-013,Fiction Book,Books,2,331.55,25,663.1,165.78,497.32,530.48,-33.16,Debit Card,Processing,
+ORD-00886,18-02-2025,CUST-0069,Ananya Kumar,Ahmedabad,Gujarat,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,249,10,249,24.9,0,0,0,Wallet,Returned,24-02-2025
+ORD-00887,12-06-2025,CUST-0230,Aadhya Mishra,Ghaziabad,Uttar Pradesh,Marketplace,PROD-014,Yoga Mat,Sports,2,949.05,0,1898.1,0,1898.1,1252.75,645.35,Wallet,Processing,
+ORD-00888,30-04-2025,CUST-0389,Nikhil Singh,Delhi,Delhi,Mobile App,PROD-009,Water Bottle,Home & Kitchen,2,399,25,798,199.5,598.5,558.6,39.9,Credit Card,Processing,
+ORD-00889,08-08-2025,CUST-0104,Arjun Yadav,Pune,Maharashtra,Website,PROD-013,Fiction Book,Books,1,349,0,349,0,349,279.2,69.8,Wallet,Shipped,
+ORD-00890,20-01-2025,CUST-0143,Ananya Verma,Bhopal,Madhya Pradesh,Marketplace,PROD-004,Smart Watch,Electronics,4,2499,10,9996,999.6,8996.4,6997.2,1999.2,Cash on Delivery,Delivered,22-01-2025
+ORD-00891,28-11-2025,CUST-0277,Vivaan Reddy,Pune,Maharashtra,Marketplace,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,Wallet,Delivered,30-11-2025
+ORD-00892,24-04-2025,CUST-0004,Aditya Kapoor,Jaipur,Rajasthan,Website,PROD-010,Coffee Mug,Home & Kitchen,3,249,10,747,74.7,0,0,0,Credit Card,Cancelled,
+ORD-00893,27-01-2025,CUST-0282,Amit Mehta,Mumbai,Maharashtra,Website,PROD-011,Desk Lamp,Home & Kitchen,5,799,20,3995,799,3196,2836.45,359.55,Net Banking,Delivered,01-02-2025
+ORD-00894,10-02-2025,CUST-0311,Ayaan Joshi,Hyderabad,Telangana,Mobile App,PROD-007,Running Shoes,Fashion,2,1999,0,3998,0,3998,2478.76,1519.24,Net Banking,Shipped,
+ORD-00895,18-08-2025,CUST-0194,Sai Kapoor,Mumbai,Maharashtra,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,15,799,119.85,679.15,567.29,111.86,Cash on Delivery,Delivered,22-08-2025
+ORD-00896,16-09-2025,CUST-0219,Pooja Gupta,Delhi,Delhi,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,2,249,15,498,74.7,0,0,0,Net Banking,Returned,20-09-2025
+ORD-00897,03-10-2025,CUST-0146,Aadhya Jain,Jaipur,Rajasthan,Marketplace,PROD-003,USB-C Cable,Electronics,2,299,0,598,0,598,448.5,149.5,Cash on Delivery,Delivered,07-10-2025
+ORD-00898,06-02-2025,CUST-0007,Pooja Mishra,Indore,Madhya Pradesh,Marketplace,PROD-006,Cotton T-Shirt,Fashion,1,499,5,499,24.95,474.05,324.35,149.7,Wallet,Delivered,07-02-2025
+ORD-00899,11-07-2025,CUST-0251,Ishaan Saxena,Bhopal,Madhya Pradesh,Website,PROD-008,Backpack,Fashion,1,1299,5,1299,64.95,1234.05,870.33,363.72,Cash on Delivery,Delivered,15-07-2025
+ORD-00900,20-01-2025,CUST-0131,Karan Malhotra,Hyderabad,Telangana,Marketplace,PROD-015,Resistance Bands,Sports,1,499,20,499,99.8,0,0,0,Wallet,Returned,24-01-2025
+ORD-00901,08-09-2025,CUST-0125,Myra Verma,Indore,Madhya Pradesh,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,2,799,10,1598,159.8,1438.2,1134.58,303.62,Wallet,Shipped,
+ORD-00902,28-12-2025,CUST-0234,Priya Patel,Chennai,Tamil Nadu,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,799,10,799,79.9,719.1,567.29,151.81,Credit Card,Processing,
+ORD-00903,05-11-2025,CUST-0330,Rohan Yadav,Mumbai,Maharashtra,Mobile App,PROD-010,Coffee Mug,Home & Kitchen,4,236.55,15,946.2,141.93,0,0,0,Wallet,Returned,06-11-2025
+ORD-00904,28-10-2025,CUST-0130,Rohan Joshi,Bengaluru,Karnataka,Marketplace,PROD-015,Resistance Bands,Sports,1,499,20,499,99.8,0,0,0,Net Banking,Returned,01-11-2025
+ORD-00905,04-12-2025,CUST-0046,Vihaan Saxena,Kochi,Kerala,Mobile App,PROD-015,Resistance Bands,Sports,1,499,0,499,0,0,0,0,Credit Card,Cancelled,
+ORD-00906,18-05-2025,CUST-0252,Aarav Singh,Delhi,Delhi,Website,PROD-012,Notebook Set,Stationery,1,199,15,199,29.85,169.15,149.25,19.9,Wallet,Delivered,25-05-2025
+ORD-00907,02-08-2025,CUST-0096,Rohan Patel,Bengaluru,Karnataka,Website,PROD-009,Water Bottle,Home & Kitchen,1,399,0,399,0,399,279.3,119.7,Cash on Delivery,Delivered,05-08-2025
+ORD-00908,04-04-2025,CUST-0384,Sai Mehta,Bengaluru,Karnataka,Mobile App,PROD-009,Water Bottle,Home & Kitchen,4,399,5,1596,79.8,1516.2,1117.2,399,Cash on Delivery,Delivered,05-04-2025
+ORD-00909,14-08-2025,CUST-0194,Vihaan Iyer,Mumbai,Maharashtra,Website,PROD-011,Desk Lamp,Home & Kitchen,3,799,0,2397,0,2397,1701.87,695.13,Debit Card,Delivered,15-08-2025
+ORD-00910,16-01-2025,CUST-0385,Aarav Saxena,Delhi,Delhi,Website,PROD-010,Coffee Mug,Home & Kitchen,1,236.55,5,236.55,11.83,224.72,160.85,63.87,UPI,Delivered,19-01-2025
+ORD-00911,19-04-2025,CUST-0243,Karan Das,Kochi,Kerala,Marketplace,PROD-009,Water Bottle,Home & Kitchen,2,418.95,5,837.9,41.9,796,586.53,209.47,Cash on Delivery,Delivered,23-04-2025
+ORD-00912,22-06-2025,CUST-0341,Aadhya Yadav,Chandigarh,Chandigarh,Marketplace,PROD-006,Cotton T-Shirt,Fashion,2,499,0,998,0,998,648.7,349.3,UPI,Delivered,25-06-2025
+ORD-00913,02-07-2025,CUST-0206,Neha Patel,Chandigarh,Chandigarh,Website,PROD-014,Yoga Mat,Sports,1,999,0,999,0,0,0,0,Net Banking,Cancelled,
+ORD-00914,04-03-2025,CUST-0352,Priya Kapoor,Pune,Maharashtra,Marketplace,PROD-014,Yoga Mat,Sports,1,999,20,999,199.8,799.2,659.34,139.86,Cash on Delivery,Shipped,
+ORD-00915,05-12-2025,CUST-0185,Pooja Verma,Delhi,Delhi,Marketplace,PROD-004,Smart Watch,Electronics,1,2499,10,2499,249.9,0,0,0,Debit Card,Cancelled,
+ORD-00916,14-12-2025,CUST-0220,Kavya Kapoor,Kochi,Kerala,Marketplace,PROD-008,Backpack,Fashion,1,1363.95,5,1363.95,68.2,1295.75,913.85,381.9,Wallet,Delivered,17-12-2025
+ORD-00917,21-02-2025,CUST-0293,Sneha Mishra,Chandigarh,Chandigarh,Website,PROD-012,Notebook Set,Stationery,1,199,10,199,19.9,179.1,149.25,29.85,Credit Card,Processing,
+ORD-00918,12-09-2025,CUST-0229,Vihaan Kapoor,Chandigarh,Chandigarh,Marketplace,PROD-013,Fiction Book,Books,1,366.45,15,366.45,54.97,311.48,293.16,18.32,Net Banking,Shipped,
+ORD-00919,04-05-2025,CUST-0083,Kavya Das,Mumbai,Maharashtra,Mobile App,PROD-004,Smart Watch,Electronics,1,2374.05,15,2374.05,356.11,2017.94,1661.84,356.1,Debit Card,Shipped,
+ORD-00920,23-04-2025,CUST-0325,Neha Kapoor,Ahmedabad,Gujarat,Website,PROD-012,Notebook Set,Stationery,1,189.05,5,189.05,9.45,179.6,141.79,37.81,Wallet,Delivered,28-04-2025
+ORD-00921,20-06-2025,CUST-0176,Aadhya Yadav,Mumbai,Maharashtra,Marketplace,PROD-014,Yoga Mat,Sports,1,1048.95,10,1048.95,104.89,0,0,0,Wallet,Cancelled,
+ORD-00922,15-10-2025,CUST-0058,Aditya Das,Mumbai,Maharashtra,Marketplace,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,Net Banking,Delivered,16-10-2025
+ORD-00923,07-04-2025,CUST-0296,Neha Sharma,Chandigarh,Chandigarh,Mobile App,PROD-012,Notebook Set,Stationery,4,199,10,796,79.6,716.4,597,119.4,UPI,Delivered,11-04-2025
+ORD-00924,30-10-2025,CUST-0409,Priya Patel,Pune,Maharashtra,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,399,5,399,19.95,0,0,0,Wallet,Returned,02-11-2025
+ORD-00925,05-11-2025,CUST-0075,Amit Joshi,Chandigarh,Chandigarh,Website,PROD-010,Coffee Mug,Home & Kitchen,1,261.45,5,261.45,13.07,248.38,177.79,70.59,Cash on Delivery,Shipped,
+ORD-00926,15-12-2025,CUST-0258,Rohan Singh,Ghaziabad,Uttar Pradesh,Mobile App,PROD-008,Backpack,Fashion,1,1234.05,0,1234.05,0,1234.05,826.81,407.24,Wallet,Delivered,18-12-2025
+ORD-00927,21-10-2025,CUST-0415,Ananya Patel,Bhopal,Madhya Pradesh,Marketplace,PROD-008,Backpack,Fashion,2,1299,0,2598,0,2598,1740.66,857.34,Credit Card,Shipped,
+ORD-00928,26-04-2025,CUST-0154,Amit Kumar,Chandigarh,Chandigarh,Website,PROD-012,Notebook Set,Stationery,2,199,20,398,79.6,318.4,298.5,19.9,Net Banking,Shipped,
+ORD-00929,20-07-2025,CUST-0037,Aarohi Joshi,Kochi,Kerala,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,499,5,499,24.95,474.05,324.35,149.7,Wallet,Shipped,
+ORD-00930,10-04-2025,CUST-0298,Pooja Verma,Pune,Maharashtra,Marketplace,PROD-012,Notebook Set,Stationery,3,199,5,597,29.85,0,0,0,Debit Card,Returned,17-04-2025
+ORD-00931,23-08-2025,CUST-0112,Sneha Mehta,Chennai,Tamil Nadu,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,1,799,0,799,0,799,567.29,231.71,Wallet,Delivered,25-08-2025
+ORD-00932,05-01-2025,CUST-0029,Vihaan Malhotra,Kolkata,West Bengal,Mobile App,PROD-006,Cotton T-Shirt,Fashion,2,499,10,998,99.8,898.2,648.7,249.5,Credit Card,Shipped,
+ORD-00933,27-01-2025,CUST-0370,Aadhya Reddy,Kolkata,West Bengal,Website,PROD-002,Bluetooth Headphones,Electronics,5,1573.95,10,7869.75,786.98,7082.77,5351.43,1731.34,UPI,Delivered,02-02-2025
+ORD-00934,04-05-2025,CUST-0193,Karan Gupta,Ahmedabad,Gujarat,Mobile App,PROD-007,Running Shoes,Fashion,1,1999,10,1999,199.9,0,0,0,Wallet,Cancelled,
+ORD-00935,15-07-2025,CUST-0063,Myra Mishra,Mumbai,Maharashtra,Website,PROD-005,Laptop Stand,Accessories,2,854.05,5,1708.1,85.41,1622.69,1246.91,375.78,UPI,Delivered,16-07-2025
+ORD-00936,28-10-2025,CUST-0093,Aadhya Kapoor,Kochi,Kerala,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,5,236.55,5,1182.75,59.14,1123.61,804.27,319.34,Wallet,Processing,
+ORD-00937,11-08-2025,CUST-0276,Sai Yadav,Bhopal,Madhya Pradesh,Marketplace,PROD-005,Laptop Stand,Accessories,2,854.05,0,1708.1,0,0,0,0,UPI,Returned,18-08-2025
+ORD-00938,21-07-2025,CUST-0300,Kiara Singh,Jaipur,Rajasthan,Website,PROD-009,Water Bottle,Home & Kitchen,3,418.95,15,1256.85,188.53,1068.32,879.79,188.53,Wallet,Delivered,26-07-2025
+ORD-00939,02-03-2025,CUST-0063,Vivaan Patel,Lucknow,Uttar Pradesh,Marketplace,PROD-003,USB-C Cable,Electronics,3,284.05,10,852.15,85.22,766.93,639.11,127.82,Credit Card,Shipped,
+ORD-00940,01-12-2025,CUST-0153,Diya Jain,Mumbai,Maharashtra,Website,PROD-003,USB-C Cable,Electronics,1,284.05,0,284.05,0,284.05,213.04,71.01,Cash on Delivery,Delivered,06-12-2025
+ORD-00941,03-12-2025,CUST-0338,Kiara Nair,Indore,Madhya Pradesh,Website,PROD-001,Wireless Mouse,Electronics,1,628.95,0,628.95,0,0,0,0,Net Banking,Returned,06-12-2025
+ORD-00942,09-09-2025,CUST-0262,Reyansh Singh,Ghaziabad,Uttar Pradesh,Marketplace,PROD-012,Notebook Set,Stationery,1,199,20,199,39.8,159.2,149.25,9.95,UPI,Processing,
+ORD-00943,02-05-2025,CUST-0283,Reyansh Saxena,Bengaluru,Karnataka,Mobile App,PROD-001,Wireless Mouse,Electronics,1,599,0,599,0,599,431.28,167.72,Debit Card,Processing,
+ORD-00944,07-03-2025,CUST-0205,Saanvi Gupta,Chennai,Tamil Nadu,Mobile App,PROD-012,Notebook Set,Stationery,2,199,0,398,0,398,298.5,99.5,Wallet,Shipped,
+ORD-00945,06-08-2025,CUST-0331,Reyansh Malhotra,Ahmedabad,Gujarat,Marketplace,PROD-012,Notebook Set,Stationery,1,199,0,199,0,0,0,0,Wallet,Cancelled,
+ORD-00946,28-11-2025,CUST-0195,Aarav Roy,Pune,Maharashtra,Website,PROD-014,Yoga Mat,Sports,1,999,0,999,0,0,0,0,UPI,Returned,02-12-2025
+ORD-00947,19-05-2025,CUST-0046,Diya Das,Mumbai,Maharashtra,Mobile App,PROD-002,Bluetooth Headphones,Electronics,1,1499,10,1499,149.9,1349.1,1019.32,329.78,Credit Card,Delivered,25-05-2025
+ORD-00948,26-04-2025,CUST-0064,Sai Mishra,Kolkata,West Bengal,Marketplace,PROD-005,Laptop Stand,Accessories,1,899,5,899,44.95,854.05,656.27,197.78,Debit Card,Delivered,03-05-2025
+ORD-00949,29-10-2025,CUST-0145,Kiara Iyer,Bhopal,Madhya Pradesh,Marketplace,PROD-014,Yoga Mat,Sports,3,999,0,2997,0,2997,1978.02,1018.98,UPI,Processing,
+ORD-00950,25-01-2025,CUST-0348,Sneha Jain,Pune,Maharashtra,Marketplace,PROD-003,USB-C Cable,Electronics,1,299,15,299,44.85,0,0,0,Net Banking,Returned,31-01-2025
+ORD-00951,26-07-2025,CUST-0065,Arjun Yadav,Bhopal,Madhya Pradesh,Marketplace,PROD-008,Backpack,Fashion,2,1363.95,0,2727.9,0,2727.9,1827.69,900.21,Wallet,Delivered,01-08-2025
+ORD-00952,17-05-2025,CUST-0348,Meera Chopra,Bhopal,Madhya Pradesh,Marketplace,PROD-001,Wireless Mouse,Electronics,3,599,10,1797,179.7,0,0,0,Cash on Delivery,Returned,19-05-2025
+ORD-00953,04-04-2025,CUST-0267,Rohan Reddy,Chennai,Tamil Nadu,Mobile App,PROD-008,Backpack,Fashion,5,1363.95,15,6819.75,1022.96,5796.79,4569.23,1227.56,Wallet,Delivered,08-04-2025
+ORD-00954,14-02-2025,CUST-0374,Ayaan Gupta,Ahmedabad,Gujarat,Website,PROD-005,Laptop Stand,Accessories,1,854.05,0,854.05,0,854.05,623.46,230.59,Net Banking,Delivered,15-02-2025
+ORD-00955,30-01-2025,CUST-0218,Priya Mishra,Kochi,Kerala,Marketplace,PROD-002,Bluetooth Headphones,Electronics,2,1499,10,2998,299.8,0,0,0,Credit Card,Returned,31-01-2025
+ORD-00956,03-09-2025,CUST-0008,Meera Mehta,Bhopal,Madhya Pradesh,Marketplace,PROD-008,Backpack,Fashion,1,1363.95,25,1363.95,340.99,1022.96,913.85,109.11,UPI,Delivered,07-09-2025
+ORD-00957,06-08-2025,CUST-0022,Meera Nair,Ahmedabad,Gujarat,Website,PROD-012,Notebook Set,Stationery,1,208.95,0,208.95,0,208.95,156.71,52.24,Wallet,Processing,
+ORD-00958,26-09-2025,CUST-0217,Myra Yadav,Lucknow,Uttar Pradesh,Website,PROD-015,Resistance Bands,Sports,1,499,0,499,0,499,344.31,154.69,Debit Card,Delivered,27-09-2025
+ORD-00959,27-02-2025,CUST-0061,Ishaan Joshi,Chandigarh,Chandigarh,Mobile App,PROD-006,Cotton T-Shirt,Fashion,3,523.95,0,1571.85,0,0,0,0,Debit Card,Returned,06-03-2025
+ORD-00960,16-05-2025,CUST-0264,Amit Verma,Hyderabad,Telangana,Mobile App,PROD-004,Smart Watch,Electronics,1,2499,10,2499,249.9,2249.1,1749.3,499.8,Net Banking,Delivered,22-05-2025
+ORD-00961,07-09-2025,CUST-0003,Diya Kumar,Chennai,Tamil Nadu,Mobile App,PROD-001,Wireless Mouse,Electronics,1,599,10,599,59.9,539.1,431.28,107.82,Debit Card,Delivered,08-09-2025
+ORD-00962,05-01-2025,CUST-0064,Kavya Kapoor,Lucknow,Uttar Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,1,1573.95,0,1573.95,0,1573.95,1070.29,503.66,Credit Card,Delivered,09-01-2025
+ORD-00963,03-12-2025,CUST-0275,Sneha Iyer,Pune,Maharashtra,Website,PROD-005,Laptop Stand,Accessories,1,899,5,899,44.95,854.05,656.27,197.78,Cash on Delivery,Shipped,
+ORD-00964,03-12-2025,CUST-0364,Reyansh Singh,Delhi,Delhi,Website,PROD-014,Yoga Mat,Sports,1,999,0,999,0,999,659.34,339.66,Debit Card,Delivered,10-12-2025
+ORD-00965,21-01-2025,CUST-0102,Myra Iyer,Bengaluru,Karnataka,Website,PROD-003,USB-C Cable,Electronics,1,284.05,15,284.05,42.61,0,0,0,Cash on Delivery,Cancelled,
+ORD-00966,08-09-2025,CUST-0400,Nikhil Yadav,Pune,Maharashtra,Marketplace,PROD-009,Water Bottle,Home & Kitchen,1,399,10,399,39.9,0,0,0,Wallet,Returned,15-09-2025
+ORD-00967,19-07-2025,CUST-0257,Aarav Reddy,Bengaluru,Karnataka,Website,PROD-003,USB-C Cable,Electronics,1,284.05,0,284.05,0,284.05,213.04,71.01,Wallet,Delivered,22-07-2025
+ORD-00968,25-06-2025,CUST-0249,Aditya Chopra,Jaipur,Rajasthan,Website,PROD-007,Running Shoes,Fashion,4,1999,15,7996,1199.4,6796.6,4957.52,1839.08,Net Banking,Delivered,28-06-2025
+ORD-00969,20-03-2025,CUST-0127,Priya Chopra,Chandigarh,Chandigarh,Website,PROD-012,Notebook Set,Stationery,1,189.05,0,189.05,0,189.05,141.79,47.26,Cash on Delivery,Delivered,26-03-2025
+ORD-00970,28-12-2025,CUST-0303,Rahul Patel,Ghaziabad,Uttar Pradesh,Website,PROD-013,Fiction Book,Books,3,366.45,10,1099.35,109.94,989.41,879.48,109.93,UPI,Delivered,30-12-2025
+ORD-00971,09-03-2025,CUST-0103,Aditya Verma,Kolkata,West Bengal,Mobile App,PROD-007,Running Shoes,Fashion,1,1999,25,1999,499.75,1499.25,1239.38,259.87,Cash on Delivery,Delivered,14-03-2025
+ORD-00972,26-09-2025,CUST-0032,Aarohi Chopra,Pune,Maharashtra,Marketplace,PROD-005,Laptop Stand,Accessories,2,899,25,1798,449.5,1348.5,1312.54,35.96,UPI,Shipped,
+ORD-00973,05-06-2025,CUST-0164,Nikhil Verma,Bhopal,Madhya Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,1,1499,0,1499,0,1499,1019.32,479.68,UPI,Shipped,
+ORD-00974,01-01-2025,CUST-0052,Ira Kumar,Jaipur,Rajasthan,Mobile App,PROD-001,Wireless Mouse,Electronics,2,599,0,1198,0,1198,862.56,335.44,Cash on Delivery,Delivered,06-01-2025
+ORD-00975,06-07-2025,CUST-0395,Pooja Patel,Ahmedabad,Gujarat,Mobile App,PROD-006,Cotton T-Shirt,Fashion,1,474.05,0,474.05,0,474.05,308.13,165.92,Debit Card,Processing,
+ORD-00976,05-07-2025,CUST-0142,Reyansh Saxena,Hyderabad,Telangana,Mobile App,PROD-012,Notebook Set,Stationery,2,199,10,398,39.8,0,0,0,UPI,Cancelled,
+ORD-00977,24-02-2025,CUST-0419,Reyansh Mehta,Ghaziabad,Uttar Pradesh,Marketplace,PROD-003,USB-C Cable,Electronics,2,284.05,10,568.1,56.81,0,0,0,Cash on Delivery,Cancelled,
+ORD-00978,20-02-2025,CUST-0274,Neha Patel,Bhopal,Madhya Pradesh,Website,PROD-002,Bluetooth Headphones,Electronics,4,1499,10,5996,599.6,5396.4,4077.28,1319.12,Credit Card,Shipped,
+ORD-00979,09-04-2025,CUST-0323,Rohan Singh,Pune,Maharashtra,Mobile App,PROD-007,Running Shoes,Fashion,2,2098.95,0,4197.9,0,4197.9,2602.7,1595.2,UPI,Delivered,13-04-2025
+ORD-00980,05-09-2025,CUST-0141,Rohan Patel,Bengaluru,Karnataka,Mobile App,PROD-007,Running Shoes,Fashion,1,1899.05,20,1899.05,379.81,1519.24,1177.41,341.83,UPI,Processing,
+ORD-00981,17-10-2025,CUST-0273,Pooja Mishra,Jaipur,Rajasthan,Website,PROD-001,Wireless Mouse,Electronics,2,599,10,1198,119.8,0,0,0,Credit Card,Cancelled,
+ORD-00982,13-08-2025,CUST-0140,Reyansh Kumar,Kolkata,West Bengal,Website,PROD-013,Fiction Book,Books,1,349,10,349,34.9,314.1,279.2,34.9,Credit Card,Processing,
+ORD-00983,20-10-2025,CUST-0363,Neha Mishra,Jaipur,Rajasthan,Mobile App,PROD-004,Smart Watch,Electronics,2,2623.95,0,5247.9,0,5247.9,3673.53,1574.37,Debit Card,Processing,
+ORD-00984,23-04-2025,CUST-0122,Ishaan Verma,Hyderabad,Telangana,Marketplace,PROD-005,Laptop Stand,Accessories,2,899,10,1798,179.8,1618.2,1312.54,305.66,Credit Card,Delivered,28-04-2025
+ORD-00985,23-05-2025,CUST-0108,Kiara Singh,Ahmedabad,Gujarat,Website,PROD-015,Resistance Bands,Sports,1,474.05,20,474.05,94.81,379.24,327.09,52.15,Wallet,Delivered,30-05-2025
+ORD-00986,27-06-2025,CUST-0136,Neha Patel,Bhopal,Madhya Pradesh,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,2,759.05,5,1518.1,75.91,1442.19,1077.85,364.34,Net Banking,Processing,
+ORD-00987,31-05-2025,CUST-0375,Krishna Kumar,Chandigarh,Chandigarh,Mobile App,PROD-006,Cotton T-Shirt,Fashion,5,474.05,10,2370.25,237.03,2133.22,1540.66,592.56,UPI,Delivered,02-06-2025
+ORD-00988,03-10-2025,CUST-0382,Rohan Yadav,Mumbai,Maharashtra,Marketplace,PROD-011,Desk Lamp,Home & Kitchen,4,838.95,15,3355.8,503.37,0,0,0,Debit Card,Cancelled,
+ORD-00989,17-11-2025,CUST-0105,Riya Yadav,Hyderabad,Telangana,Website,PROD-011,Desk Lamp,Home & Kitchen,2,799,0,1598,0,1598,1134.58,463.42,Cash on Delivery,Delivered,20-11-2025
+ORD-00990,29-04-2025,CUST-0236,Sai Kumar,Mumbai,Maharashtra,Website,PROD-012,Notebook Set,Stationery,2,199,5,398,19.9,378.1,298.5,79.6,Net Banking,Shipped,
+ORD-00991,09-09-2025,CUST-0202,Priya Roy,Bengaluru,Karnataka,Website,PROD-012,Notebook Set,Stationery,1,199,0,199,0,199,149.25,49.75,UPI,Delivered,16-09-2025
+ORD-00992,15-03-2025,CUST-0270,Arjun Sharma,Mumbai,Maharashtra,Marketplace,PROD-002,Bluetooth Headphones,Electronics,1,1499,5,1499,74.95,0,0,0,UPI,Cancelled,
+ORD-00993,13-07-2025,CUST-0043,Krishna Patel,Bengaluru,Karnataka,Marketplace,PROD-007,Running Shoes,Fashion,1,1899.05,15,1899.05,284.86,1614.19,1177.41,436.78,Net Banking,Delivered,20-07-2025
+ORD-00994,07-01-2025,CUST-0419,Ananya Gupta,Lucknow,Uttar Pradesh,Website,PROD-013,Fiction Book,Books,4,331.55,20,1326.2,265.24,0,0,0,Credit Card,Cancelled,
+ORD-00995,03-09-2025,CUST-0080,Ayaan Verma,Chennai,Tamil Nadu,Marketplace,PROD-013,Fiction Book,Books,2,349,5,698,34.9,663.1,558.4,104.7,Wallet,Delivered,07-09-2025
+ORD-00996,17-05-2025,CUST-0152,Vihaan Mishra,Mumbai,Maharashtra,Mobile App,PROD-011,Desk Lamp,Home & Kitchen,1,759.05,0,759.05,0,759.05,538.93,220.12,Credit Card,Processing,
+ORD-00997,01-01-2025,CUST-0147,Ayaan Yadav,Bengaluru,Karnataka,Marketplace,PROD-015,Resistance Bands,Sports,1,499,0,499,0,499,344.31,154.69,Wallet,Delivered,07-01-2025
+ORD-00998,27-02-2025,CUST-0316,Ananya Singh,Chennai,Tamil Nadu,Mobile App,PROD-008,Backpack,Fashion,1,1234.05,0,1234.05,0,1234.05,826.81,407.24,UPI,Delivered,28-02-2025
+ORD-00999,23-01-2025,CUST-0218,Arjun Joshi,Ghaziabad,Uttar Pradesh,Marketplace,PROD-010,Coffee Mug,Home & Kitchen,1,249,5,249,12.45,236.55,169.32,67.23,Debit Card,Delivered,29-01-2025
+ORD-01000,28-06-2025,CUST-0365,Sneha Gupta,Indore,Madhya Pradesh,Website,PROD-015,Resistance Bands,Sports,1,499,20,499,99.8,399.2,344.31,54.89,Credit Card,Delivered,05-07-2025
